@@ -1,0 +1,6161 @@
+/dts-v1/;
+
+/ {
+	compatible = "rockchip,rk3568-evb2-lp4x-v10\0rockchip,rk3568";
+	interrupt-parent = <1>;
+	#address-cells = <2>;
+	#size-cells = <2>;
+	model = "Rockchip RK3568 EVB2 LP4X V10 Board";
+
+	ddr3-params {
+		version = <256>;
+		expanded_version = <0>;
+		reserved = <0>;
+		freq_0 = <1056>;
+		freq_1 = <324>;
+		freq_2 = <528>;
+		freq_3 = <780>;
+		freq_4 = <0>;
+		freq_5 = <0>;
+		pd_idle = <13>;
+		sr_idle = <93>;
+		sr_mc_gate_idle = <0>;
+		srpd_lite_idle = <0>;
+		standby_idle = <0>;
+		pd_dis_freq = <1066>;
+		sr_dis_freq = <800>;
+		dram_dll_dis_freq = <300>;
+		phy_dll_dis_freq = <0>;
+		phy_dq_drv_odten = <33>;
+		phy_ca_drv_odten = <33>;
+		phy_clk_drv_odten = <33>;
+		dram_dq_drv_odten = <34>;
+		phy_dq_drv_odtoff = <33>;
+		phy_ca_drv_odtoff = <33>;
+		phy_clk_drv_odtoff = <33>;
+		dram_dq_drv_odtoff = <34>;
+		dram_odt = <120>;
+		phy_odt = <167>;
+		phy_odt_puup_en = <1>;
+		phy_odt_pudn_en = <1>;
+		dram_dq_odt_en_freq = <333>;
+		phy_odt_en_freq = <333>;
+		phy_dq_sr_odten = <15>;
+		phy_ca_sr_odten = <3>;
+		phy_clk_sr_odten = <0>;
+		phy_dq_sr_odtoff = <15>;
+		phy_ca_sr_odtoff = <3>;
+		phy_clk_sr_odtoff = <0>;
+		ssmod_downspread = <0>;
+		ssmod_div = <0>;
+		ssmod_spread = <0>;
+		mode_2t = <0>;
+		speed_bin = <21>;
+		dram_ext_temp = <0>;
+		byte_map = <228>;
+		dq_map_cs0_dq_l = <0>;
+		dq_map_cs0_dq_h = <0>;
+		dq_map_cs1_dq_l = <0>;
+		dq_map_cs1_dq_h = <0>;
+		phandle = <159>;
+	};
+
+	ddr4-params {
+		version = <256>;
+		expanded_version = <0>;
+		reserved = <0>;
+		freq_0 = <1056>;
+		freq_1 = <324>;
+		freq_2 = <528>;
+		freq_3 = <780>;
+		freq_4 = <0>;
+		freq_5 = <0>;
+		pd_idle = <13>;
+		sr_idle = <93>;
+		sr_mc_gate_idle = <0>;
+		srpd_lite_idle = <0>;
+		standby_idle = <0>;
+		pd_dis_freq = <1066>;
+		sr_dis_freq = <800>;
+		dram_dll_dis_freq = <625>;
+		phy_dll_dis_freq = <0>;
+		phy_dq_drv_odten = <37>;
+		phy_ca_drv_odten = <37>;
+		phy_clk_drv_odten = <37>;
+		dram_dq_drv_odten = <34>;
+		phy_dq_drv_odtoff = <37>;
+		phy_ca_drv_odtoff = <37>;
+		phy_clk_drv_odtoff = <37>;
+		dram_dq_drv_odtoff = <34>;
+		dram_odt = <120>;
+		phy_odt = <139>;
+		phy_odt_puup_en = <1>;
+		phy_odt_pudn_en = <1>;
+		dram_dq_odt_en_freq = <500>;
+		phy_odt_en_freq = <500>;
+		phy_dq_sr_odten = <14>;
+		phy_ca_sr_odten = <1>;
+		phy_clk_sr_odten = <1>;
+		phy_dq_sr_odtoff = <14>;
+		phy_ca_sr_odtoff = <1>;
+		phy_clk_sr_odtoff = <1>;
+		ssmod_downspread = <0>;
+		ssmod_div = <0>;
+		ssmod_spread = <0>;
+		mode_2t = <0>;
+		speed_bin = <12>;
+		dram_ext_temp = <0>;
+		byte_map = <228>;
+		dq_map_cs0_dq_l = <578254728>;
+		dq_map_cs0_dq_h = <3616049271>;
+		dq_map_cs1_dq_l = <578254728>;
+		dq_map_cs1_dq_h = <3616049271>;
+		phandle = <160>;
+	};
+
+	lpddr3-params {
+		version = <256>;
+		expanded_version = <0>;
+		reserved = <0>;
+		freq_0 = <1056>;
+		freq_1 = <324>;
+		freq_2 = <528>;
+		freq_3 = <780>;
+		freq_4 = <0>;
+		freq_5 = <0>;
+		pd_idle = <13>;
+		sr_idle = <93>;
+		sr_mc_gate_idle = <0>;
+		srpd_lite_idle = <0>;
+		standby_idle = <0>;
+		pd_dis_freq = <1066>;
+		sr_dis_freq = <800>;
+		dram_dll_dis_freq = <0>;
+		phy_dll_dis_freq = <0>;
+		phy_dq_drv_odten = <37>;
+		phy_ca_drv_odten = <37>;
+		phy_clk_drv_odten = <39>;
+		dram_dq_drv_odten = <34>;
+		phy_dq_drv_odtoff = <37>;
+		phy_ca_drv_odtoff = <37>;
+		phy_clk_drv_odtoff = <39>;
+		dram_dq_drv_odtoff = <34>;
+		dram_odt = <120>;
+		phy_odt = <148>;
+		phy_odt_puup_en = <1>;
+		phy_odt_pudn_en = <1>;
+		dram_dq_odt_en_freq = <333>;
+		phy_odt_en_freq = <333>;
+		phy_dq_sr_odten = <15>;
+		phy_ca_sr_odten = <1>;
+		phy_clk_sr_odten = <15>;
+		phy_dq_sr_odtoff = <15>;
+		phy_ca_sr_odtoff = <1>;
+		phy_clk_sr_odtoff = <15>;
+		ssmod_downspread = <0>;
+		ssmod_div = <0>;
+		ssmod_spread = <0>;
+		mode_2t = <0>;
+		speed_bin = <0>;
+		dram_ext_temp = <0>;
+		byte_map = <141>;
+		dq_map_cs0_dq_l = <0>;
+		dq_map_cs0_dq_h = <0>;
+		dq_map_cs1_dq_l = <0>;
+		dq_map_cs1_dq_h = <0>;
+		phandle = <161>;
+	};
+
+	lpddr4-params {
+		version = <256>;
+		expanded_version = <0>;
+		reserved = <0>;
+		freq_0 = <1560>;
+		freq_1 = <324>;
+		freq_2 = <528>;
+		freq_3 = <780>;
+		freq_4 = <0>;
+		freq_5 = <0>;
+		pd_idle = <13>;
+		sr_idle = <93>;
+		sr_mc_gate_idle = <0>;
+		srpd_lite_idle = <0>;
+		standby_idle = <0>;
+		pd_dis_freq = <1066>;
+		sr_dis_freq = <800>;
+		dram_dll_dis_freq = <0>;
+		phy_dll_dis_freq = <0>;
+		phy_dq_drv_odten = <30>;
+		phy_ca_drv_odten = <38>;
+		phy_clk_drv_odten = <38>;
+		dram_dq_drv_odten = <40>;
+		phy_dq_drv_odtoff = <30>;
+		phy_ca_drv_odtoff = <38>;
+		phy_clk_drv_odtoff = <38>;
+		dram_dq_drv_odtoff = <40>;
+		dram_odt = <80>;
+		phy_odt = <60>;
+		phy_odt_puup_en = <0>;
+		phy_odt_pudn_en = <0>;
+		dram_dq_odt_en_freq = <800>;
+		phy_odt_en_freq = <800>;
+		phy_dq_sr_odten = <0>;
+		phy_ca_sr_odten = <15>;
+		phy_clk_sr_odten = <15>;
+		phy_dq_sr_odtoff = <0>;
+		phy_ca_sr_odtoff = <15>;
+		phy_clk_sr_odtoff = <15>;
+		ssmod_downspread = <0>;
+		ssmod_div = <0>;
+		ssmod_spread = <0>;
+		mode_2t = <0>;
+		speed_bin = <0>;
+		dram_ext_temp = <0>;
+		byte_map = <228>;
+		dq_map_cs0_dq_l = <0>;
+		dq_map_cs0_dq_h = <0>;
+		dq_map_cs1_dq_l = <0>;
+		dq_map_cs1_dq_h = <0>;
+		lp4_ca_odt = <120>;
+		lp4_drv_pu_cal_odten = <1>;
+		lp4_drv_pu_cal_odtoff = <1>;
+		phy_lp4_drv_pulldown_en_odten = <0>;
+		phy_lp4_drv_pulldown_en_odtoff = <0>;
+		lp4_ca_odt_en_freq = <800>;
+		phy_lp4_cs_drv_odten = <0>;
+		phy_lp4_cs_drv_odtoff = <0>;
+		lp4_odte_ck_en = <1>;
+		lp4_odte_cs_en = <1>;
+		lp4_odtd_ca_en = <0>;
+		phy_lp4_dq_vref_odten = <166>;
+		lp4_dq_vref_odten = <300>;
+		lp4_ca_vref_odten = <380>;
+		phy_lp4_dq_vref_odtoff = <420>;
+		lp4_dq_vref_odtoff = <420>;
+		lp4_ca_vref_odtoff = <420>;
+		phandle = <162>;
+	};
+
+	lpddr4x-params {
+		version = <256>;
+		expanded_version = <0>;
+		reserved = <0>;
+		freq_0 = <1560>;
+		freq_1 = <324>;
+		freq_2 = <528>;
+		freq_3 = <780>;
+		freq_4 = <0>;
+		freq_5 = <0>;
+		pd_idle = <13>;
+		sr_idle = <93>;
+		sr_mc_gate_idle = <0>;
+		srpd_lite_idle = <0>;
+		standby_idle = <0>;
+		pd_dis_freq = <1066>;
+		sr_dis_freq = <800>;
+		dram_dll_dis_freq = <0>;
+		phy_dll_dis_freq = <0>;
+		phy_dq_drv_odten = <29>;
+		phy_ca_drv_odten = <36>;
+		phy_clk_drv_odten = <36>;
+		dram_dq_drv_odten = <40>;
+		phy_dq_drv_odtoff = <29>;
+		phy_ca_drv_odtoff = <36>;
+		phy_clk_drv_odtoff = <36>;
+		dram_dq_drv_odtoff = <40>;
+		dram_odt = <80>;
+		phy_odt = <60>;
+		phy_odt_puup_en = <0>;
+		phy_odt_pudn_en = <0>;
+		dram_dq_odt_en_freq = <800>;
+		phy_odt_en_freq = <800>;
+		phy_dq_sr_odten = <0>;
+		phy_ca_sr_odten = <0>;
+		phy_clk_sr_odten = <0>;
+		phy_dq_sr_odtoff = <0>;
+		phy_ca_sr_odtoff = <0>;
+		phy_clk_sr_odtoff = <0>;
+		ssmod_downspread = <0>;
+		ssmod_div = <0>;
+		ssmod_spread = <0>;
+		mode_2t = <0>;
+		speed_bin = <0>;
+		dram_ext_temp = <0>;
+		byte_map = <228>;
+		dq_map_cs0_dq_l = <0>;
+		dq_map_cs0_dq_h = <0>;
+		dq_map_cs1_dq_l = <0>;
+		dq_map_cs1_dq_h = <0>;
+		lp4_ca_odt = <120>;
+		lp4_drv_pu_cal_odten = <0>;
+		lp4_drv_pu_cal_odtoff = <0>;
+		phy_lp4_drv_pulldown_en_odten = <0>;
+		phy_lp4_drv_pulldown_en_odtoff = <0>;
+		lp4_ca_odt_en_freq = <800>;
+		phy_lp4_cs_drv_odten = <0>;
+		phy_lp4_cs_drv_odtoff = <0>;
+		lp4_odte_ck_en = <0>;
+		lp4_odte_cs_en = <0>;
+		lp4_odtd_ca_en = <0>;
+		phy_lp4_dq_vref_odten = <166>;
+		lp4_dq_vref_odten = <228>;
+		lp4_ca_vref_odten = <343>;
+		phy_lp4_dq_vref_odtoff = <420>;
+		lp4_dq_vref_odtoff = <420>;
+		lp4_ca_vref_odtoff = <343>;
+		phandle = <163>;
+	};
+
+	aliases {
+		csi2dphy0 = "/csi2-dphy0";
+		csi2dphy1 = "/csi2-dphy1";
+		csi2dphy2 = "/csi2-dphy2";
+		dsi0 = "/dsi@fe060000";
+		dsi1 = "/dsi@fe070000";
+		ethernet0 = "/ethernet@fe2a0000";
+		ethernet1 = "/ethernet@fe010000";
+		gpio0 = "/pinctrl/gpio@fdd60000";
+		gpio1 = "/pinctrl/gpio@fe740000";
+		gpio2 = "/pinctrl/gpio@fe750000";
+		gpio3 = "/pinctrl/gpio@fe760000";
+		gpio4 = "/pinctrl/gpio@fe770000";
+		i2c0 = "/i2c@fdd40000";
+		i2c1 = "/i2c@fe5a0000";
+		i2c2 = "/i2c@fe5b0000";
+		i2c3 = "/i2c@fe5c0000";
+		i2c4 = "/i2c@fe5d0000";
+		i2c5 = "/i2c@fe5e0000";
+		mmc0 = "/dwmmc@fe2b0000";
+		mmc1 = "/dwmmc@fe2c0000";
+		mmc2 = "/sdhci@fe310000";
+		mmc3 = "/dwmmc@fe000000";
+		serial0 = "/serial@fdd50000";
+		serial1 = "/serial@fe650000";
+		serial2 = "/serial@fe660000";
+		serial3 = "/serial@fe670000";
+		serial4 = "/serial@fe680000";
+		serial5 = "/serial@fe690000";
+		serial6 = "/serial@fe6a0000";
+		serial7 = "/serial@fe6b0000";
+		serial8 = "/serial@fe6c0000";
+		serial9 = "/serial@fe6d0000";
+		spi0 = "/spi@fe610000";
+		spi1 = "/spi@fe620000";
+		spi2 = "/spi@fe630000";
+		spi3 = "/spi@fe640000";
+		spi4 = "/sfc@fe300000";
+	};
+
+	cpus {
+		#address-cells = <2>;
+		#size-cells = <0>;
+
+		cpu@0 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a55";
+			reg = <0 0>;
+			enable-method = "psci";
+			clocks = <2 0>;
+			operating-points-v2 = <3>;
+			cpu-idle-states = <4>;
+			#cooling-cells = <2>;
+			dynamic-power-coefficient = <187>;
+			cpu-supply = <5>;
+			phandle = <9>;
+		};
+
+		cpu@100 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a55";
+			reg = <0 256>;
+			enable-method = "psci";
+			clocks = <2 0>;
+			operating-points-v2 = <3>;
+			cpu-idle-states = <4>;
+			phandle = <10>;
+		};
+
+		cpu@200 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a55";
+			reg = <0 512>;
+			enable-method = "psci";
+			clocks = <2 0>;
+			operating-points-v2 = <3>;
+			cpu-idle-states = <4>;
+			phandle = <11>;
+		};
+
+		cpu@300 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a55";
+			reg = <0 768>;
+			enable-method = "psci";
+			clocks = <2 0>;
+			operating-points-v2 = <3>;
+			cpu-idle-states = <4>;
+			phandle = <12>;
+		};
+
+		idle-states {
+			entry-method = "psci";
+
+			cpu-sleep {
+				compatible = "arm,idle-state";
+				local-timer-stop;
+				arm,psci-suspend-param = <65536>;
+				entry-latency-us = <100>;
+				exit-latency-us = <120>;
+				min-residency-us = <1000>;
+				phandle = <4>;
+			};
+		};
+	};
+
+	cpu0-opp-table {
+		compatible = "operating-points-v2";
+		opp-shared;
+		mbist-vmin = <825000 900000 950000>;
+		nvmem-cells = <6 7 8>;
+		nvmem-cell-names = "leakage\0pvtm\0mbist-vmin";
+		rockchip,pvtm-voltage-sel = <0 84000 0 84001 91000 1 91001 100000 2>;
+		rockchip,pvtm-freq = <408000>;
+		rockchip,pvtm-volt = <900000>;
+		rockchip,pvtm-ch = <0 5>;
+		rockchip,pvtm-sample-time = <1000>;
+		rockchip,pvtm-number = <10>;
+		rockchip,pvtm-error = <1000>;
+		rockchip,pvtm-ref-temp = <40>;
+		rockchip,pvtm-temp-prop = <26 26>;
+		rockchip,thermal-zone = "soc-thermal";
+		rockchip,temp-hysteresis = <5000>;
+		rockchip,low-temp = <0>;
+		rockchip,low-temp-adjust-volt = <0 1608 75000>;
+		phandle = <3>;
+
+		opp-408000000 {
+			opp-hz = <0 408000000>;
+			opp-microvolt = <850000 850000 1150000>;
+			opp-microvolt-L0 = <850000 850000 1150000>;
+			opp-microvolt-L1 = <825000 825000 1150000>;
+			opp-microvolt-L2 = <825000 825000 1150000>;
+			clock-latency-ns = <40000>;
+		};
+
+		opp-600000000 {
+			opp-hz = <0 600000000>;
+			opp-microvolt = <850000 825000 1150000>;
+			opp-microvolt-L0 = <850000 850000 1150000>;
+			opp-microvolt-L1 = <825000 825000 1150000>;
+			opp-microvolt-L2 = <825000 825000 1150000>;
+			clock-latency-ns = <40000>;
+		};
+
+		opp-816000000 {
+			opp-hz = <0 816000000>;
+			opp-microvolt = <850000 850000 1150000>;
+			opp-microvolt-L0 = <850000 850000 1150000>;
+			opp-microvolt-L1 = <825000 825000 1150000>;
+			opp-microvolt-L2 = <825000 825000 1150000>;
+			clock-latency-ns = <40000>;
+			opp-suspend;
+		};
+
+		opp-1104000000 {
+			opp-hz = <0 1104000000>;
+			opp-microvolt = <900000 900000 1150000>;
+			opp-microvolt-L0 = <900000 900000 1150000>;
+			opp-microvolt-L1 = <825000 825000 1150000>;
+			opp-microvolt-L2 = <825000 825000 1150000>;
+			clock-latency-ns = <40000>;
+		};
+
+		opp-1416000000 {
+			opp-hz = <0 1416000000>;
+			opp-microvolt = <1000000 1000000 1150000>;
+			opp-microvolt-L0 = <1000000 1000000 1150000>;
+			opp-microvolt-L1 = <925000 925000 1150000>;
+			opp-microvolt-L2 = <925000 925000 1150000>;
+			clock-latency-ns = <40000>;
+		};
+
+		opp-1608000000 {
+			opp-hz = <0 1608000000>;
+			opp-microvolt = <1075000 1075000 1150000>;
+			opp-microvolt-L0 = <1075000 1075000 1150000>;
+			opp-microvolt-L1 = <1000000 1000000 1150000>;
+			opp-microvolt-L2 = <1000000 1000000 1150000>;
+			clock-latency-ns = <40000>;
+		};
+
+		opp-1800000000 {
+			opp-hz = <0 1800000000>;
+			opp-microvolt = <1125000 1125000 1150000>;
+			opp-microvolt-L0 = <1125000 1125000 1150000>;
+			opp-microvolt-L1 = <1050000 1050000 1150000>;
+			opp-microvolt-L2 = <1050000 1050000 1150000>;
+			clock-latency-ns = <40000>;
+		};
+
+		opp-1992000000 {
+			opp-hz = <0 1992000000>;
+			opp-microvolt = <1150000 1150000 1150000>;
+			opp-microvolt-L0 = <1150000 1150000 1150000>;
+			opp-microvolt-L1 = <1100000 1100000 1150000>;
+			opp-microvolt-L2 = <1075000 1075000 1150000>;
+			clock-latency-ns = <40000>;
+		};
+	};
+
+	arm-pmu {
+		compatible = "arm,cortex-a55-pmu\0arm,armv8-pmuv3";
+		interrupts = <0 228 4 0 229 4 0 230 4 0 231 4>;
+		interrupt-affinity = <9 10 11 12>;
+	};
+
+	cpuinfo {
+		compatible = "rockchip,cpuinfo";
+		nvmem-cells = <13 14 15>;
+		nvmem-cell-names = "id\0cpu-version\0cpu-code";
+	};
+
+	display-subsystem {
+		compatible = "rockchip,display-subsystem";
+		memory-region = <16 17>;
+		memory-region-names = "drm-logo\0drm-cubic-lut";
+		ports = <18>;
+		devfreq = <19>;
+		phandle = <300>;
+
+		route {
+
+			route-dsi0 {
+				status = "okay";
+				logo,uboot = "logo.bmp";
+				logo,kernel = "logo_kernel.bmp";
+				logo,mode = "center";
+				charge_logo,mode = "center";
+				connect = <20>;
+				phandle = <301>;
+			};
+
+			route-dsi1 {
+				status = "okay";
+				logo,uboot = "logo.bmp";
+				logo,kernel = "logo_kernel.bmp";
+				logo,mode = "center";
+				charge_logo,mode = "center";
+				connect = <21>;
+				phandle = <302>;
+			};
+
+			route-edp {
+				status = "disabled";
+				logo,uboot = "logo.bmp";
+				logo,kernel = "logo_kernel.bmp";
+				logo,mode = "center";
+				charge_logo,mode = "center";
+				connect = <22>;
+				phandle = <303>;
+			};
+
+			route-hdmi {
+				status = "disabled";
+				logo,uboot = "logo.bmp";
+				logo,kernel = "logo_kernel.bmp";
+				logo,mode = "center";
+				charge_logo,mode = "center";
+				connect = <23>;
+				phandle = <304>;
+			};
+
+			route-lvds {
+				status = "disabled";
+				logo,uboot = "logo.bmp";
+				logo,kernel = "logo_kernel.bmp";
+				logo,mode = "center";
+				charge_logo,mode = "center";
+				connect = <24>;
+				phandle = <305>;
+			};
+
+			route-rgb {
+				status = "disabled";
+				logo,uboot = "logo.bmp";
+				logo,kernel = "logo_kernel.bmp";
+				logo,mode = "center";
+				charge_logo,mode = "center";
+				connect = <25>;
+				phandle = <306>;
+			};
+		};
+	};
+
+	firmware {
+
+		optee {
+			compatible = "linaro,optee-tz";
+			method = "smc";
+			phandle = <307>;
+		};
+
+		scmi {
+			compatible = "arm,scmi-smc";
+			shmem = <26>;
+			arm,smc-id = <2181038096>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+			phandle = <308>;
+
+			protocol@14 {
+				reg = <20>;
+				#clock-cells = <1>;
+				rockchip,clk-init = "Tfr";
+				phandle = <2>;
+			};
+		};
+
+		sdei {
+			compatible = "arm,sdei-1.0";
+			method = "smc";
+			phandle = <309>;
+		};
+	};
+
+	mpp-srv {
+		compatible = "rockchip,mpp-service";
+		rockchip,taskqueue-count = <6>;
+		rockchip,resetgroup-count = <6>;
+		status = "okay";
+		phandle = <107>;
+	};
+
+	psci {
+		compatible = "arm,psci-1.0";
+		method = "smc";
+	};
+
+	reserved-memory {
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+		phandle = <310>;
+
+		drm-logo@00000000 {
+			compatible = "rockchip,drm-logo";
+			reg = <0 0 0 0>;
+			phandle = <16>;
+		};
+
+		drm-cubic-lut@00000000 {
+			compatible = "rockchip,drm-cubic-lut";
+			reg = <0 0 0 0>;
+			phandle = <17>;
+		};
+
+		cma {
+			compatible = "shared-dma-pool";
+			inactive;
+			reusable;
+			reg = <0 268435456 0 8388608>;
+			linux,cma-default;
+		};
+
+		ramoops@110000 {
+			compatible = "ramoops";
+			reg = <0 1114112 0 983040>;
+			record-size = <131072>;
+			console-size = <524288>;
+			ftrace-size = <0>;
+			pmsg-size = <327680>;
+			phandle = <311>;
+		};
+	};
+
+	rockchip-suspend {
+		compatible = "rockchip,pm-rk3568";
+		status = "okay";
+		rockchip,sleep-debug-en = <1>;
+		rockchip,sleep-mode-config = <1516>;
+		rockchip,wakeup-config = <16>;
+		phandle = <312>;
+	};
+
+	rockchip-system-monitor {
+		compatible = "rockchip,system-monitor";
+		rockchip,thermal-zone = "soc-thermal";
+		phandle = <313>;
+	};
+
+	thermal-zones {
+		phandle = <314>;
+
+		soc-thermal {
+			polling-delay-passive = <20>;
+			polling-delay = <1000>;
+			sustainable-power = <905>;
+			thermal-sensors = <27 0>;
+			phandle = <315>;
+
+			trips {
+
+				trip-point-0 {
+					temperature = <75000>;
+					hysteresis = <2000>;
+					type = "passive";
+					phandle = <316>;
+				};
+
+				trip-point-1 {
+					temperature = <85000>;
+					hysteresis = <2000>;
+					type = "passive";
+					phandle = <28>;
+				};
+
+				soc-crit {
+					temperature = <115000>;
+					hysteresis = <2000>;
+					type = "critical";
+					phandle = <317>;
+				};
+			};
+
+			cooling-maps {
+
+				map0 {
+					trip = <28>;
+					cooling-device = <9 4294967295 4294967295>;
+					contribution = <1024>;
+				};
+
+				map1 {
+					trip = <28>;
+					cooling-device = <29 4294967295 4294967295>;
+					contribution = <1024>;
+				};
+			};
+		};
+
+		gpu-thermal {
+			polling-delay-passive = <20>;
+			polling-delay = <1000>;
+			thermal-sensors = <27 1>;
+			phandle = <318>;
+		};
+	};
+
+	timer {
+		compatible = "arm,armv8-timer";
+		interrupts = <1 13 3844 1 14 3844 1 11 3844 1 10 3844>;
+		arm,no-tick-in-suspend;
+	};
+
+	external-gmac0-clock {
+		compatible = "fixed-clock";
+		clock-frequency = <125000000>;
+		clock-output-names = "gmac0_clkin";
+		#clock-cells = <0>;
+		phandle = <319>;
+	};
+
+	external-gmac1-clock {
+		compatible = "fixed-clock";
+		clock-frequency = <125000000>;
+		clock-output-names = "gmac1_clkin";
+		#clock-cells = <0>;
+		phandle = <320>;
+	};
+
+	xpcs-gmac0-clock {
+		compatible = "fixed-clock";
+		clock-frequency = <125000000>;
+		clock-output-names = "clk_gmac0_xpcs_mii";
+		#clock-cells = <0>;
+		phandle = <321>;
+	};
+
+	xpcs-gmac1-clock {
+		compatible = "fixed-clock";
+		clock-frequency = <125000000>;
+		clock-output-names = "clk_gmac1_xpcs_mii";
+		#clock-cells = <0>;
+		phandle = <322>;
+	};
+
+	i2s1-mclkin-rx {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		clock-frequency = <12288000>;
+		clock-output-names = "i2s1_mclkin_rx";
+		phandle = <323>;
+	};
+
+	i2s1-mclkin-tx {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		clock-frequency = <12288000>;
+		clock-output-names = "i2s1_mclkin_tx";
+		phandle = <324>;
+	};
+
+	i2s2-mclkin {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		clock-frequency = <12288000>;
+		clock-output-names = "i2s2_mclkin";
+		phandle = <325>;
+	};
+
+	i2s3-mclkin {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		clock-frequency = <12288000>;
+		clock-output-names = "i2s3_mclkin";
+		phandle = <326>;
+	};
+
+	mpll {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		clock-frequency = <800000000>;
+		clock-output-names = "mpll";
+		phandle = <327>;
+	};
+
+	xin24m {
+		compatible = "fixed-clock";
+		#clock-cells = <0>;
+		clock-frequency = <24000000>;
+		clock-output-names = "xin24m";
+		phandle = <328>;
+	};
+
+	xin32k {
+		compatible = "fixed-clock";
+		clock-frequency = <32768>;
+		clock-output-names = "xin32k";
+		#clock-cells = <0>;
+		pinctrl-names = "default";
+		pinctrl-0 = <30>;
+		phandle = <329>;
+	};
+
+	scmi-shmem@10f000 {
+		compatible = "arm,scmi-shmem";
+		reg = <0 1110016 0 256>;
+		phandle = <26>;
+	};
+
+	sata@fc000000 {
+		compatible = "snps,dwc-ahci";
+		reg = <0 4227858432 0 4096>;
+		clocks = <31 150 31 151 31 152>;
+		clock-names = "sata\0pmalive\0rxoob";
+		interrupts = <0 94 4>;
+		interrupt-names = "hostc";
+		phys = <32 1>;
+		phy-names = "sata-phy";
+		ports-implemented = <1>;
+		power-domains = <33 15>;
+		status = "disabled";
+		phandle = <330>;
+	};
+
+	sata@fc400000 {
+		compatible = "snps,dwc-ahci";
+		reg = <0 4232052736 0 4096>;
+		clocks = <31 155 31 156 31 157>;
+		clock-names = "sata\0pmalive\0rxoob";
+		interrupts = <0 95 4>;
+		interrupt-names = "hostc";
+		phys = <34 1>;
+		phy-names = "sata-phy";
+		ports-implemented = <1>;
+		power-domains = <33 15>;
+		status = "disabled";
+		phandle = <331>;
+	};
+
+	sata@fc800000 {
+		compatible = "snps,dwc-ahci";
+		reg = <0 4236247040 0 4096>;
+		clocks = <31 160 31 161 31 162>;
+		clock-names = "sata\0pmalive\0rxoob";
+		interrupts = <0 96 4>;
+		interrupt-names = "hostc";
+		phys = <35 1>;
+		phy-names = "sata-phy";
+		ports-implemented = <1>;
+		power-domains = <33 15>;
+		status = "disabled";
+		phandle = <332>;
+	};
+
+	usbdrd {
+		compatible = "rockchip,rk3568-dwc3\0rockchip,rk3399-dwc3";
+		clocks = <31 166 31 167 31 165 31 127>;
+		clock-names = "ref_clk\0suspend_clk\0bus_clk\0pipe_clk";
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+		status = "okay";
+		phandle = <333>;
+
+		dwc3@fcc00000 {
+			compatible = "snps,dwc3";
+			reg = <0 4240441344 0 4194304>;
+			interrupts = <0 169 4>;
+			dr_mode = "otg";
+			phys = <36 32 4>;
+			phy-names = "usb2-phy\0usb3-phy";
+			phy_type = "utmi_wide";
+			power-domains = <33 15>;
+			resets = <31 148>;
+			reset-names = "usb3-otg";
+			snps,dis_enblslpm_quirk;
+			snps,dis-u1u2-quirk;
+			snps,dis-u2-freeclk-exists-quirk;
+			snps,dis-del-phy-power-chg-quirk;
+			snps,dis-tx-ipgap-linecheck-quirk;
+			snps,dis_rxdet_inp3_quirk;
+			snps,xhci-trb-ent-quirk;
+			status = "okay";
+			extcon = <37>;
+			phandle = <334>;
+		};
+	};
+
+	usbhost {
+		compatible = "rockchip,rk3568-dwc3\0rockchip,rk3399-dwc3";
+		clocks = <31 169 31 170 31 168 31 127>;
+		clock-names = "ref_clk\0suspend_clk\0bus_clk\0pipe_clk";
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+		status = "okay";
+		phandle = <335>;
+
+		dwc3@fd000000 {
+			compatible = "snps,dwc3";
+			reg = <0 4244635648 0 4194304>;
+			interrupts = <0 170 4>;
+			dr_mode = "host";
+			phys = <38 34 4>;
+			phy-names = "usb2-phy\0usb3-phy";
+			phy_type = "utmi_wide";
+			power-domains = <33 15>;
+			resets = <31 149>;
+			reset-names = "usb3-host";
+			snps,dis_enblslpm_quirk;
+			snps,dis-u2-freeclk-exists-quirk;
+			snps,dis-del-phy-power-chg-quirk;
+			snps,dis-tx-ipgap-linecheck-quirk;
+			snps,dis_rxdet_inp3_quirk;
+			snps,xhci-trb-ent-quirk;
+			status = "okay";
+			phandle = <336>;
+		};
+	};
+
+	interrupt-controller@fd400000 {
+		compatible = "arm,gic-v3";
+		#interrupt-cells = <3>;
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+		interrupt-controller;
+		reg = <0 4248829952 0 65536 0 4249223168 0 786432>;
+		interrupts = <1 9 4>;
+		phandle = <1>;
+
+		interrupt-controller@fd440000 {
+			compatible = "arm,gic-v3-its";
+			msi-controller;
+			#msi-cells = <1>;
+			reg = <0 4249092096 0 131072>;
+			phandle = <165>;
+		};
+	};
+
+	usb@fd800000 {
+		compatible = "generic-ehci";
+		reg = <0 4253024256 0 262144>;
+		interrupts = <0 130 4>;
+		clocks = <31 189 31 190 31 188 39>;
+		clock-names = "usbhost\0arbiter\0pclk\0utmi";
+		phys = <40>;
+		phy-names = "usb2-phy";
+		status = "okay";
+		phandle = <337>;
+	};
+
+	usb@fd840000 {
+		compatible = "generic-ohci";
+		reg = <0 4253286400 0 262144>;
+		interrupts = <0 131 4>;
+		clocks = <31 189 31 190 31 188 39>;
+		clock-names = "usbhost\0arbiter\0pclk\0utmi";
+		phys = <40>;
+		phy-names = "usb2-phy";
+		status = "okay";
+		phandle = <338>;
+	};
+
+	usb@fd880000 {
+		compatible = "generic-ehci";
+		reg = <0 4253548544 0 262144>;
+		interrupts = <0 133 4>;
+		clocks = <31 191 31 192 31 188 39>;
+		clock-names = "usbhost\0arbiter\0pclk\0utmi";
+		phys = <41>;
+		phy-names = "usb2-phy";
+		status = "okay";
+		phandle = <339>;
+	};
+
+	usb@fd8c0000 {
+		compatible = "generic-ohci";
+		reg = <0 4253810688 0 262144>;
+		interrupts = <0 134 4>;
+		clocks = <31 191 31 192 31 188 39>;
+		clock-names = "usbhost\0arbiter\0pclk\0utmi";
+		phys = <41>;
+		phy-names = "usb2-phy";
+		status = "okay";
+		phandle = <340>;
+	};
+
+	syscon@fda00000 {
+		compatible = "rockchip,rk3568-xpcs\0syscon";
+		reg = <0 4255121408 0 2097152>;
+		status = "okay";
+		phandle = <341>;
+	};
+
+	syscon@fdc20000 {
+		compatible = "rockchip,rk3568-pmugrf\0syscon\0simple-mfd";
+		reg = <0 4257349632 0 65536>;
+		phandle = <52>;
+
+		io-domains {
+			compatible = "rockchip,rk3568-pmu-io-voltage-domain";
+			status = "okay";
+			pmuio2-supply = <42>;
+			vccio1-supply = <43>;
+			vccio3-supply = <44>;
+			vccio4-supply = <45>;
+			vccio5-supply = <46>;
+			vccio6-supply = <45>;
+			vccio7-supply = <46>;
+			phandle = <342>;
+		};
+
+		reboot-mode {
+			compatible = "syscon-reboot-mode";
+			offset = <512>;
+			mode-bootloader = <1380107009>;
+			mode-charge = <1380107019>;
+			mode-fastboot = <1380107017>;
+			mode-loader = <1380107009>;
+			mode-normal = <1380107008>;
+			mode-recovery = <1380107011>;
+			mode-ums = <1380107020>;
+			mode-panic = <1380107015>;
+			mode-watchdog = <1380107016>;
+			phandle = <343>;
+		};
+	};
+
+	syscon@fdc50000 {
+		compatible = "rockchip,rk3568-pipegrf\0syscon";
+		reg = <0 4257546240 0 4096>;
+		phandle = <260>;
+	};
+
+	syscon@fdc60000 {
+		compatible = "rockchip,rk3568-grf\0syscon\0simple-mfd";
+		reg = <0 4257611776 0 65536>;
+		phandle = <51>;
+
+		io-domains {
+			compatible = "rockchip,rk3568-io-voltage-domain";
+			status = "disabled";
+			phandle = <344>;
+		};
+
+		lvds {
+			compatible = "rockchip,rk3568-lvds";
+			phys = <47>;
+			phy-names = "phy";
+			status = "disabled";
+			phandle = <345>;
+
+			ports {
+				#address-cells = <1>;
+				#size-cells = <0>;
+
+				port@0 {
+					reg = <0>;
+					#address-cells = <1>;
+					#size-cells = <0>;
+
+					endpoint@1 {
+						reg = <1>;
+						remote-endpoint = <24>;
+						status = "disabled";
+						phandle = <136>;
+					};
+
+					endpoint@2 {
+						reg = <2>;
+						remote-endpoint = <48>;
+						status = "disabled";
+						phandle = <137>;
+					};
+				};
+			};
+		};
+
+		rgb {
+			compatible = "rockchip,rk3568-rgb";
+			pinctrl-names = "default";
+			pinctrl-0 = <49>;
+			status = "disabled";
+			phandle = <346>;
+
+			ports {
+				#address-cells = <1>;
+				#size-cells = <0>;
+
+				port@0 {
+					reg = <0>;
+					#address-cells = <1>;
+					#size-cells = <0>;
+
+					endpoint@2 {
+						reg = <2>;
+						remote-endpoint = <25>;
+						status = "disabled";
+						phandle = <138>;
+					};
+				};
+			};
+		};
+	};
+
+	syscon@fdc70000 {
+		compatible = "rockchip,pipe-phy-grf\0syscon";
+		reg = <0 4257677312 0 4096>;
+		phandle = <261>;
+	};
+
+	syscon@fdc80000 {
+		compatible = "rockchip,pipe-phy-grf\0syscon";
+		reg = <0 4257742848 0 4096>;
+		phandle = <262>;
+	};
+
+	syscon@fdc90000 {
+		compatible = "rockchip,pipe-phy-grf\0syscon";
+		reg = <0 4257808384 0 4096>;
+		phandle = <263>;
+	};
+
+	syscon@fdca0000 {
+		compatible = "rockchip,rk3568-usb2phy-grf\0syscon";
+		reg = <0 4257873920 0 32768>;
+		phandle = <265>;
+	};
+
+	syscon@fdca8000 {
+		compatible = "rockchip,rk3568-usb2phy-grf\0syscon";
+		reg = <0 4257906688 0 32768>;
+		phandle = <268>;
+	};
+
+	syscon@fdcb0000 {
+		compatible = "rockchip,rk3568-edp-phy-grf\0syscon\0simple-mfd";
+		reg = <0 4257939456 0 256>;
+		clocks = <31 402>;
+		phandle = <347>;
+
+		edp-phy {
+			compatible = "rockchip,rk3568-edp-phy";
+			clocks = <50 41>;
+			clock-names = "refclk";
+			#phy-cells = <0>;
+			status = "disabled";
+			phandle = <154>;
+		};
+	};
+
+	syscon@fdcb8000 {
+		compatible = "rockchip,pcie30-phy-grf\0syscon";
+		reg = <0 4257972224 0 65536>;
+		phandle = <269>;
+	};
+
+	sram@fdcc0000 {
+		compatible = "mmio-sram";
+		reg = <0 4258004992 0 45056>;
+		#address-cells = <1>;
+		#size-cells = <1>;
+		ranges = <0 0 4258004992 45056>;
+		phandle = <348>;
+
+		rkvdec-sram@0 {
+			reg = <0 45056>;
+			phandle = <116>;
+		};
+	};
+
+	clock-controller@fdd00000 {
+		compatible = "rockchip,rk3568-pmucru";
+		reg = <0 4258267136 0 4096>;
+		rockchip,grf = <51>;
+		rockchip,pmugrf = <52>;
+		#clock-cells = <1>;
+		#reset-cells = <1>;
+		assigned-clocks = <50 50>;
+		assigned-clock-parents = <50 5>;
+		phandle = <50>;
+	};
+
+	clock-controller@fdd20000 {
+		compatible = "rockchip,rk3568-cru";
+		reg = <0 4258398208 0 4096>;
+		rockchip,grf = <51>;
+		#clock-cells = <1>;
+		#reset-cells = <1>;
+		assigned-clocks = <50 5 31 262 31 267 50 1 50 43 31 3 31 411 31 9 31 412 31 413 31 417 31 414 31 415 31 416 31 4 31 269 31 270 31 371 31 372 31 373 31 374 31 201 31 202 31 6 31 126 31 127 31 61 31 65 31 69 31 73 31 77 31 77 31 85 31 81 31 93 31 221>;
+		assigned-clock-rates = <32768 300000000 300000000 200000000 100000000 1000000000 500000000 333000000 250000000 125000000 100000000 62500000 50000000 25000000 1188000000 150000000 100000000 500000000 400000000 150000000 100000000 300000000 150000000 1200000000 400000000 100000000 1188000000 1188000000 1188000000 1188000000 1188000000 1188000000 1188000000 1188000000 1188000000 500000000>;
+		assigned-clock-parents = <50 8 31 4 31 4>;
+		phandle = <31>;
+	};
+
+	i2c@fdd40000 {
+		compatible = "rockchip,rk3399-i2c";
+		reg = <0 4258529280 0 4096>;
+		clocks = <50 7 50 45>;
+		clock-names = "i2c\0pclk";
+		interrupts = <0 46 4>;
+		pinctrl-names = "default";
+		pinctrl-0 = <53>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "okay";
+		phandle = <349>;
+
+		syr827@40 {
+			compatible = "silergy,syr827";
+			reg = <64>;
+			vin-supply = <54>;
+			regulator-compatible = "fan53555-reg";
+			regulator-name = "vdd_cpu";
+			regulator-min-microvolt = <712500>;
+			regulator-max-microvolt = <1390000>;
+			regulator-init-microvolt = <900000>;
+			regulator-ramp-delay = <2300>;
+			fcs,suspend-voltage-selector = <1>;
+			regulator-boot-on;
+			regulator-always-on;
+			phandle = <5>;
+
+			regulator-state-mem {
+				regulator-off-in-suspend;
+			};
+		};
+
+		pmic@20 {
+			compatible = "rockchip,rk809";
+			reg = <32>;
+			interrupt-parent = <55>;
+			interrupts = <3 8>;
+			pinctrl-names = "default\0pmic-sleep\0pmic-power-off\0pmic-reset";
+			pinctrl-0 = <56>;
+			pinctrl-1 = <57 58>;
+			pinctrl-2 = <59 60>;
+			pinctrl-3 = <59 61>;
+			rockchip,system-power-controller;
+			wakeup-source;
+			#clock-cells = <1>;
+			clock-output-names = "rk808-clkout1\0rk808-clkout2";
+			pmic-reset-func = <0>;
+			not-save-power-en = <1>;
+			vcc1-supply = <62>;
+			vcc2-supply = <62>;
+			vcc3-supply = <62>;
+			vcc4-supply = <62>;
+			vcc5-supply = <62>;
+			vcc6-supply = <62>;
+			vcc7-supply = <62>;
+			vcc8-supply = <62>;
+			vcc9-supply = <62>;
+			phandle = <295>;
+
+			pwrkey {
+				status = "okay";
+			};
+
+			pinctrl_rk8xx {
+				gpio-controller;
+				#gpio-cells = <2>;
+				phandle = <350>;
+
+				rk817_slppin_null {
+					pins = "gpio_slp";
+					function = "pin_fun0";
+					phandle = <351>;
+				};
+
+				rk817_slppin_slp {
+					pins = "gpio_slp";
+					function = "pin_fun1";
+					phandle = <58>;
+				};
+
+				rk817_slppin_pwrdn {
+					pins = "gpio_slp";
+					function = "pin_fun2";
+					phandle = <60>;
+				};
+
+				rk817_slppin_rst {
+					pins = "gpio_slp";
+					function = "pin_fun3";
+					phandle = <61>;
+				};
+			};
+
+			regulators {
+
+				DCDC_REG1 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <500000>;
+					regulator-max-microvolt = <1350000>;
+					regulator-init-microvolt = <900000>;
+					regulator-ramp-delay = <6001>;
+					regulator-initial-mode = <2>;
+					regulator-name = "vdd_logic";
+					phandle = <102>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				DCDC_REG2 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <500000>;
+					regulator-max-microvolt = <1350000>;
+					regulator-init-microvolt = <900000>;
+					regulator-ramp-delay = <6001>;
+					regulator-initial-mode = <2>;
+					regulator-name = "vdd_gpu";
+					phandle = <104>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				DCDC_REG3 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-initial-mode = <2>;
+					regulator-name = "vcc_ddr";
+					phandle = <352>;
+
+					regulator-state-mem {
+						regulator-on-in-suspend;
+					};
+				};
+
+				DCDC_REG4 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <500000>;
+					regulator-max-microvolt = <1350000>;
+					regulator-init-microvolt = <900000>;
+					regulator-ramp-delay = <6001>;
+					regulator-initial-mode = <2>;
+					regulator-name = "vdd_npu";
+					phandle = <99>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				LDO_REG1 {
+					regulator-boot-on;
+					regulator-always-on;
+					regulator-min-microvolt = <900000>;
+					regulator-max-microvolt = <900000>;
+					regulator-name = "vdda0v9_image";
+					phandle = <353>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				LDO_REG2 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <900000>;
+					regulator-max-microvolt = <900000>;
+					regulator-name = "vdda_0v9";
+					phandle = <354>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				LDO_REG3 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <900000>;
+					regulator-max-microvolt = <900000>;
+					regulator-name = "vdda0v9_pmu";
+					phandle = <355>;
+
+					regulator-state-mem {
+						regulator-on-in-suspend;
+						regulator-suspend-microvolt = <900000>;
+					};
+				};
+
+				LDO_REG4 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <3000000>;
+					regulator-max-microvolt = <3000000>;
+					regulator-name = "vccio_acodec";
+					phandle = <43>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				LDO_REG5 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <1800000>;
+					regulator-max-microvolt = <3300000>;
+					regulator-name = "vccio_sd";
+					phandle = <44>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				LDO_REG6 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <3300000>;
+					regulator-max-microvolt = <3300000>;
+					regulator-name = "vcc3v3_pmu";
+					phandle = <42>;
+
+					regulator-state-mem {
+						regulator-on-in-suspend;
+						regulator-suspend-microvolt = <3300000>;
+					};
+				};
+
+				LDO_REG7 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <1800000>;
+					regulator-max-microvolt = <1800000>;
+					regulator-name = "vcca_1v8";
+					phandle = <259>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				LDO_REG8 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <1800000>;
+					regulator-max-microvolt = <1800000>;
+					regulator-name = "vcca1v8_pmu";
+					phandle = <356>;
+
+					regulator-state-mem {
+						regulator-on-in-suspend;
+						regulator-suspend-microvolt = <1800000>;
+					};
+				};
+
+				LDO_REG9 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <1800000>;
+					regulator-max-microvolt = <1800000>;
+					regulator-name = "vcca1v8_image";
+					phandle = <357>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				DCDC_REG5 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-min-microvolt = <1800000>;
+					regulator-max-microvolt = <1800000>;
+					regulator-name = "vcc_1v8";
+					phandle = <45>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				SWITCH_REG1 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-name = "vcc_3v3";
+					phandle = <46>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+
+				SWITCH_REG2 {
+					regulator-always-on;
+					regulator-boot-on;
+					regulator-name = "vcc3v3_sd";
+					phandle = <174>;
+
+					regulator-state-mem {
+						regulator-off-in-suspend;
+					};
+				};
+			};
+
+			codec {
+				#sound-dai-cells = <0>;
+				compatible = "rockchip,rk809-codec\0rockchip,rk817-codec";
+				clocks = <31 419>;
+				clock-names = "mclk";
+				assigned-clocks = <31 419 31 422>;
+				assigned-clock-rates = <12288000>;
+				assigned-clock-parents = <31 72 31 72>;
+				pinctrl-names = "default";
+				pinctrl-0 = <63>;
+				hp-volume = <20>;
+				spk-volume = <3>;
+				mic-in-differential;
+				status = "okay";
+				phandle = <289>;
+			};
+		};
+	};
+
+	serial@fdd50000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4258594816 0 256>;
+		interrupts = <0 116 4>;
+		clocks = <50 11 50 44>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 0 64 1>;
+		pinctrl-names = "default";
+		pinctrl-0 = <65>;
+		status = "disabled";
+		phandle = <358>;
+	};
+
+	pwm@fdd70000 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4258725888 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <66>;
+		clocks = <50 13 50 48>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <359>;
+	};
+
+	pwm@fdd70010 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4258725904 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <67>;
+		clocks = <50 13 50 48>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <360>;
+	};
+
+	pwm@fdd70020 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4258725920 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <68>;
+		clocks = <50 13 50 48>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <361>;
+	};
+
+	pwm@fdd70030 {
+		compatible = "rockchip,remotectl-pwm";
+		reg = <0 4258725936 0 16>;
+		interrupts = <0 82 4 0 86 4>;
+		#pwm-cells = <3>;
+		pinctrl-names = "default";
+		pinctrl-0 = <69>;
+		clocks = <50 13 50 48>;
+		clock-names = "pwm\0pclk";
+		status = "okay";
+		remote_pwm_id = <3>;
+		handle_cpu_id = <1>;
+		remote_support_psci = <0>;
+		phandle = <362>;
+
+		ir_key1 {
+			rockchip,usercode = <16448>;
+			rockchip,key_table = <242 232 186 158 244 103 241 108 239 105 238 106 189 102 234 115 227 114 226 217 178 116 188 113 236 139 191 400 224 401 225 402 233 183 230 248 232 185 231 186 240 388 190 373>;
+		};
+
+		ir_key2 {
+			rockchip,usercode = <65280>;
+			rockchip,key_table = <249 102 191 158 251 139 170 232 185 103 233 108 184 105 234 106 235 114 239 115 247 113 231 116 252 116 169 114 168 114 224 114 165 114 171 183 183 388 232 388 248 184 175 185 237 114 238 186 179 114 241 114 242 114 243 217 180 114 190 217>;
+		};
+
+		ir_key3 {
+			rockchip,usercode = <7628>;
+			rockchip,key_table = <238 232 240 158 248 103 187 108 239 105 237 106 252 102 241 115 253 114 183 217 255 116 243 113 191 139 249 401 245 402 179 388 190 2 186 3 178 4 189 5 249 6 177 7 252 8 248 9 176 10 182 11 181 14>;
+		};
+	};
+
+	power-management@fdd90000 {
+		compatible = "rockchip,rk3568-pmu\0syscon\0simple-mfd";
+		reg = <0 4258856960 0 4096>;
+		phandle = <363>;
+
+		power-controller {
+			compatible = "rockchip,rk3568-power-controller";
+			#power-domain-cells = <1>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+			status = "okay";
+			phandle = <33>;
+
+			pd_npu@6 {
+				reg = <6>;
+				clocks = <31 39 31 37 31 38>;
+				pm_qos = <70>;
+			};
+
+			pd_gpu@7 {
+				reg = <7>;
+				clocks = <31 25 31 26>;
+				pm_qos = <71>;
+			};
+
+			pd_vi@8 {
+				reg = <8>;
+				clocks = <31 204 31 205>;
+				pm_qos = <72 73 74>;
+			};
+
+			pd_vo@9 {
+				reg = <9>;
+				clocks = <31 218 31 219 31 220>;
+				pm_qos = <75 76 77>;
+			};
+
+			pd_rga@10 {
+				reg = <10>;
+				clocks = <31 241 31 242>;
+				pm_qos = <78 79 80 81 82 83>;
+			};
+
+			pd_vpu@11 {
+				reg = <11>;
+				clocks = <31 237>;
+				pm_qos = <84>;
+			};
+
+			pd_rkvdec@13 {
+				clocks = <31 263>;
+				reg = <13>;
+				pm_qos = <85>;
+			};
+
+			pd_rkvenc@14 {
+				reg = <14>;
+				clocks = <31 258>;
+				pm_qos = <86 87 88>;
+			};
+
+			pd_pipe@15 {
+				reg = <15>;
+				clocks = <31 127>;
+				pm_qos = <89 90 91 92 93 94 95 96>;
+			};
+		};
+	};
+
+	pvtm@fde00000 {
+		compatible = "rockchip,rk3568-core-pvtm";
+		reg = <0 4259315712 0 256>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		pvtm@0 {
+			reg = <0>;
+			clocks = <31 19 31 450>;
+			clock-names = "clk\0pclk";
+			resets = <31 26 31 25>;
+			reset-names = "rts\0rst-p";
+			thermal-zone = "soc-thermal";
+		};
+	};
+
+	npu@fde40000 {
+		compatible = "rockchip,rk3568-rknpu\0rockchip,rknpu";
+		reg = <0 4259577856 0 65536>;
+		interrupts = <0 151 4>;
+		clocks = <2 2 31 35 31 40 31 41>;
+		clock-names = "scmi_clk\0clk\0aclk\0hclk";
+		assigned-clocks = <31 35>;
+		assigned-clock-rates = <600000000>;
+		resets = <31 43 31 44>;
+		reset-names = "srst_a\0srst_h";
+		power-domains = <33 6>;
+		operating-points-v2 = <97>;
+		iommus = <98>;
+		status = "okay";
+		rknpu-supply = <99>;
+		phandle = <364>;
+	};
+
+	npu-opp-table {
+		compatible = "operating-points-v2";
+		mbist-vmin = <825000 900000 950000>;
+		nvmem-cells = <100 7 8>;
+		nvmem-cell-names = "leakage\0pvtm\0mbist-vmin";
+		rockchip,temp-hysteresis = <5000>;
+		rockchip,low-temp = <0>;
+		rockchip,low-temp-adjust-volt = <0 700 50000>;
+		rockchip,pvtm-voltage-sel = <0 84000 0 84001 91000 1 91001 100000 2>;
+		rockchip,pvtm-ch = <0 5>;
+		phandle = <97>;
+
+		opp-200000000 {
+			opp-hz = <0 200000000>;
+			opp-microvolt = <850000 850000 1000000>;
+			opp-microvolt-L0 = <850000 850000 1000000>;
+			opp-microvolt-L1 = <825000 825000 1000000>;
+			opp-microvolt-L2 = <825000 825000 1000000>;
+		};
+
+		opp-300000000 {
+			opp-hz = <0 297000000>;
+			opp-microvolt = <850000 850000 1000000>;
+			opp-microvolt-L0 = <850000 850000 1000000>;
+			opp-microvolt-L1 = <825000 825000 1000000>;
+			opp-microvolt-L2 = <825000 825000 1000000>;
+		};
+
+		opp-400000000 {
+			opp-hz = <0 400000000>;
+			opp-microvolt = <850000 850000 1000000>;
+			opp-microvolt-L0 = <850000 850000 1000000>;
+			opp-microvolt-L1 = <825000 825000 1000000>;
+			opp-microvolt-L2 = <825000 825000 1000000>;
+		};
+
+		opp-600000000 {
+			opp-hz = <0 600000000>;
+			opp-microvolt = <875000 875000 1000000>;
+			opp-microvolt-L0 = <875000 875000 1000000>;
+			opp-microvolt-L1 = <825000 825000 1000000>;
+			opp-microvolt-L2 = <825000 825000 1000000>;
+		};
+
+		opp-700000000 {
+			opp-hz = <0 700000000>;
+			opp-microvolt = <900000 900000 1000000>;
+			opp-microvolt-L0 = <900000 900000 1000000>;
+			opp-microvolt-L1 = <850000 850000 1000000>;
+			opp-microvolt-L2 = <850000 850000 1000000>;
+		};
+
+		opp-800000000 {
+			opp-hz = <0 800000000>;
+			opp-microvolt = <925000 925000 1000000>;
+			opp-microvolt-L0 = <925000 925000 1000000>;
+			opp-microvolt-L1 = <875000 875000 1000000>;
+			opp-microvolt-L2 = <875000 875000 1000000>;
+		};
+
+		opp-900000000 {
+			opp-hz = <0 900000000>;
+			opp-microvolt = <975000 975000 1000000>;
+			opp-microvolt-L0 = <975000 975000 1000000>;
+			opp-microvolt-L1 = <925000 925000 1000000>;
+			opp-microvolt-L2 = <900000 900000 1000000>;
+		};
+
+		opp-1000000000 {
+			opp-hz = <0 1000000000>;
+			opp-microvolt = <1000000 1000000 1000000>;
+			opp-microvolt-L0 = <1000000 1000000 1000000>;
+			opp-microvolt-L1 = <950000 950000 1000000>;
+			opp-microvolt-L2 = <925000 925000 1000000>;
+			status = "disabled";
+		};
+	};
+
+	bus-npu {
+		compatible = "rockchip,rk3568-bus";
+		rockchip,busfreq-policy = "clkfreq";
+		clocks = <2 2>;
+		clock-names = "bus";
+		operating-points-v2 = <101>;
+		status = "okay";
+		bus-supply = <102>;
+		pvtm-supply = <5>;
+		phandle = <365>;
+	};
+
+	bus-npu-opp-table {
+		compatible = "operating-points-v2";
+		opp-shared;
+		nvmem-cells = <7>;
+		nvmem-cell-names = "pvtm";
+		rockchip,pvtm-voltage-sel = <0 84000 0 84001 91000 1 91001 100000 2>;
+		rockchip,pvtm-ch = <0 5>;
+		phandle = <101>;
+
+		opp-700000000 {
+			opp-hz = <0 700000000>;
+			opp-microvolt = <900000>;
+			opp-microvolt-L0 = <900000>;
+			opp-microvolt-L1 = <850000>;
+			opp-microvolt-L2 = <850000>;
+		};
+
+		opp-900000000 {
+			opp-hz = <0 900000000>;
+			opp-microvolt = <900000>;
+		};
+
+		opp-1000000000 {
+			opp-hz = <0 1000000000>;
+			opp-microvolt = <950000>;
+			opp-microvolt-L0 = <950000>;
+			opp-microvolt-L1 = <925000>;
+			opp-microvolt-L2 = <900000>;
+		};
+	};
+
+	iommu@fde4b000 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4259622912 0 64>;
+		interrupts = <0 151 4>;
+		interrupt-names = "rknpu_mmu";
+		clocks = <31 40 31 41>;
+		clock-names = "aclk\0iface";
+		power-domains = <33 6>;
+		#iommu-cells = <0>;
+		status = "okay";
+		phandle = <98>;
+	};
+
+	gpu@fde60000 {
+		compatible = "arm,mali-bifrost";
+		reg = <0 4259708928 0 16384>;
+		interrupts = <0 39 4 0 41 4 0 40 4>;
+		interrupt-names = "GPU\0MMU\0JOB";
+		upthreshold = <40>;
+		downdifferential = <10>;
+		clocks = <2 1 31 27>;
+		clock-names = "clk_mali\0clk_gpu";
+		power-domains = <33 7>;
+		#cooling-cells = <2>;
+		operating-points-v2 = <103>;
+		status = "okay";
+		mali-supply = <104>;
+		phandle = <29>;
+
+		power-model {
+			compatible = "simple-power-model";
+			leakage-range = <5 15>;
+			ls = <4294943294 22823 0>;
+			static-coefficient = <100000>;
+			dynamic-coefficient = <953>;
+			ts = <4294858406 63610 4294965941 20>;
+			thermal-zone = "gpu-thermal";
+			phandle = <366>;
+		};
+	};
+
+	opp-table2 {
+		compatible = "operating-points-v2";
+		mbist-vmin = <825000 900000 950000>;
+		nvmem-cells = <105 7 8>;
+		nvmem-cell-names = "leakage\0pvtm\0mbist-vmin";
+		rockchip,pvtm-voltage-sel = <0 84000 0 84001 91000 1 91001 100000 2>;
+		rockchip,pvtm-ch = <0 5>;
+		phandle = <103>;
+
+		opp-200000000 {
+			opp-hz = <0 200000000>;
+			opp-microvolt = <850000>;
+			opp-microvolt-L0 = <850000>;
+			opp-microvolt-L1 = <825000>;
+			opp-microvolt-L2 = <825000>;
+		};
+
+		opp-300000000 {
+			opp-hz = <0 300000000>;
+			opp-microvolt = <850000>;
+			opp-microvolt-L0 = <850000>;
+			opp-microvolt-L1 = <825000>;
+			opp-microvolt-L2 = <825000>;
+		};
+
+		opp-400000000 {
+			opp-hz = <0 400000000>;
+			opp-microvolt = <850000>;
+			opp-microvolt-L0 = <850000>;
+			opp-microvolt-L1 = <825000>;
+			opp-microvolt-L2 = <825000>;
+		};
+
+		opp-600000000 {
+			opp-hz = <0 600000000>;
+			opp-microvolt = <875000>;
+			opp-microvolt-L0 = <875000>;
+			opp-microvolt-L1 = <825000>;
+			opp-microvolt-L2 = <825000>;
+		};
+
+		opp-700000000 {
+			opp-hz = <0 700000000>;
+			opp-microvolt = <950000>;
+			opp-microvolt-L0 = <950000>;
+			opp-microvolt-L1 = <900000>;
+			opp-microvolt-L2 = <850000>;
+		};
+
+		opp-800000000 {
+			opp-hz = <0 800000000>;
+			opp-microvolt = <1000000>;
+			opp-microvolt-L0 = <1000000>;
+			opp-microvolt-L1 = <950000>;
+			opp-microvolt-L2 = <900000>;
+		};
+	};
+
+	pvtm@fde80000 {
+		compatible = "rockchip,rk3568-gpu-pvtm";
+		reg = <0 4259840000 0 256>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		pvtm@1 {
+			reg = <1>;
+			clocks = <31 30 31 29>;
+			clock-names = "clk\0pclk";
+			resets = <31 36 31 35>;
+			reset-names = "rts\0rst-p";
+			thermal-zone = "gpu-thermal";
+		};
+	};
+
+	pvtm@fde90000 {
+		compatible = "rockchip,rk3568-npu-pvtm";
+		reg = <0 4259905536 0 256>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		pvtm@2 {
+			reg = <2>;
+			clocks = <31 43 31 42 31 37>;
+			clock-names = "clk\0pclk\0hclk";
+			resets = <31 46 31 45>;
+			reset-names = "rts\0rst-p";
+			thermal-zone = "soc-thermal";
+		};
+	};
+
+	vdpu@fdea0400 {
+		compatible = "rockchip,vpu-decoder-v2";
+		reg = <0 4259972096 0 1024>;
+		interrupts = <0 139 4>;
+		interrupt-names = "irq_dec";
+		clocks = <31 238 31 239>;
+		clock-names = "aclk_vcodec\0hclk_vcodec";
+		resets = <31 282 31 283>;
+		reset-names = "video_a\0video_h";
+		iommus = <106>;
+		power-domains = <33 11>;
+		rockchip,srv = <107>;
+		rockchip,taskqueue-node = <0>;
+		rockchip,resetgroup-node = <0>;
+		status = "okay";
+		phandle = <367>;
+	};
+
+	iommu@fdea0800 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4259973120 0 64>;
+		interrupts = <0 138 4>;
+		interrupt-names = "vdpu_mmu";
+		clock-names = "aclk\0iface";
+		clocks = <31 238 31 239>;
+		power-domains = <33 11>;
+		#iommu-cells = <0>;
+		status = "okay";
+		phandle = <106>;
+	};
+
+	rk_rga@fdeb0000 {
+		compatible = "rockchip,rga2";
+		reg = <0 4260036608 0 4096>;
+		interrupts = <0 90 4>;
+		clocks = <31 243 31 244 31 245>;
+		clock-names = "aclk_rga\0hclk_rga\0clk_rga";
+		power-domains = <33 10>;
+		status = "okay";
+		phandle = <368>;
+	};
+
+	ebc@fdec0000 {
+		compatible = "rockchip,rk3568-ebc-tcon";
+		reg = <0 4260102144 0 20480>;
+		interrupts = <0 17 4>;
+		clocks = <31 249 31 250>;
+		clock-names = "hclk\0dclk";
+		power-domains = <33 10>;
+		rockchip,grf = <51>;
+		pinctrl-names = "default";
+		pinctrl-0 = <108>;
+		status = "disabled";
+		phandle = <369>;
+	};
+
+	jpegd@fded0000 {
+		compatible = "rockchip,rkv-jpeg-decoder-v1";
+		reg = <0 4260167680 0 1024>;
+		interrupts = <0 62 4>;
+		clocks = <31 251 31 252>;
+		clock-names = "aclk_vcodec\0hclk_vcodec";
+		rockchip,disable-auto-freq;
+		resets = <31 300 31 301>;
+		reset-names = "video_a\0video_h";
+		iommus = <109>;
+		rockchip,srv = <107>;
+		rockchip,taskqueue-node = <1>;
+		rockchip,resetgroup-node = <1>;
+		power-domains = <33 10>;
+		status = "okay";
+		phandle = <370>;
+	};
+
+	iommu@fded0480 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4260168832 0 64>;
+		interrupts = <0 61 4>;
+		interrupt-names = "jpegd_mmu";
+		clock-names = "aclk\0iface";
+		clocks = <31 251 31 252>;
+		power-domains = <33 10>;
+		#iommu-cells = <0>;
+		status = "okay";
+		phandle = <109>;
+	};
+
+	vepu@fdee0000 {
+		compatible = "rockchip,vpu-encoder-v2";
+		reg = <0 4260233216 0 1024>;
+		interrupts = <0 64 4>;
+		clocks = <31 253 31 254>;
+		clock-names = "aclk_vcodec\0hclk_vcodec";
+		rockchip,disable-auto-freq;
+		resets = <31 302 31 303>;
+		reset-names = "video_a\0video_h";
+		iommus = <110>;
+		rockchip,srv = <107>;
+		rockchip,taskqueue-node = <2>;
+		rockchip,resetgroup-node = <2>;
+		power-domains = <33 10>;
+		status = "okay";
+		phandle = <371>;
+	};
+
+	iommu@fdee0800 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4260235264 0 64>;
+		interrupts = <0 63 4>;
+		interrupt-names = "vepu_mmu";
+		clock-names = "aclk\0iface";
+		clocks = <31 253 31 254>;
+		power-domains = <33 10>;
+		#iommu-cells = <0>;
+		status = "okay";
+		phandle = <110>;
+	};
+
+	iep@fdef0000 {
+		compatible = "rockchip,iep-v2";
+		reg = <0 4260298752 0 1280>;
+		interrupts = <0 56 4>;
+		clocks = <31 246 31 247 31 248>;
+		clock-names = "aclk\0hclk\0sclk";
+		resets = <31 295 31 296 31 297>;
+		reset-names = "rst_a\0rst_h\0rst_s";
+		power-domains = <33 10>;
+		rockchip,srv = <107>;
+		rockchip,taskqueue-node = <5>;
+		rockchip,resetgroup-node = <5>;
+		iommus = <111>;
+		status = "okay";
+		phandle = <372>;
+	};
+
+	iommu@fdef0800 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4260300800 0 256>;
+		interrupts = <0 56 4>;
+		interrupt-names = "iep_mmu";
+		clocks = <31 246 31 247>;
+		clock-names = "aclk\0iface";
+		#iommu-cells = <0>;
+		power-domains = <33 10>;
+		status = "okay";
+		phandle = <111>;
+	};
+
+	eink@fdf00000 {
+		compatible = "rockchip,rk3568-eink-tcon";
+		reg = <0 4260364288 0 116>;
+		interrupts = <0 178 4>;
+		clocks = <31 255 31 256>;
+		clock-names = "pclk\0hclk";
+		status = "disabled";
+		phandle = <373>;
+	};
+
+	rkvenc@fdf40000 {
+		compatible = "rockchip,rkv-encoder-v1";
+		reg = <0 4260626432 0 1024>;
+		interrupts = <0 140 4>;
+		interrupt-names = "irq_enc";
+		clocks = <31 259 31 260 31 261>;
+		clock-names = "aclk_vcodec\0hclk_vcodec\0clk_core";
+		rockchip,normal-rates = <297000000 0 297000000>;
+		resets = <31 307 31 308 31 309>;
+		reset-names = "video_a\0video_h\0video_core";
+		assigned-clocks = <31 259 31 261>;
+		assigned-clock-rates = <297000000 297000000>;
+		iommus = <112>;
+		node-name = "rkvenc";
+		rockchip,srv = <107>;
+		rockchip,taskqueue-node = <3>;
+		rockchip,resetgroup-node = <3>;
+		power-domains = <33 14>;
+		operating-points-v2 = <113>;
+		status = "okay";
+		venc-supply = <102>;
+		phandle = <374>;
+	};
+
+	rkvenc-opp-table {
+		compatible = "operating-points-v2";
+		nvmem-cells = <7>;
+		nvmem-cell-names = "pvtm";
+		rockchip,pvtm-voltage-sel = <0 84000 0 84001 91000 1 91001 100000 2>;
+		rockchip,pvtm-ch = <0 5>;
+		phandle = <113>;
+
+		opp-297000000 {
+			opp-hz = <0 297000000>;
+			opp-microvolt = <900000>;
+			opp-microvolt-L0 = <900000>;
+			opp-microvolt-L1 = <850000>;
+			opp-microvolt-L2 = <850000>;
+		};
+
+		opp-400000000 {
+			opp-hz = <0 400000000>;
+			opp-microvolt = <950000>;
+			opp-microvolt-L0 = <950000>;
+			opp-microvolt-L1 = <925000>;
+			opp-microvolt-L2 = <900000>;
+		};
+	};
+
+	iommu@fdf40f00 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4260630272 0 64 0 4260630336 0 64>;
+		interrupts = <0 141 4 0 142 4>;
+		interrupt-names = "rkvenc_mmu0\0rkvenc_mmu1";
+		clocks = <31 259 31 260>;
+		clock-names = "aclk\0iface";
+		rockchip,disable-mmu-reset;
+		rockchip,enable-cmd-retry;
+		#iommu-cells = <0>;
+		power-domains = <33 14>;
+		status = "okay";
+		phandle = <112>;
+	};
+
+	rkvdec@fdf80200 {
+		compatible = "rockchip,rkv-decoder-rk3568\0rockchip,rkv-decoder-v2";
+		reg = <0 4260889088 0 1024 0 4260888832 0 256>;
+		reg-names = "regs\0link";
+		interrupts = <0 91 4>;
+		interrupt-names = "irq_dec";
+		clocks = <31 264 31 265 31 266 31 267 31 268>;
+		clock-names = "aclk_vcodec\0hclk_vcodec\0clk_cabac\0clk_core\0clk_hevc_cabac";
+		rockchip,normal-rates = <297000000 0 297000000 297000000 600000000>;
+		rockchip,advanced-rates = <396000000 0 396000000 396000000 600000000>;
+		rockchip,default-max-load = <2088960>;
+		resets = <31 322 31 323 31 324 31 325 31 326>;
+		assigned-clocks = <31 264 31 266 31 267 31 268>;
+		assigned-clock-rates = <297000000 297000000 297000000 297000000>;
+		reset-names = "video_a\0video_h\0video_cabac\0video_core\0video_hevc_cabac";
+		power-domains = <33 13>;
+		operating-points-v2 = <114>;
+		vdec-supply = <102>;
+		iommus = <115>;
+		rockchip,srv = <107>;
+		rockchip,taskqueue-node = <4>;
+		rockchip,resetgroup-node = <4>;
+		rockchip,sram = <116>;
+		rockchip,rcb-iova = <268435456 65536>;
+		rockchip,rcb-min-width = <512>;
+		rockchip,task-capacity = <16>;
+		status = "okay";
+		phandle = <375>;
+	};
+
+	rkvdec-opp-table {
+		compatible = "operating-points-v2";
+		nvmem-cells = <117 7>;
+		nvmem-cell-names = "leakage\0pvtm";
+		rockchip,leakage-voltage-sel = <1 80 0 81 254 1>;
+		rockchip,pvtm-voltage-sel = <0 84000 0 84001 100000 1>;
+		rockchip,pvtm-ch = <0 5>;
+		phandle = <114>;
+
+		opp-297000000 {
+			opp-hz = <0 297000000>;
+			opp-microvolt = <900000>;
+			opp-microvolt-L0 = <900000>;
+			opp-microvolt-L1 = <850000>;
+		};
+
+		opp-400000000 {
+			opp-hz = <0 400000000>;
+			opp-microvolt = <900000>;
+		};
+	};
+
+	iommu@fdf80800 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4260890624 0 64 0 4260890688 0 64>;
+		interrupts = <0 92 4>;
+		interrupt-names = "rkvdec_mmu";
+		clocks = <31 264 31 265>;
+		clock-names = "aclk\0iface";
+		power-domains = <33 13>;
+		#iommu-cells = <0>;
+		status = "okay";
+		phandle = <115>;
+	};
+
+	mipi-csi2@fdfb0000 {
+		compatible = "rockchip,rk3568-mipi-csi2";
+		reg = <0 4261085184 0 65536>;
+		reg-names = "csihost_regs";
+		interrupts = <0 8 4 0 9 4>;
+		interrupt-names = "csi-intr1\0csi-intr2";
+		clocks = <31 213>;
+		clock-names = "pclk_csi2host";
+		resets = <31 255>;
+		reset-names = "srst_csihost_p";
+		status = "disabled";
+		phandle = <376>;
+	};
+
+	rkcif@fdfe0000 {
+		compatible = "rockchip,rk3568-cif";
+		reg = <0 4261281792 0 32768>;
+		reg-names = "cif_regs";
+		interrupts = <0 146 4>;
+		interrupt-names = "cif-intr";
+		clocks = <31 206 31 207 31 208 31 209>;
+		clock-names = "aclk_cif\0hclk_cif\0dclk_cif\0iclk_cif_g";
+		resets = <31 247 31 248 31 249 31 251 31 250>;
+		reset-names = "rst_cif_a\0rst_cif_h\0rst_cif_d\0rst_cif_p\0rst_cif_i";
+		assigned-clocks = <31 208>;
+		assigned-clock-rates = <300000000>;
+		power-domains = <33 8>;
+		rockchip,grf = <51>;
+		iommus = <118>;
+		status = "disabled";
+		phandle = <119>;
+	};
+
+	iommu@fdfe0800 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4261283840 0 256>;
+		interrupts = <0 146 4>;
+		interrupt-names = "cif_mmu";
+		clocks = <31 206 31 207>;
+		clock-names = "aclk\0iface";
+		power-domains = <33 8>;
+		rockchip,disable-mmu-reset;
+		#iommu-cells = <0>;
+		status = "disabled";
+		phandle = <118>;
+	};
+
+	rkcif_dvp {
+		compatible = "rockchip,rkcif-dvp";
+		rockchip,hw = <119>;
+		status = "disabled";
+		phandle = <120>;
+	};
+
+	rkcif_dvp_sditf {
+		compatible = "rockchip,rkcif-sditf";
+		rockchip,cif = <120>;
+		status = "disabled";
+		phandle = <377>;
+	};
+
+	rkcif_mipi_lvds {
+		compatible = "rockchip,rkcif-mipi-lvds";
+		rockchip,hw = <119>;
+		status = "disabled";
+		phandle = <121>;
+	};
+
+	rkcif_mipi_lvds_sditf {
+		compatible = "rockchip,rkcif-sditf";
+		rockchip,cif = <121>;
+		status = "disabled";
+		phandle = <378>;
+	};
+
+	rkisp@fdff0000 {
+		compatible = "rockchip,rk3568-rkisp";
+		reg = <0 4261347328 0 65536>;
+		interrupts = <0 57 4 0 58 4 0 60 4>;
+		interrupt-names = "mipi_irq\0mi_irq\0isp_irq";
+		clocks = <31 210 31 211 31 212>;
+		clock-names = "aclk_isp\0hclk_isp\0clk_isp";
+		resets = <31 253 31 252>;
+		reset-names = "isp\0isp-h";
+		rockchip,grf = <51>;
+		power-domains = <33 8>;
+		iommus = <122>;
+		rockchip,iq-feature = <1019 4294862847>;
+		status = "disabled";
+		phandle = <123>;
+	};
+
+	iommu@fdff1a00 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4261353984 0 256>;
+		interrupts = <0 59 4>;
+		interrupt-names = "isp_mmu";
+		clocks = <31 210 31 211>;
+		clock-names = "aclk\0iface";
+		power-domains = <33 8>;
+		#iommu-cells = <0>;
+		rockchip,disable-mmu-reset;
+		status = "disabled";
+		phandle = <122>;
+	};
+
+	rkisp-vir0 {
+		compatible = "rockchip,rkisp-vir";
+		rockchip,hw = <123>;
+		status = "disabled";
+		phandle = <379>;
+	};
+
+	rkisp-vir1 {
+		compatible = "rockchip,rkisp-vir";
+		rockchip,hw = <123>;
+		status = "disabled";
+		phandle = <380>;
+	};
+
+	ethernet@fe010000 {
+		compatible = "rockchip,rk3568-gmac\0snps,dwmac-4.20a";
+		reg = <0 4261478400 0 65536>;
+		interrupts = <0 32 4 0 29 4>;
+		interrupt-names = "macirq\0eth_wake_irq";
+		rockchip,grf = <51>;
+		clocks = <31 390 31 393 31 393 31 199 31 195 31 196 31 393 31 200 31 172>;
+		clock-names = "stmmaceth\0mac_clk_rx\0mac_clk_tx\0clk_mac_refout\0aclk_mac\0pclk_mac\0clk_mac_speed\0ptp_ref\0pclk_xpcs";
+		resets = <31 236>;
+		reset-names = "stmmaceth";
+		snps,mixed-burst;
+		snps,tso;
+		snps,axi-config = <124>;
+		snps,mtl-rx-config = <125>;
+		snps,mtl-tx-config = <126>;
+		status = "disabled";
+		phandle = <381>;
+
+		mdio {
+			compatible = "snps,dwmac-mdio";
+			#address-cells = <1>;
+			#size-cells = <0>;
+			phandle = <382>;
+		};
+
+		stmmac-axi-config {
+			snps,wr_osr_lmt = <4>;
+			snps,rd_osr_lmt = <8>;
+			snps,blen = <0 0 0 0 16 8 4>;
+			phandle = <124>;
+		};
+
+		rx-queues-config {
+			snps,rx-queues-to-use = <1>;
+			phandle = <125>;
+
+			queue0 {
+			};
+		};
+
+		tx-queues-config {
+			snps,tx-queues-to-use = <1>;
+			phandle = <126>;
+
+			queue0 {
+			};
+		};
+	};
+
+	vop@fe040000 {
+		compatible = "rockchip,rk3568-vop";
+		reg = <0 4261675008 0 12288 0 4261691392 0 4096>;
+		reg-names = "regs\0gamma_lut";
+		rockchip,grf = <51>;
+		interrupts = <0 148 4>;
+		clocks = <31 221 31 222 31 223 31 224 31 225>;
+		clock-names = "aclk_vop\0hclk_vop\0dclk_vp0\0dclk_vp1\0dclk_vp2";
+		iommus = <127>;
+		power-domains = <33 9>;
+		status = "okay";
+		assigned-clocks = <31 223 31 224>;
+		assigned-clock-parents = <50 2 31 5>;
+		support-multi-area;
+		phandle = <383>;
+
+		ports {
+			#address-cells = <1>;
+			#size-cells = <0>;
+			phandle = <18>;
+
+			port@0 {
+				#address-cells = <1>;
+				#size-cells = <0>;
+				reg = <0>;
+				phandle = <384>;
+
+				endpoint@0 {
+					reg = <0>;
+					remote-endpoint = <128>;
+					phandle = <20>;
+				};
+
+				endpoint@1 {
+					reg = <1>;
+					remote-endpoint = <129>;
+					phandle = <145>;
+				};
+
+				endpoint@2 {
+					reg = <2>;
+					remote-endpoint = <130>;
+					phandle = <22>;
+				};
+
+				endpoint@3 {
+					reg = <3>;
+					remote-endpoint = <131>;
+					phandle = <153>;
+				};
+			};
+
+			port@1 {
+				#address-cells = <1>;
+				#size-cells = <0>;
+				reg = <1>;
+				phandle = <385>;
+
+				endpoint@0 {
+					reg = <0>;
+					remote-endpoint = <132>;
+					phandle = <139>;
+				};
+
+				endpoint@1 {
+					reg = <1>;
+					remote-endpoint = <133>;
+					phandle = <21>;
+				};
+
+				endpoint@2 {
+					reg = <2>;
+					remote-endpoint = <134>;
+					phandle = <155>;
+				};
+
+				endpoint@3 {
+					reg = <3>;
+					remote-endpoint = <135>;
+					phandle = <23>;
+				};
+
+				endpoint@4 {
+					reg = <4>;
+					remote-endpoint = <136>;
+					phandle = <24>;
+				};
+			};
+
+			port@2 {
+				#address-cells = <1>;
+				#size-cells = <0>;
+				reg = <2>;
+				phandle = <386>;
+
+				endpoint@0 {
+					reg = <0>;
+					remote-endpoint = <137>;
+					phandle = <48>;
+				};
+
+				endpoint@1 {
+					reg = <1>;
+					remote-endpoint = <138>;
+					phandle = <25>;
+				};
+			};
+		};
+	};
+
+	iommu@fe043e00 {
+		compatible = "rockchip,iommu-v2";
+		reg = <0 4261690880 0 256 0 4261691136 0 256>;
+		interrupts = <0 148 4>;
+		interrupt-names = "vop_mmu";
+		clocks = <31 221 31 222>;
+		clock-names = "aclk\0iface";
+		#iommu-cells = <0>;
+		status = "okay";
+		phandle = <127>;
+	};
+
+	dsi@fe060000 {
+		compatible = "rockchip,rk3568-mipi-dsi";
+		reg = <0 4261806080 0 65536>;
+		interrupts = <0 68 4>;
+		clocks = <31 232 31 218 47>;
+		clock-names = "pclk\0hclk\0hs_clk";
+		resets = <31 272>;
+		reset-names = "apb";
+		phys = <47>;
+		phy-names = "mipi_dphy";
+		power-domains = <33 9>;
+		rockchip,grf = <51>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "okay";
+		phandle = <387>;
+
+		ports {
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			port@0 {
+				reg = <0>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				phandle = <388>;
+
+				endpoint@0 {
+					reg = <0>;
+					remote-endpoint = <20>;
+					status = "okay";
+					phandle = <128>;
+				};
+
+				endpoint@1 {
+					reg = <1>;
+					remote-endpoint = <139>;
+					status = "disabled";
+					phandle = <132>;
+				};
+			};
+
+			port@1 {
+				reg = <1>;
+
+				endpoint {
+					remote-endpoint = <140>;
+					phandle = <143>;
+				};
+			};
+		};
+
+		panel@0 {
+			status = "okay";
+			compatible = "simple-panel-dsi";
+			reg = <0>;
+			backlight = <141>;
+			reset-delay-ms = <60>;
+			enable-delay-ms = <60>;
+			prepare-delay-ms = <60>;
+			unprepare-delay-ms = <60>;
+			disable-delay-ms = <60>;
+			dsi,flags = <2563>;
+			dsi,format = <0>;
+			dsi,lanes = <4>;
+			panel-init-sequence = [23 00 02 fe 21 23 00 02 04 00 23 00 02 00 64 23 00 02 2a 00 23 00 02 26 64 23 00 02 54 00 23 00 02 50 64 23 00 02 7b 00 23 00 02 77 64 23 00 02 a2 00 23 00 02 9d 64 23 00 02 c9 00 23 00 02 c5 64 23 00 02 01 71 23 00 02 27 71 23 00 02 51 71 23 00 02 78 71 23 00 02 9e 71 23 00 02 c6 71 23 00 02 02 89 23 00 02 28 89 23 00 02 52 89 23 00 02 79 89 23 00 02 9f 89 23 00 02 c7 89 23 00 02 03 9e 23 00 02 29 9e 23 00 02 53 9e 23 00 02 7a 9e 23 00 02 a0 9e 23 00 02 c8 9e 23 00 02 09 00 23 00 02 05 b0 23 00 02 31 00 23 00 02 2b b0 23 00 02 5a 00 23 00 02 55 b0 23 00 02 80 00 23 00 02 7c b0 23 00 02 a7 00 23 00 02 a3 b0 23 00 02 ce 00 23 00 02 ca b0 23 00 02 06 c0 23 00 02 2d c0 23 00 02 56 c0 23 00 02 7d c0 23 00 02 a4 c0 23 00 02 cb c0 23 00 02 07 cf 23 00 02 2f cf 23 00 02 58 cf 23 00 02 7e cf 23 00 02 a5 cf 23 00 02 cc cf 23 00 02 08 dd 23 00 02 30 dd 23 00 02 59 dd 23 00 02 7f dd 23 00 02 a6 dd 23 00 02 cd dd 23 00 02 0e 15 23 00 02 0a e9 23 00 02 36 15 23 00 02 32 e9 23 00 02 5f 15 23 00 02 5b e9 23 00 02 85 15 23 00 02 81 e9 23 00 02 ad 15 23 00 02 a9 e9 23 00 02 d3 15 23 00 02 cf e9 23 00 02 0b 14 23 00 02 33 14 23 00 02 5c 14 23 00 02 82 14 23 00 02 aa 14 23 00 02 d0 14 23 00 02 0c 36 23 00 02 34 36 23 00 02 5d 36 23 00 02 83 36 23 00 02 ab 36 23 00 02 d1 36 23 00 02 0d 6b 23 00 02 35 6b 23 00 02 5e 6b 23 00 02 84 6b 23 00 02 ac 6b 23 00 02 d2 6b 23 00 02 13 5a 23 00 02 0f 94 23 00 02 3b 5a 23 00 02 37 94 23 00 02 64 5a 23 00 02 60 94 23 00 02 8a 5a 23 00 02 86 94 23 00 02 b2 5a 23 00 02 ae 94 23 00 02 d8 5a 23 00 02 d4 94 23 00 02 10 d1 23 00 02 38 d1 23 00 02 61 d1 23 00 02 87 d1 23 00 02 af d1 23 00 02 d5 d1 23 00 02 11 04 23 00 02 39 04 23 00 02 62 04 23 00 02 88 04 23 00 02 b0 04 23 00 02 d6 04 23 00 02 12 05 23 00 02 3a 05 23 00 02 63 05 23 00 02 89 05 23 00 02 b1 05 23 00 02 d7 05 23 00 02 18 aa 23 00 02 14 36 23 00 02 42 aa 23 00 02 3d 36 23 00 02 69 aa 23 00 02 65 36 23 00 02 8f aa 23 00 02 8b 36 23 00 02 b7 aa 23 00 02 b3 36 23 00 02 dd aa 23 00 02 d9 36 23 00 02 15 74 23 00 02 3f 74 23 00 02 66 74 23 00 02 8c 74 23 00 02 b4 74 23 00 02 da 74 23 00 02 16 9f 23 00 02 40 9f 23 00 02 67 9f 23 00 02 8d 9f 23 00 02 b5 9f 23 00 02 db 9f 23 00 02 17 dc 23 00 02 41 dc 23 00 02 68 dc 23 00 02 8e dc 23 00 02 b6 dc 23 00 02 dc dc 23 00 02 1d ff 23 00 02 19 03 23 00 02 47 ff 23 00 02 43 03 23 00 02 6e ff 23 00 02 6a 03 23 00 02 94 ff 23 00 02 90 03 23 00 02 bc ff 23 00 02 b8 03 23 00 02 e2 ff 23 00 02 de 03 23 00 02 1a 35 23 00 02 44 35 23 00 02 6b 35 23 00 02 91 35 23 00 02 b9 35 23 00 02 df 35 23 00 02 1b 45 23 00 02 45 45 23 00 02 6c 45 23 00 02 92 45 23 00 02 ba 45 23 00 02 e0 45 23 00 02 1c 55 23 00 02 46 55 23 00 02 6d 55 23 00 02 93 55 23 00 02 bb 55 23 00 02 e1 55 23 00 02 22 ff 23 00 02 1e 68 23 00 02 4c ff 23 00 02 48 68 23 00 02 73 ff 23 00 02 6f 68 23 00 02 99 ff 23 00 02 95 68 23 00 02 c1 ff 23 00 02 bd 68 23 00 02 e7 ff 23 00 02 e3 68 23 00 02 1f 7e 23 00 02 49 7e 23 00 02 70 7e 23 00 02 96 7e 23 00 02 be 7e 23 00 02 e4 7e 23 00 02 20 97 23 00 02 4a 97 23 00 02 71 97 23 00 02 97 97 23 00 02 bf 97 23 00 02 e5 97 23 00 02 21 b5 23 00 02 4b b5 23 00 02 72 b5 23 00 02 98 b5 23 00 02 c0 b5 23 00 02 e6 b5 23 00 02 25 f0 23 00 02 23 e8 23 00 02 4f f0 23 00 02 4d e8 23 00 02 76 f0 23 00 02 74 e8 23 00 02 9c f0 23 00 02 9a e8 23 00 02 c4 f0 23 00 02 c2 e8 23 00 02 ea f0 23 00 02 e8 e8 23 00 02 24 ff 23 00 02 4e ff 23 00 02 75 ff 23 00 02 9b ff 23 00 02 c3 ff 23 00 02 e9 ff 23 00 02 fe 3d 23 00 02 00 04 23 00 02 fe 23 23 00 02 08 82 23 00 02 0a 00 23 00 02 0b 00 23 00 02 0c 01 23 00 02 16 00 23 00 02 18 02 23 00 02 1b 04 23 00 02 19 04 23 00 02 1c 81 23 00 02 1f 00 23 00 02 20 03 23 00 02 23 04 23 00 02 21 01 23 00 02 54 63 23 00 02 55 54 23 00 02 6e 45 23 00 02 6d 36 23 00 02 fe 3d 23 00 02 55 78 23 00 02 fe 20 23 00 02 26 30 23 00 02 fe 3d 23 00 02 20 71 23 00 02 50 8f 23 00 02 51 8f 23 00 02 fe 00 23 00 02 35 00 05 78 01 11 05 1e 01 29];
+			panel-exit-sequence = <83886376 83886352>;
+			phandle = <389>;
+
+			display-timings {
+				native-mode = <142>;
+				phandle = <390>;
+
+				timing0 {
+					clock-frequency = <64454400>;
+					hactive = <1280>;
+					vactive = <720>;
+					hfront-porch = <110>;
+					hsync-len = <40>;
+					hback-porch = <10>;
+					vfront-porch = <5>;
+					vsync-len = <5>;
+					vback-porch = <16>;
+					hsync-active = <1>;
+					vsync-active = <1>;
+					de-active = <1>;
+					pixelclk-active = <1>;
+					phandle = <142>;
+				};
+			};
+
+			ports {
+				#address-cells = <1>;
+				#size-cells = <0>;
+
+				port@0 {
+					reg = <0>;
+
+					endpoint {
+						remote-endpoint = <143>;
+						phandle = <140>;
+					};
+				};
+			};
+		};
+	};
+
+	dsi@fe070000 {
+		compatible = "rockchip,rk3568-mipi-dsi";
+		reg = <0 4261871616 0 65536>;
+		interrupts = <0 69 4>;
+		clocks = <31 233 31 218 144>;
+		clock-names = "pclk\0hclk\0hs_clk";
+		resets = <31 273>;
+		reset-names = "apb";
+		phys = <144>;
+		phy-names = "mipi_dphy";
+		power-domains = <33 9>;
+		rockchip,grf = <51>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "okay";
+		phandle = <391>;
+
+		ports {
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			port@0 {
+				reg = <0>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				phandle = <392>;
+
+				endpoint@0 {
+					reg = <0>;
+					remote-endpoint = <145>;
+					status = "disabled";
+					phandle = <129>;
+				};
+
+				endpoint@1 {
+					reg = <1>;
+					remote-endpoint = <21>;
+					status = "okay";
+					phandle = <133>;
+				};
+			};
+
+			port@1 {
+				reg = <1>;
+
+				endpoint {
+					remote-endpoint = <146>;
+					phandle = <149>;
+				};
+			};
+		};
+
+		panel@0 {
+			status = "okay";
+			compatible = "simple-panel-dsi";
+			reg = <0>;
+			backlight = <147>;
+			reset-delay-ms = <60>;
+			enable-delay-ms = <60>;
+			prepare-delay-ms = <60>;
+			unprepare-delay-ms = <60>;
+			disable-delay-ms = <60>;
+			dsi,flags = <2563>;
+			dsi,format = <0>;
+			dsi,lanes = <4>;
+			panel-init-sequence = [23 00 02 fe 21 23 00 02 04 00 23 00 02 00 64 23 00 02 2a 00 23 00 02 26 64 23 00 02 54 00 23 00 02 50 64 23 00 02 7b 00 23 00 02 77 64 23 00 02 a2 00 23 00 02 9d 64 23 00 02 c9 00 23 00 02 c5 64 23 00 02 01 71 23 00 02 27 71 23 00 02 51 71 23 00 02 78 71 23 00 02 9e 71 23 00 02 c6 71 23 00 02 02 89 23 00 02 28 89 23 00 02 52 89 23 00 02 79 89 23 00 02 9f 89 23 00 02 c7 89 23 00 02 03 9e 23 00 02 29 9e 23 00 02 53 9e 23 00 02 7a 9e 23 00 02 a0 9e 23 00 02 c8 9e 23 00 02 09 00 23 00 02 05 b0 23 00 02 31 00 23 00 02 2b b0 23 00 02 5a 00 23 00 02 55 b0 23 00 02 80 00 23 00 02 7c b0 23 00 02 a7 00 23 00 02 a3 b0 23 00 02 ce 00 23 00 02 ca b0 23 00 02 06 c0 23 00 02 2d c0 23 00 02 56 c0 23 00 02 7d c0 23 00 02 a4 c0 23 00 02 cb c0 23 00 02 07 cf 23 00 02 2f cf 23 00 02 58 cf 23 00 02 7e cf 23 00 02 a5 cf 23 00 02 cc cf 23 00 02 08 dd 23 00 02 30 dd 23 00 02 59 dd 23 00 02 7f dd 23 00 02 a6 dd 23 00 02 cd dd 23 00 02 0e 15 23 00 02 0a e9 23 00 02 36 15 23 00 02 32 e9 23 00 02 5f 15 23 00 02 5b e9 23 00 02 85 15 23 00 02 81 e9 23 00 02 ad 15 23 00 02 a9 e9 23 00 02 d3 15 23 00 02 cf e9 23 00 02 0b 14 23 00 02 33 14 23 00 02 5c 14 23 00 02 82 14 23 00 02 aa 14 23 00 02 d0 14 23 00 02 0c 36 23 00 02 34 36 23 00 02 5d 36 23 00 02 83 36 23 00 02 ab 36 23 00 02 d1 36 23 00 02 0d 6b 23 00 02 35 6b 23 00 02 5e 6b 23 00 02 84 6b 23 00 02 ac 6b 23 00 02 d2 6b 23 00 02 13 5a 23 00 02 0f 94 23 00 02 3b 5a 23 00 02 37 94 23 00 02 64 5a 23 00 02 60 94 23 00 02 8a 5a 23 00 02 86 94 23 00 02 b2 5a 23 00 02 ae 94 23 00 02 d8 5a 23 00 02 d4 94 23 00 02 10 d1 23 00 02 38 d1 23 00 02 61 d1 23 00 02 87 d1 23 00 02 af d1 23 00 02 d5 d1 23 00 02 11 04 23 00 02 39 04 23 00 02 62 04 23 00 02 88 04 23 00 02 b0 04 23 00 02 d6 04 23 00 02 12 05 23 00 02 3a 05 23 00 02 63 05 23 00 02 89 05 23 00 02 b1 05 23 00 02 d7 05 23 00 02 18 aa 23 00 02 14 36 23 00 02 42 aa 23 00 02 3d 36 23 00 02 69 aa 23 00 02 65 36 23 00 02 8f aa 23 00 02 8b 36 23 00 02 b7 aa 23 00 02 b3 36 23 00 02 dd aa 23 00 02 d9 36 23 00 02 15 74 23 00 02 3f 74 23 00 02 66 74 23 00 02 8c 74 23 00 02 b4 74 23 00 02 da 74 23 00 02 16 9f 23 00 02 40 9f 23 00 02 67 9f 23 00 02 8d 9f 23 00 02 b5 9f 23 00 02 db 9f 23 00 02 17 dc 23 00 02 41 dc 23 00 02 68 dc 23 00 02 8e dc 23 00 02 b6 dc 23 00 02 dc dc 23 00 02 1d ff 23 00 02 19 03 23 00 02 47 ff 23 00 02 43 03 23 00 02 6e ff 23 00 02 6a 03 23 00 02 94 ff 23 00 02 90 03 23 00 02 bc ff 23 00 02 b8 03 23 00 02 e2 ff 23 00 02 de 03 23 00 02 1a 35 23 00 02 44 35 23 00 02 6b 35 23 00 02 91 35 23 00 02 b9 35 23 00 02 df 35 23 00 02 1b 45 23 00 02 45 45 23 00 02 6c 45 23 00 02 92 45 23 00 02 ba 45 23 00 02 e0 45 23 00 02 1c 55 23 00 02 46 55 23 00 02 6d 55 23 00 02 93 55 23 00 02 bb 55 23 00 02 e1 55 23 00 02 22 ff 23 00 02 1e 68 23 00 02 4c ff 23 00 02 48 68 23 00 02 73 ff 23 00 02 6f 68 23 00 02 99 ff 23 00 02 95 68 23 00 02 c1 ff 23 00 02 bd 68 23 00 02 e7 ff 23 00 02 e3 68 23 00 02 1f 7e 23 00 02 49 7e 23 00 02 70 7e 23 00 02 96 7e 23 00 02 be 7e 23 00 02 e4 7e 23 00 02 20 97 23 00 02 4a 97 23 00 02 71 97 23 00 02 97 97 23 00 02 bf 97 23 00 02 e5 97 23 00 02 21 b5 23 00 02 4b b5 23 00 02 72 b5 23 00 02 98 b5 23 00 02 c0 b5 23 00 02 e6 b5 23 00 02 25 f0 23 00 02 23 e8 23 00 02 4f f0 23 00 02 4d e8 23 00 02 76 f0 23 00 02 74 e8 23 00 02 9c f0 23 00 02 9a e8 23 00 02 c4 f0 23 00 02 c2 e8 23 00 02 ea f0 23 00 02 e8 e8 23 00 02 24 ff 23 00 02 4e ff 23 00 02 75 ff 23 00 02 9b ff 23 00 02 c3 ff 23 00 02 e9 ff 23 00 02 fe 3d 23 00 02 00 04 23 00 02 fe 23 23 00 02 08 82 23 00 02 0a 00 23 00 02 0b 00 23 00 02 0c 01 23 00 02 16 00 23 00 02 18 02 23 00 02 1b 04 23 00 02 19 04 23 00 02 1c 81 23 00 02 1f 00 23 00 02 20 03 23 00 02 23 04 23 00 02 21 01 23 00 02 54 63 23 00 02 55 54 23 00 02 6e 45 23 00 02 6d 36 23 00 02 fe 3d 23 00 02 55 78 23 00 02 fe 20 23 00 02 26 30 23 00 02 fe 3d 23 00 02 20 71 23 00 02 50 8f 23 00 02 51 8f 23 00 02 fe 00 23 00 02 35 00 05 78 01 11 05 1e 01 29];
+			panel-exit-sequence = <83886376 83886352>;
+			phandle = <393>;
+
+			display-timings {
+				native-mode = <148>;
+				phandle = <394>;
+
+				timing0 {
+					clock-frequency = <64454400>;
+					hactive = <1280>;
+					vactive = <720>;
+					hfront-porch = <110>;
+					hsync-len = <40>;
+					hback-porch = <10>;
+					vfront-porch = <5>;
+					vsync-len = <5>;
+					vback-porch = <16>;
+					hsync-active = <1>;
+					vsync-active = <1>;
+					de-active = <1>;
+					pixelclk-active = <1>;
+					phandle = <148>;
+				};
+			};
+
+			ports {
+				#address-cells = <1>;
+				#size-cells = <0>;
+
+				port@0 {
+					reg = <0>;
+
+					endpoint {
+						remote-endpoint = <149>;
+						phandle = <146>;
+					};
+				};
+			};
+		};
+	};
+
+	hdmi@fe0a0000 {
+		compatible = "rockchip,rk3568-dw-hdmi";
+		reg = <0 4262068224 0 131072>;
+		interrupts = <0 45 4>;
+		clocks = <31 230 31 231 31 403 50 2 31 222>;
+		clock-names = "iahb\0isfr\0cec\0ref\0hclk";
+		power-domains = <33 9>;
+		reg-io-width = <4>;
+		rockchip,grf = <51>;
+		#sound-dai-cells = <0>;
+		pinctrl-names = "default";
+		pinctrl-0 = <150 151 152>;
+		status = "disabled";
+		phandle = <395>;
+
+		ports {
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			port {
+				reg = <0>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				phandle = <396>;
+
+				endpoint@0 {
+					reg = <0>;
+					remote-endpoint = <153>;
+					status = "disabled";
+					phandle = <131>;
+				};
+
+				endpoint@1 {
+					reg = <1>;
+					remote-endpoint = <23>;
+					status = "disabled";
+					phandle = <135>;
+				};
+			};
+		};
+	};
+
+	edp@fe0c0000 {
+		compatible = "rockchip,rk3568-edp";
+		reg = <0 4262199296 0 65536>;
+		interrupts = <0 18 4>;
+		clocks = <50 41 31 234 31 235 31 218>;
+		clock-names = "dp\0pclk\0spdif\0hclk";
+		resets = <31 275 31 274>;
+		reset-names = "dp\0apb";
+		phys = <154>;
+		phy-names = "dp";
+		power-domains = <33 9>;
+		status = "disabled";
+		phandle = <397>;
+
+		ports {
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			port@0 {
+				reg = <0>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				phandle = <398>;
+
+				endpoint@0 {
+					reg = <0>;
+					remote-endpoint = <22>;
+					status = "disabled";
+					phandle = <130>;
+				};
+
+				endpoint@1 {
+					reg = <1>;
+					remote-endpoint = <155>;
+					status = "disabled";
+					phandle = <134>;
+				};
+			};
+		};
+	};
+
+	nocp-cpu@fe102000 {
+		compatible = "rockchip,rk3568-nocp";
+		reg = <0 4262469632 0 1024>;
+		phandle = <157>;
+	};
+
+	nocp-gpu-vpu-rga-venc@fe102400 {
+		compatible = "rockchip,rk3568-nocp";
+		reg = <0 4262470656 0 1024>;
+		phandle = <399>;
+	};
+
+	nocp-vdec@fe102800 {
+		compatible = "rockchip,rk3568-nocp";
+		reg = <0 4262471680 0 1024>;
+		phandle = <400>;
+	};
+
+	nocp-vi-usb-peri-pipe@fe102c00 {
+		compatible = "rockchip,rk3568-nocp";
+		reg = <0 4262472704 0 1024>;
+		phandle = <401>;
+	};
+
+	nocp-vo@fe103000 {
+		compatible = "rockchip,rk3568-nocp";
+		reg = <0 4262473728 0 1024>;
+		phandle = <402>;
+	};
+
+	qos@fe128000 {
+		compatible = "syscon";
+		reg = <0 4262625280 0 32>;
+		phandle = <71>;
+	};
+
+	qos@fe138080 {
+		compatible = "syscon";
+		reg = <0 4262690944 0 32>;
+		phandle = <86>;
+	};
+
+	qos@fe138100 {
+		compatible = "syscon";
+		reg = <0 4262691072 0 32>;
+		phandle = <87>;
+	};
+
+	qos@fe138180 {
+		compatible = "syscon";
+		reg = <0 4262691200 0 32>;
+		phandle = <88>;
+	};
+
+	qos@fe148000 {
+		compatible = "syscon";
+		reg = <0 4262756352 0 32>;
+		phandle = <72>;
+	};
+
+	qos@fe148080 {
+		compatible = "syscon";
+		reg = <0 4262756480 0 32>;
+		phandle = <73>;
+	};
+
+	qos@fe148100 {
+		compatible = "syscon";
+		reg = <0 4262756608 0 32>;
+		phandle = <74>;
+	};
+
+	qos@fe150000 {
+		compatible = "syscon";
+		reg = <0 4262789120 0 32>;
+		phandle = <84>;
+	};
+
+	qos@fe158000 {
+		compatible = "syscon";
+		reg = <0 4262821888 0 32>;
+		phandle = <78>;
+	};
+
+	qos@fe158100 {
+		compatible = "syscon";
+		reg = <0 4262822144 0 32>;
+		phandle = <79>;
+	};
+
+	qos@fe158180 {
+		compatible = "syscon";
+		reg = <0 4262822272 0 32>;
+		phandle = <80>;
+	};
+
+	qos@fe158200 {
+		compatible = "syscon";
+		reg = <0 4262822400 0 32>;
+		phandle = <81>;
+	};
+
+	qos@fe158280 {
+		compatible = "syscon";
+		reg = <0 4262822528 0 32>;
+		phandle = <82>;
+	};
+
+	qos@fe158300 {
+		compatible = "syscon";
+		reg = <0 4262822656 0 32>;
+		phandle = <83>;
+	};
+
+	qos@fe180000 {
+		compatible = "syscon";
+		reg = <0 4262985728 0 32>;
+		phandle = <70>;
+	};
+
+	qos@fe190000 {
+		compatible = "syscon";
+		reg = <0 4263051264 0 32>;
+		phandle = <89>;
+	};
+
+	qos@fe190080 {
+		compatible = "syscon";
+		reg = <0 4263051392 0 32>;
+		phandle = <90>;
+	};
+
+	qos@fe190100 {
+		compatible = "syscon";
+		reg = <0 4263051520 0 32>;
+		phandle = <91>;
+	};
+
+	qos@fe190200 {
+		compatible = "syscon";
+		reg = <0 4263051776 0 32>;
+		phandle = <92>;
+	};
+
+	qos@fe190280 {
+		compatible = "syscon";
+		reg = <0 4263051904 0 32>;
+		phandle = <93>;
+	};
+
+	qos@fe190300 {
+		compatible = "syscon";
+		reg = <0 4263052032 0 32>;
+		phandle = <94>;
+	};
+
+	qos@fe190380 {
+		compatible = "syscon";
+		reg = <0 4263052160 0 32>;
+		phandle = <95>;
+	};
+
+	qos@fe190400 {
+		compatible = "syscon";
+		reg = <0 4263052288 0 32>;
+		phandle = <96>;
+	};
+
+	qos@fe198000 {
+		compatible = "syscon";
+		reg = <0 4263084032 0 32>;
+		phandle = <85>;
+	};
+
+	qos@fe1a8000 {
+		compatible = "syscon";
+		reg = <0 4263149568 0 32>;
+		phandle = <75>;
+	};
+
+	qos@fe1a8080 {
+		compatible = "syscon";
+		reg = <0 4263149696 0 32>;
+		phandle = <76>;
+	};
+
+	qos@fe1a8100 {
+		compatible = "syscon";
+		reg = <0 4263149824 0 32>;
+		phandle = <77>;
+	};
+
+	dwmmc@fe000000 {
+		compatible = "rockchip,rk3568-dw-mshc\0rockchip,rk3288-dw-mshc";
+		reg = <0 4261412864 0 16384>;
+		interrupts = <0 100 4>;
+		max-frequency = <150000000>;
+		clocks = <31 193 31 194 31 398 31 399>;
+		clock-names = "biu\0ciu\0ciu-drive\0ciu-sample";
+		fifo-depth = <256>;
+		resets = <31 235>;
+		reset-names = "reset";
+		status = "disabled";
+		phandle = <403>;
+	};
+
+	dfi@fe230000 {
+		reg = <0 4263706624 0 1024>;
+		compatible = "rockchip,rk3568-dfi";
+		rockchip,pmugrf = <52>;
+		status = "okay";
+		phandle = <156>;
+	};
+
+	dmc {
+		compatible = "rockchip,rk3568-dmc";
+		interrupts = <0 10 4>;
+		interrupt-names = "complete";
+		devfreq-events = <156 157>;
+		clocks = <2 3>;
+		clock-names = "dmc_clk";
+		operating-points-v2 = <158>;
+		vop-bw-dmc-freq = <0 286 324000 287 99999 528000>;
+		vop-frame-bw-dmc-freq = <0 620 324000 621 99999 780000>;
+		cpu-bw-dmc-freq = <0 350 324000 351 400 528000 401 99999 780000>;
+		upthreshold = <40>;
+		downdifferential = <20>;
+		system-status-level = <1 4 8 8 2 1 16 4 65536 4 4096 8 16384 8 8192 8 3072 8>;
+		auto-min-freq = <324000>;
+		auto-freq-en = <1>;
+		#cooling-cells = <2>;
+		status = "okay";
+		center-supply = <102>;
+		phandle = <19>;
+	};
+
+	dmc-fsp {
+		compatible = "rockchip,rk3568-dmc-fsp";
+		debug_print_level = <0>;
+		ddr3_params = <159>;
+		ddr4_params = <160>;
+		lpddr3_params = <161>;
+		lpddr4_params = <162>;
+		lpddr4x_params = <163>;
+		status = "okay";
+		phandle = <404>;
+	};
+
+	dmc-opp-table {
+		compatible = "operating-points-v2";
+		mbist-vmin = <825000 900000 950000>;
+		nvmem-cells = <117 7 8>;
+		nvmem-cell-names = "leakage\0pvtm\0mbist-vmin";
+		rockchip,temp-hysteresis = <5000>;
+		rockchip,low-temp = <0>;
+		rockchip,low-temp-adjust-volt = <0 1560 75000>;
+		rockchip,leakage-voltage-sel = <1 80 0 81 254 1>;
+		rockchip,pvtm-voltage-sel = <0 84000 0 84001 100000 1>;
+		rockchip,pvtm-ch = <0 5>;
+		phandle = <158>;
+
+		opp-1560000000 {
+			opp-hz = <0 1560000000>;
+			opp-microvolt = <900000>;
+			opp-microvolt-L0 = <900000>;
+			opp-microvolt-L1 = <850000>;
+		};
+	};
+
+	dmcdbg {
+		compatible = "rockchip,rk3568-dmcdbg";
+		status = "disabled";
+		phandle = <405>;
+	};
+
+	pcie@fe260000 {
+		compatible = "rockchip,rk3568-pcie\0snps,dw-pcie";
+		#address-cells = <3>;
+		#size-cells = <2>;
+		bus-range = <0 15>;
+		clocks = <31 129 31 130 31 131 31 132 31 133>;
+		clock-names = "aclk_mst\0aclk_slv\0aclk_dbi\0pclk\0aux";
+		device_type = "pci";
+		interrupts = <0 75 4 0 74 4 0 73 4 0 72 4 0 71 4>;
+		interrupt-names = "sys\0pmc\0msg\0legacy\0err";
+		#interrupt-cells = <1>;
+		interrupt-map-mask = <0 0 0 7>;
+		interrupt-map = <0 0 0 1 164 0 0 0 0 2 164 1 0 0 0 3 164 2 0 0 0 4 164 3>;
+		linux,pci-domain = <0>;
+		num-ib-windows = <6>;
+		num-viewport = <8>;
+		num-ob-windows = <2>;
+		max-link-speed = <2>;
+		msi-map = <0 165 0 4096>;
+		num-lanes = <1>;
+		phys = <35 2>;
+		phy-names = "pcie-phy";
+		power-domains = <33 15>;
+		ranges = <2048 0 4093640704 0 4093640704 0 1048576 2164260864 0 4094689280 0 4094689280 0 1048576 2181038080 0 4095737856 0 4095737856 0 31457280 3271557120 3 0 3 0 0 1073741824>;
+		reg = <3 3221225472 0 4194304 0 4263903232 0 65536>;
+		reg-names = "pcie-dbi\0pcie-apb";
+		resets = <31 161>;
+		reset-names = "pipe";
+		status = "disabled";
+		phandle = <406>;
+
+		legacy-interrupt-controller {
+			interrupt-controller;
+			#address-cells = <0>;
+			#interrupt-cells = <1>;
+			interrupt-parent = <1>;
+			interrupts = <0 72 1>;
+			phandle = <164>;
+		};
+	};
+
+	pcie@fe270000 {
+		compatible = "rockchip,rk3568-pcie\0snps,dw-pcie";
+		#address-cells = <3>;
+		#size-cells = <2>;
+		bus-range = <16 31>;
+		clocks = <31 136 31 137 31 138 31 139 31 140>;
+		clock-names = "aclk_mst\0aclk_slv\0aclk_dbi\0pclk\0aux";
+		device_type = "pci";
+		interrupts = <0 160 4 0 159 4 0 158 4 0 157 4 0 156 4>;
+		interrupt-names = "sys\0pmc\0msg\0legacy\0err";
+		#interrupt-cells = <1>;
+		interrupt-map-mask = <0 0 0 7>;
+		interrupt-map = <0 0 0 1 166 0 0 0 0 2 166 1 0 0 0 3 166 2 0 0 0 4 166 3>;
+		linux,pci-domain = <1>;
+		num-ib-windows = <6>;
+		num-ob-windows = <2>;
+		num-viewport = <8>;
+		max-link-speed = <3>;
+		msi-map = <4096 165 4096 4096>;
+		num-lanes = <1>;
+		phys = <167>;
+		phy-names = "pcie-phy";
+		power-domains = <33 15>;
+		ranges = <2048 0 4060086272 0 4060086272 0 1048576 2164260864 0 4061134848 0 4061134848 0 1048576 2181038080 0 4062183424 0 4062183424 0 31457280 3271557120 3 1073741824 3 1073741824 0 1073741824>;
+		reg = <3 3225419776 0 4194304 0 4263968768 0 65536>;
+		reg-names = "pcie-dbi\0pcie-apb";
+		resets = <31 177>;
+		reset-names = "pipe";
+		status = "disabled";
+		phandle = <407>;
+
+		legacy-interrupt-controller {
+			interrupt-controller;
+			#address-cells = <0>;
+			#interrupt-cells = <1>;
+			interrupt-parent = <1>;
+			interrupts = <0 157 1>;
+			phandle = <166>;
+		};
+	};
+
+	pcie@fe280000 {
+		compatible = "rockchip,rk3568-pcie\0snps,dw-pcie";
+		#address-cells = <3>;
+		#size-cells = <2>;
+		bus-range = <32 47>;
+		clocks = <31 143 31 144 31 145 31 146 31 147>;
+		clock-names = "aclk_mst\0aclk_slv\0aclk_dbi\0pclk\0aux";
+		device_type = "pci";
+		interrupts = <0 165 4 0 164 4 0 163 4 0 162 4 0 161 4>;
+		interrupt-names = "sys\0pmc\0msg\0legacy\0err";
+		#interrupt-cells = <1>;
+		interrupt-map-mask = <0 0 0 7>;
+		interrupt-map = <0 0 0 1 168 0 0 0 0 2 168 1 0 0 0 3 168 2 0 0 0 4 168 3>;
+		linux,pci-domain = <2>;
+		num-ib-windows = <6>;
+		num-viewport = <8>;
+		num-ob-windows = <2>;
+		max-link-speed = <3>;
+		msi-map = <8192 165 8192 4096>;
+		num-lanes = <2>;
+		phys = <167>;
+		phy-names = "pcie-phy";
+		power-domains = <33 15>;
+		ranges = <2048 0 4026531840 0 4026531840 0 1048576 2164260864 0 4027580416 0 4027580416 0 1048576 2181038080 0 4028628992 0 4028628992 0 31457280 3271557120 3 2147483648 3 2147483648 0 1073741824>;
+		reg = <3 3229614080 0 4194304 0 4264034304 0 65536>;
+		reg-names = "pcie-dbi\0pcie-apb";
+		resets = <31 193>;
+		reset-names = "pipe";
+		status = "disabled";
+		reset-gpios = <169 30 0>;
+		vpcie3v3-supply = <170>;
+		phandle = <408>;
+
+		legacy-interrupt-controller {
+			interrupt-controller;
+			#address-cells = <0>;
+			#interrupt-cells = <1>;
+			interrupt-parent = <1>;
+			interrupts = <0 162 1>;
+			phandle = <168>;
+		};
+	};
+
+	ethernet@fe2a0000 {
+		compatible = "rockchip,rk3568-gmac\0snps,dwmac-4.20a";
+		reg = <0 4264165376 0 65536>;
+		interrupts = <0 27 4 0 24 4>;
+		interrupt-names = "macirq\0eth_wake_irq";
+		rockchip,grf = <51>;
+		clocks = <31 386 31 389 31 389 31 184 31 180 31 181 31 389 31 185 31 172>;
+		clock-names = "stmmaceth\0mac_clk_rx\0mac_clk_tx\0clk_mac_refout\0aclk_mac\0pclk_mac\0clk_mac_speed\0ptp_ref\0pclk_xpcs";
+		resets = <31 215>;
+		reset-names = "stmmaceth";
+		snps,mixed-burst;
+		snps,tso;
+		snps,axi-config = <171>;
+		snps,mtl-rx-config = <172>;
+		snps,mtl-tx-config = <173>;
+		status = "disabled";
+		phandle = <409>;
+
+		mdio {
+			compatible = "snps,dwmac-mdio";
+			#address-cells = <1>;
+			#size-cells = <0>;
+			phandle = <410>;
+		};
+
+		stmmac-axi-config {
+			snps,wr_osr_lmt = <4>;
+			snps,rd_osr_lmt = <8>;
+			snps,blen = <0 0 0 0 16 8 4>;
+			phandle = <171>;
+		};
+
+		rx-queues-config {
+			snps,rx-queues-to-use = <1>;
+			phandle = <172>;
+
+			queue0 {
+			};
+		};
+
+		tx-queues-config {
+			snps,tx-queues-to-use = <1>;
+			phandle = <173>;
+
+			queue0 {
+			};
+		};
+	};
+
+	dwmmc@fe2b0000 {
+		compatible = "rockchip,rk3568-dw-mshc\0rockchip,rk3288-dw-mshc";
+		reg = <0 4264230912 0 16384>;
+		interrupts = <0 98 4>;
+		max-frequency = <150000000>;
+		clocks = <31 176 31 177 31 394 31 395>;
+		clock-names = "biu\0ciu\0ciu-drive\0ciu-sample";
+		fifo-depth = <256>;
+		resets = <31 212>;
+		reset-names = "reset";
+		status = "okay";
+		supports-sd;
+		bus-width = <4>;
+		cap-mmc-highspeed;
+		cap-sd-highspeed;
+		disable-wp;
+		sd-uhs-sdr104;
+		vmmc-supply = <174>;
+		vqmmc-supply = <44>;
+		pinctrl-names = "default";
+		pinctrl-0 = <175 176 177 178>;
+		phandle = <411>;
+	};
+
+	dwmmc@fe2c0000 {
+		compatible = "rockchip,rk3568-dw-mshc\0rockchip,rk3288-dw-mshc";
+		reg = <0 4264296448 0 16384>;
+		interrupts = <0 99 4>;
+		max-frequency = <150000000>;
+		clocks = <31 178 31 179 31 396 31 397>;
+		clock-names = "biu\0ciu\0ciu-drive\0ciu-sample";
+		fifo-depth = <256>;
+		resets = <31 214>;
+		reset-names = "reset";
+		status = "okay";
+		supports-sdio;
+		bus-width = <4>;
+		disable-wp;
+		cap-sd-highspeed;
+		cap-sdio-irq;
+		keep-power-in-suspend;
+		mmc-pwrseq = <179>;
+		non-removable;
+		pinctrl-names = "default";
+		pinctrl-0 = <180 181 182>;
+		sd-uhs-sdr104;
+		phandle = <412>;
+	};
+
+	sfc@fe300000 {
+		compatible = "rockchip,sfc";
+		reg = <0 4264558592 0 16384>;
+		interrupts = <0 101 4>;
+		clocks = <31 120 31 118>;
+		clock-names = "clk_sfc\0hclk_sfc";
+		assigned-clocks = <31 120>;
+		assigned-clock-rates = <100000000>;
+		status = "okay";
+		phandle = <413>;
+	};
+
+	sdhci@fe310000 {
+		compatible = "rockchip,dwcmshc-sdhci\0snps,dwcmshc-sdhci";
+		reg = <0 4264624128 0 65536>;
+		interrupts = <0 19 4>;
+		assigned-clocks = <31 123 31 125 31 124>;
+		assigned-clock-rates = <200000000 24000000 200000000>;
+		clocks = <31 124 31 122 31 121 31 123 31 125>;
+		clock-names = "core\0bus\0axi\0block\0timer";
+		status = "okay";
+		bus-width = <8>;
+		supports-emmc;
+		non-removable;
+		max-frequency = <200000000>;
+		phandle = <414>;
+	};
+
+	nandc@fe330000 {
+		compatible = "rockchip,rk-nandc-v9";
+		reg = <0 4264755200 0 16384>;
+		interrupts = <0 70 4>;
+		nandc_id = <0>;
+		clocks = <31 117 31 116>;
+		clock-names = "clk_nandc\0hclk_nandc";
+		status = "okay";
+		#address-cells = <1>;
+		#size-cells = <0>;
+		phandle = <415>;
+
+		nand@0 {
+			reg = <0>;
+			nand-bus-width = <8>;
+			nand-ecc-mode = "hw";
+			nand-ecc-strength = <16>;
+			nand-ecc-step-size = <1024>;
+		};
+	};
+
+	crypto@fe380000 {
+		compatible = "rockchip,rk3568-crypto";
+		reg = <0 4265082880 0 16384>;
+		interrupts = <0 4 4>;
+		clocks = <31 106 31 107 31 108 31 109>;
+		clock-names = "aclk\0hclk\0sclk\0apb_pclk";
+		assigned-clocks = <31 108>;
+		assigned-clock-rates = <200000000>;
+		resets = <31 105>;
+		reset-names = "crypto-rst";
+		status = "disabled";
+		phandle = <416>;
+	};
+
+	rng@fe388000 {
+		compatible = "rockchip,cryptov2-rng";
+		reg = <0 4265115648 0 8192>;
+		clocks = <31 112 31 111>;
+		clock-names = "clk_trng\0hclk_trng";
+		resets = <31 109>;
+		reset-names = "reset";
+		status = "okay";
+		phandle = <417>;
+	};
+
+	otp@fe38c000 {
+		compatible = "rockchip,rk3568-otp";
+		reg = <0 4265132032 0 16384>;
+		#address-cells = <1>;
+		#size-cells = <1>;
+		clocks = <31 115 31 114 31 113 31 385>;
+		clock-names = "usr\0sbpi\0apb\0phy";
+		resets = <31 463>;
+		reset-names = "otp_phy";
+		phandle = <418>;
+
+		cpu-code@2 {
+			reg = <2 2>;
+			phandle = <15>;
+		};
+
+		cpu-version@8 {
+			reg = <8 1>;
+			bits = <3 3>;
+			phandle = <14>;
+		};
+
+		mbist-vmin@9 {
+			reg = <9 1>;
+			bits = <0 4>;
+			phandle = <8>;
+		};
+
+		id@a {
+			reg = <10 16>;
+			phandle = <13>;
+		};
+
+		cpu-leakage@1a {
+			reg = <26 1>;
+			phandle = <6>;
+		};
+
+		log-leakage@1b {
+			reg = <27 1>;
+			phandle = <117>;
+		};
+
+		npu-leakage@1c {
+			reg = <28 1>;
+			phandle = <100>;
+		};
+
+		gpu-leakage@1d {
+			reg = <29 1>;
+			phandle = <105>;
+		};
+
+		core-pvtm@2a {
+			reg = <42 2>;
+			phandle = <7>;
+		};
+
+		cpu-tsadc-trim-l@2e {
+			reg = <46 1>;
+			phandle = <255>;
+		};
+
+		cpu-tsadc-trim-h@2f {
+			reg = <47 1>;
+			bits = <0 4>;
+			phandle = <256>;
+		};
+
+		npu-tsadc-trim-l@30 {
+			reg = <48 1>;
+			phandle = <257>;
+		};
+
+		npu-tsadc-trim-h@31 {
+			reg = <49 1>;
+			bits = <0 4>;
+			phandle = <258>;
+		};
+
+		tsadc-trim-base-frac@31 {
+			reg = <49 1>;
+			bits = <4 4>;
+			phandle = <252>;
+		};
+
+		tsadc-trim-base@32 {
+			reg = <50 1>;
+			phandle = <251>;
+		};
+	};
+
+	i2s@fe400000 {
+		compatible = "rockchip,rk3568-i2s-tdm";
+		reg = <0 4265607168 0 4096>;
+		interrupts = <0 52 4>;
+		clocks = <31 63 31 67 31 57>;
+		clock-names = "mclk_tx\0mclk_rx\0hclk";
+		dmas = <183 0>;
+		dma-names = "tx";
+		resets = <31 80 31 81>;
+		reset-names = "tx-m\0rx-m";
+		rockchip,cru = <31>;
+		rockchip,grf = <51>;
+		rockchip,playback-only;
+		#sound-dai-cells = <0>;
+		status = "okay";
+		phandle = <419>;
+	};
+
+	i2s@fe410000 {
+		compatible = "rockchip,rk3568-i2s-tdm";
+		reg = <0 4265672704 0 4096>;
+		interrupts = <0 53 4>;
+		clocks = <31 71 31 75 31 58>;
+		clock-names = "mclk_tx\0mclk_rx\0hclk";
+		dmas = <183 2 183 3>;
+		dma-names = "tx\0rx";
+		resets = <31 82 31 83>;
+		reset-names = "tx-m\0rx-m";
+		rockchip,cru = <31>;
+		rockchip,grf = <51>;
+		#sound-dai-cells = <0>;
+		pinctrl-names = "default";
+		pinctrl-0 = <184 185 186 187>;
+		status = "okay";
+		rockchip,clk-trcm = <1>;
+		phandle = <202>;
+	};
+
+	i2s@fe420000 {
+		compatible = "rockchip,rk3568-i2s-tdm";
+		reg = <0 4265738240 0 4096>;
+		interrupts = <0 54 4>;
+		clocks = <31 79 31 79 31 59>;
+		clock-names = "mclk_tx\0mclk_rx\0hclk";
+		dmas = <183 4 183 5>;
+		dma-names = "tx\0rx";
+		rockchip,cru = <31>;
+		rockchip,grf = <51>;
+		rockchip,clk-trcm = <1>;
+		#sound-dai-cells = <0>;
+		pinctrl-names = "default";
+		pinctrl-0 = <188 189 190 191>;
+		status = "disabled";
+		phandle = <420>;
+	};
+
+	i2s@fe430000 {
+		compatible = "rockchip,rk3568-i2s-tdm";
+		reg = <0 4265803776 0 4096>;
+		interrupts = <0 55 4>;
+		clocks = <31 83 31 87 31 60>;
+		clock-names = "mclk_tx\0mclk_rx\0hclk";
+		dmas = <183 6 183 7>;
+		dma-names = "tx\0rx";
+		resets = <31 85 31 86>;
+		reset-names = "tx-m\0rx-m";
+		rockchip,cru = <31>;
+		rockchip,grf = <51>;
+		rockchip,clk-trcm = <1>;
+		#sound-dai-cells = <0>;
+		pinctrl-names = "default";
+		pinctrl-0 = <192 193 194 195>;
+		status = "disabled";
+		phandle = <283>;
+	};
+
+	pdm@fe440000 {
+		compatible = "rockchip,rk3568-pdm";
+		reg = <0 4265869312 0 4096>;
+		clocks = <31 90 31 89>;
+		clock-names = "pdm_clk\0pdm_hclk";
+		dmas = <183 9>;
+		dma-names = "rx";
+		pinctrl-names = "default";
+		pinctrl-0 = <196 197 198 199 200 201>;
+		#sound-dai-cells = <0>;
+		status = "disabled";
+		phandle = <287>;
+	};
+
+	vad@fe450000 {
+		compatible = "rockchip,rk3568-vad";
+		reg = <0 4265934848 0 65536>;
+		reg-names = "vad";
+		clocks = <31 91>;
+		clock-names = "hclk";
+		interrupts = <0 137 4>;
+		rockchip,audio-src = <202>;
+		rockchip,det-channel = <0>;
+		rockchip,mode = <0>;
+		#sound-dai-cells = <0>;
+		status = "disabled";
+		rockchip,buffer-time-ms = <128>;
+		phandle = <290>;
+	};
+
+	spdif@fe460000 {
+		compatible = "rockchip,rk3568-spdif";
+		reg = <0 4266000384 0 4096>;
+		interrupts = <0 102 4>;
+		dmas = <183 1>;
+		dma-names = "tx";
+		clock-names = "mclk\0hclk";
+		clocks = <31 95 31 92>;
+		#sound-dai-cells = <0>;
+		pinctrl-names = "default";
+		pinctrl-0 = <203>;
+		status = "disabled";
+		phandle = <421>;
+	};
+
+	audpwm@fe470000 {
+		compatible = "rockchip,rk3568-audio-pwm\0rockchip,audio-pwm-v1";
+		reg = <0 4266065920 0 4096>;
+		clocks = <31 99 31 96>;
+		clock-names = "clk\0hclk";
+		dmas = <183 8>;
+		dma-names = "tx";
+		#sound-dai-cells = <0>;
+		rockchip,sample-width-bits = <11>;
+		rockchip,interpolat-points = <1>;
+		status = "disabled";
+		phandle = <422>;
+	};
+
+	codec-digital@fe478000 {
+		compatible = "rockchip,rk3568-codec-digital\0rockchip,codec-digital-v1";
+		reg = <0 4266098688 0 4096>;
+		clocks = <31 103 31 102 31 101 31 100>;
+		clock-names = "adc\0dac\0i2c\0pclk";
+		pinctrl-names = "default";
+		pinctrl-0 = <204>;
+		resets = <31 95>;
+		reset-names = "reset";
+		rockchip,grf = <51>;
+		#sound-dai-cells = <0>;
+		status = "disabled";
+		phandle = <284>;
+	};
+
+	dmac@fe530000 {
+		compatible = "arm,pl330\0arm,primecell";
+		reg = <0 4266852352 0 16384>;
+		interrupts = <0 14 4 0 13 4>;
+		clocks = <31 269>;
+		clock-names = "apb_pclk";
+		#dma-cells = <1>;
+		arm,pl330-periph-burst;
+		phandle = <64>;
+	};
+
+	dmac@fe550000 {
+		compatible = "arm,pl330\0arm,primecell";
+		reg = <0 4266983424 0 16384>;
+		interrupts = <0 16 4 0 15 4>;
+		clocks = <31 269>;
+		clock-names = "apb_pclk";
+		#dma-cells = <1>;
+		arm,pl330-periph-burst;
+		phandle = <183>;
+	};
+
+	rkscr@fe560000 {
+		compatible = "rockchip-scr";
+		reg = <0 4267048960 0 65536>;
+		interrupts = <0 97 4>;
+		pinctrl-names = "default";
+		pinctrl-0 = <205>;
+		clocks = <31 276>;
+		clock-names = "g_pclk_sim_card";
+		status = "disabled";
+		phandle = <423>;
+	};
+
+	can@fe570000 {
+		compatible = "rockchip,rk3568-can-2.0";
+		reg = <0 4267114496 0 4096>;
+		interrupts = <0 1 4>;
+		clocks = <31 321 31 320>;
+		clock-names = "baudclk\0apb_pclk";
+		resets = <31 341 31 340>;
+		reset-names = "can\0can-apb";
+		tx-fifo-depth = <1>;
+		rx-fifo-depth = <6>;
+		status = "disabled";
+		assigned-clocks = <31 321>;
+		assigned-clock-rates = <150000000>;
+		pinctrl-names = "default";
+		pinctrl-0 = <206>;
+		phandle = <424>;
+	};
+
+	can@fe580000 {
+		compatible = "rockchip,rk3568-can-2.0";
+		reg = <0 4267180032 0 4096>;
+		interrupts = <0 2 4>;
+		clocks = <31 323 31 322>;
+		clock-names = "baudclk\0apb_pclk";
+		resets = <31 343 31 342>;
+		reset-names = "can\0can-apb";
+		tx-fifo-depth = <1>;
+		rx-fifo-depth = <6>;
+		status = "disabled";
+		assigned-clocks = <31 323>;
+		assigned-clock-rates = <150000000>;
+		pinctrl-names = "default";
+		pinctrl-0 = <207>;
+		phandle = <425>;
+	};
+
+	can@fe590000 {
+		compatible = "rockchip,rk3568-can-2.0";
+		reg = <0 4267245568 0 4096>;
+		interrupts = <0 3 4>;
+		clocks = <31 325 31 324>;
+		clock-names = "baudclk\0apb_pclk";
+		resets = <31 345 31 344>;
+		reset-names = "can\0can-apb";
+		tx-fifo-depth = <1>;
+		rx-fifo-depth = <6>;
+		status = "disabled";
+		assigned-clocks = <31 325>;
+		assigned-clock-rates = <150000000>;
+		pinctrl-names = "default";
+		pinctrl-0 = <208>;
+		phandle = <426>;
+	};
+
+	i2c@fe5a0000 {
+		compatible = "rockchip,rk3399-i2c";
+		reg = <0 4267311104 0 4096>;
+		clocks = <31 328 31 327>;
+		clock-names = "i2c\0pclk";
+		interrupts = <0 47 4>;
+		pinctrl-names = "default";
+		pinctrl-0 = <209>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "disabled";
+		phandle = <427>;
+	};
+
+	i2c@fe5b0000 {
+		compatible = "rockchip,rk3399-i2c";
+		reg = <0 4267376640 0 4096>;
+		clocks = <31 330 31 329>;
+		clock-names = "i2c\0pclk";
+		interrupts = <0 48 4>;
+		pinctrl-names = "default";
+		pinctrl-0 = <210>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "disabled";
+		phandle = <428>;
+	};
+
+	i2c@fe5c0000 {
+		compatible = "rockchip,rk3399-i2c";
+		reg = <0 4267442176 0 4096>;
+		clocks = <31 332 31 331>;
+		clock-names = "i2c\0pclk";
+		interrupts = <0 49 4>;
+		pinctrl-names = "default";
+		pinctrl-0 = <211>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "disabled";
+		phandle = <429>;
+	};
+
+	i2c@fe5d0000 {
+		compatible = "rockchip,rk3399-i2c";
+		reg = <0 4267507712 0 4096>;
+		clocks = <31 334 31 333>;
+		clock-names = "i2c\0pclk";
+		interrupts = <0 50 4>;
+		pinctrl-names = "default";
+		pinctrl-0 = <212>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "okay";
+		phandle = <430>;
+	};
+
+	i2c@fe5e0000 {
+		compatible = "rockchip,rk3399-i2c";
+		reg = <0 4267573248 0 4096>;
+		clocks = <31 336 31 335>;
+		clock-names = "i2c\0pclk";
+		interrupts = <0 51 4>;
+		pinctrl-names = "default";
+		pinctrl-0 = <213>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "disabled";
+		phandle = <431>;
+	};
+
+	timer@fe5f0000 {
+		compatible = "rockchip,rk3568-timer\0rockchip,rk3288-timer";
+		reg = <0 4267638784 0 4096>;
+		interrupts = <0 109 4>;
+		clocks = <31 364 31 365>;
+		clock-names = "pclk\0timer";
+		phandle = <432>;
+	};
+
+	watchdog@fe600000 {
+		compatible = "snps,dw-wdt";
+		reg = <0 4267704320 0 256>;
+		clocks = <31 278 31 277>;
+		clock-names = "tclk\0pclk";
+		interrupts = <0 149 4>;
+		status = "okay";
+		phandle = <433>;
+	};
+
+	spi@fe610000 {
+		compatible = "rockchip,rk3066-spi";
+		reg = <0 4267769856 0 4096>;
+		interrupts = <0 103 4>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		clocks = <31 338 31 337>;
+		clock-names = "spiclk\0apb_pclk";
+		dmas = <64 20 64 21>;
+		dma-names = "tx\0rx";
+		pinctrl-names = "default\0high_speed";
+		pinctrl-0 = <214 215 216>;
+		pinctrl-1 = <214 215 217>;
+		status = "disabled";
+		phandle = <434>;
+	};
+
+	spi@fe620000 {
+		compatible = "rockchip,rk3066-spi";
+		reg = <0 4267835392 0 4096>;
+		interrupts = <0 104 4>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		clocks = <31 340 31 339>;
+		clock-names = "spiclk\0apb_pclk";
+		dmas = <64 22 64 23>;
+		dma-names = "tx\0rx";
+		pinctrl-names = "default\0high_speed";
+		pinctrl-0 = <218 219 220>;
+		pinctrl-1 = <218 219 221>;
+		status = "disabled";
+		phandle = <435>;
+	};
+
+	spi@fe630000 {
+		compatible = "rockchip,rk3066-spi";
+		reg = <0 4267900928 0 4096>;
+		interrupts = <0 105 4>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		clocks = <31 342 31 341>;
+		clock-names = "spiclk\0apb_pclk";
+		dmas = <64 24 64 25>;
+		dma-names = "tx\0rx";
+		pinctrl-names = "default\0high_speed";
+		pinctrl-0 = <222 223 224>;
+		pinctrl-1 = <222 223 225>;
+		status = "disabled";
+		phandle = <436>;
+	};
+
+	spi@fe640000 {
+		compatible = "rockchip,rk3066-spi";
+		reg = <0 4267966464 0 4096>;
+		interrupts = <0 106 4>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		clocks = <31 344 31 343>;
+		clock-names = "spiclk\0apb_pclk";
+		dmas = <64 26 64 27>;
+		dma-names = "tx\0rx";
+		pinctrl-names = "default\0high_speed";
+		pinctrl-0 = <226 227 228>;
+		pinctrl-1 = <226 227 229>;
+		status = "disabled";
+		phandle = <437>;
+	};
+
+	serial@fe650000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268032000 0 256>;
+		interrupts = <0 117 4>;
+		clocks = <31 287 31 284>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 2 64 3>;
+		pinctrl-names = "default";
+		pinctrl-0 = <230>;
+		status = "disabled";
+		phandle = <438>;
+	};
+
+	serial@fe660000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268097536 0 256>;
+		interrupts = <0 118 4>;
+		clocks = <31 291 31 288>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 4 64 5>;
+		pinctrl-names = "default";
+		pinctrl-0 = <231>;
+		status = "disabled";
+		phandle = <439>;
+	};
+
+	serial@fe670000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268163072 0 256>;
+		interrupts = <0 119 4>;
+		clocks = <31 295 31 292>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 6 64 7>;
+		pinctrl-names = "default";
+		pinctrl-0 = <232>;
+		status = "disabled";
+		phandle = <440>;
+	};
+
+	serial@fe680000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268228608 0 256>;
+		interrupts = <0 120 4>;
+		clocks = <31 299 31 296>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 8 64 9>;
+		pinctrl-names = "default";
+		pinctrl-0 = <233>;
+		status = "okay";
+		phandle = <441>;
+	};
+
+	serial@fe690000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268294144 0 256>;
+		interrupts = <0 121 4>;
+		clocks = <31 303 31 300>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 10 64 11>;
+		pinctrl-names = "default";
+		pinctrl-0 = <234>;
+		status = "disabled";
+		phandle = <442>;
+	};
+
+	serial@fe6a0000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268359680 0 256>;
+		interrupts = <0 122 4>;
+		clocks = <31 307 31 304>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 12 64 13>;
+		pinctrl-names = "default";
+		pinctrl-0 = <235>;
+		status = "disabled";
+		phandle = <443>;
+	};
+
+	serial@fe6b0000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268425216 0 256>;
+		interrupts = <0 123 4>;
+		clocks = <31 311 31 308>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 14 64 15>;
+		pinctrl-names = "default";
+		pinctrl-0 = <236>;
+		status = "disabled";
+		phandle = <444>;
+	};
+
+	serial@fe6c0000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268490752 0 256>;
+		interrupts = <0 124 4>;
+		clocks = <31 315 31 312>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 16 64 17>;
+		pinctrl-names = "default";
+		pinctrl-0 = <237>;
+		status = "disabled";
+		phandle = <445>;
+	};
+
+	serial@fe6d0000 {
+		compatible = "rockchip,rk3568-uart\0snps,dw-apb-uart";
+		reg = <0 4268556288 0 256>;
+		interrupts = <0 125 4>;
+		clocks = <31 319 31 316>;
+		clock-names = "baudclk\0apb_pclk";
+		reg-shift = <2>;
+		reg-io-width = <4>;
+		dmas = <64 18 64 19>;
+		pinctrl-names = "default";
+		pinctrl-0 = <238>;
+		status = "disabled";
+		phandle = <446>;
+	};
+
+	pwm@fe6e0000 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268621824 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <239>;
+		clocks = <31 346 31 345>;
+		clock-names = "pwm\0pclk";
+		status = "okay";
+		phandle = <286>;
+	};
+
+	pwm@fe6e0010 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268621840 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <240>;
+		clocks = <31 346 31 345>;
+		clock-names = "pwm\0pclk";
+		status = "okay";
+		phandle = <285>;
+	};
+
+	pwm@fe6e0020 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268621856 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <241>;
+		clocks = <31 346 31 345>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <447>;
+	};
+
+	pwm@fe6e0030 {
+		compatible = "rockchip,remotectl-pwm";
+		reg = <0 4268621872 0 16>;
+		interrupts = <0 83 4 0 87 4>;
+		#pwm-cells = <3>;
+		pinctrl-names = "default";
+		pinctrl-0 = <242>;
+		clocks = <31 346 31 345>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		remote_pwm_id = <3>;
+		handle_cpu_id = <1>;
+		remote_support_psci = <0>;
+		phandle = <448>;
+
+		ir_key1 {
+			rockchip,usercode = <16448>;
+			rockchip,key_table = <242 232 186 158 244 103 241 108 239 105 238 106 189 102 234 115 227 114 226 217 178 116 188 113 236 139 191 400 224 401 225 402 233 183 230 248 232 185 231 186 240 388 190 373>;
+		};
+
+		ir_key2 {
+			rockchip,usercode = <65280>;
+			rockchip,key_table = <249 102 191 158 251 139 170 232 185 103 233 108 184 105 234 106 235 114 239 115 247 113 231 116 252 116 169 114 168 114 224 114 165 114 171 183 183 388 232 388 248 184 175 185 237 114 238 186 179 114 241 114 242 114 243 217 180 114 190 217>;
+		};
+
+		ir_key3 {
+			rockchip,usercode = <7628>;
+			rockchip,key_table = <238 232 240 158 248 103 187 108 239 105 237 106 252 102 241 115 253 114 183 217 255 116 243 113 191 139 249 401 245 402 179 388 190 2 186 3 178 4 189 5 249 6 177 7 252 8 248 9 176 10 182 11 181 14>;
+		};
+	};
+
+	pwm@fe6f0000 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268687360 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <243>;
+		clocks = <31 349 31 348>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <449>;
+	};
+
+	pwm@fe6f0010 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268687376 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <244>;
+		clocks = <31 349 31 348>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <450>;
+	};
+
+	pwm@fe6f0020 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268687392 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <245>;
+		clocks = <31 349 31 348>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <451>;
+	};
+
+	pwm@fe6f0030 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268687408 0 16>;
+		interrupts = <0 84 4 0 88 4>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <246>;
+		clocks = <31 349 31 348>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <452>;
+	};
+
+	pwm@fe700000 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268752896 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <247>;
+		clocks = <31 352 31 351>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <453>;
+	};
+
+	pwm@fe700010 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268752912 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <248>;
+		clocks = <31 352 31 351>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <454>;
+	};
+
+	pwm@fe700020 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268752928 0 16>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <249>;
+		clocks = <31 352 31 351>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <455>;
+	};
+
+	pwm@fe700030 {
+		compatible = "rockchip,rk3568-pwm\0rockchip,rk3328-pwm";
+		reg = <0 4268752944 0 16>;
+		interrupts = <0 85 4 0 89 4>;
+		#pwm-cells = <3>;
+		pinctrl-names = "active";
+		pinctrl-0 = <250>;
+		clocks = <31 352 31 351>;
+		clock-names = "pwm\0pclk";
+		status = "disabled";
+		phandle = <456>;
+	};
+
+	tsadc@fe710000 {
+		compatible = "rockchip,rk3568-tsadc";
+		reg = <0 4268818432 0 256>;
+		interrupts = <0 115 4>;
+		rockchip,grf = <51>;
+		clocks = <31 273 31 271>;
+		clock-names = "tsadc\0apb_pclk";
+		assigned-clocks = <31 272 31 273>;
+		assigned-clock-rates = <17000000 700000>;
+		resets = <31 386 31 385 31 471>;
+		reset-names = "tsadc\0tsadc-apb\0tsadc-phy";
+		#thermal-sensor-cells = <1>;
+		nvmem-cells = <251 252>;
+		nvmem-cell-names = "trim_base\0trim_base_frac";
+		rockchip,hw-tshut-temp = <120000>;
+		rockchip,hw-tshut-mode = <0>;
+		rockchip,hw-tshut-polarity = <0>;
+		pinctrl-names = "gpio\0otpout";
+		pinctrl-0 = <253>;
+		pinctrl-1 = <254>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		status = "okay";
+		phandle = <27>;
+
+		tsadc@0 {
+			reg = <0>;
+			nvmem-cells = <255 256>;
+			nvmem-cell-names = "trim_l\0trim_h";
+		};
+
+		tsadc@1 {
+			reg = <1>;
+			nvmem-cells = <257 258>;
+			nvmem-cell-names = "trim_l\0trim_h";
+		};
+	};
+
+	saradc@fe720000 {
+		compatible = "rockchip,rk3568-saradc\0rockchip,rk3399-saradc";
+		reg = <0 4268883968 0 256>;
+		interrupts = <0 93 4>;
+		#io-channel-cells = <1>;
+		clocks = <31 275 31 274>;
+		clock-names = "saradc\0apb_pclk";
+		resets = <31 384>;
+		reset-names = "saradc-apb";
+		status = "okay";
+		vref-supply = <259>;
+		phandle = <281>;
+	};
+
+	mailbox@fe780000 {
+		compatible = "rockchip,rk3568-mailbox\0rockchip,rk3368-mailbox";
+		reg = <0 4269277184 0 4096>;
+		interrupts = <0 183 4 0 184 4 0 185 4 0 186 4>;
+		clocks = <31 283>;
+		clock-names = "pclk_mailbox";
+		#mbox-cells = <1>;
+		status = "disabled";
+		phandle = <457>;
+	};
+
+	phy@fe820000 {
+		compatible = "rockchip,rk3568-naneng-combphy";
+		reg = <0 4269932544 0 256>;
+		#phy-cells = <1>;
+		clocks = <50 31 31 380 31 127>;
+		clock-names = "refclk\0apbclk\0pipe_clk";
+		assigned-clocks = <50 31>;
+		assigned-clock-rates = <100000000>;
+		resets = <31 452 31 453>;
+		reset-names = "combphy-apb\0combphy";
+		rockchip,pipe-grf = <260>;
+		rockchip,pipe-phy-grf = <261>;
+		status = "okay";
+		phandle = <32>;
+	};
+
+	phy@fe830000 {
+		compatible = "rockchip,rk3568-naneng-combphy";
+		reg = <0 4269998080 0 256>;
+		#phy-cells = <1>;
+		clocks = <50 34 31 381 31 127>;
+		clock-names = "refclk\0apbclk\0pipe_clk";
+		assigned-clocks = <50 34>;
+		assigned-clock-rates = <100000000>;
+		resets = <31 454 31 455>;
+		reset-names = "combphy-apb\0combphy";
+		rockchip,pipe-grf = <260>;
+		rockchip,pipe-phy-grf = <262>;
+		status = "okay";
+		phandle = <34>;
+	};
+
+	phy@fe840000 {
+		compatible = "rockchip,rk3568-naneng-combphy";
+		reg = <0 4270063616 0 256>;
+		#phy-cells = <1>;
+		clocks = <50 37 31 382 31 127>;
+		clock-names = "refclk\0apbclk\0pipe_clk";
+		assigned-clocks = <50 37>;
+		assigned-clock-rates = <100000000>;
+		resets = <31 456 31 457>;
+		reset-names = "combphy-apb\0combphy";
+		rockchip,pipe-grf = <260>;
+		rockchip,pipe-phy-grf = <263>;
+		status = "okay";
+		phandle = <35>;
+	};
+
+	video-phy@fe850000 {
+		compatible = "rockchip,rk3568-video-phy";
+		reg = <0 4270129152 0 65536 0 4261806080 0 65536>;
+		clocks = <50 23 31 378 31 232>;
+		clock-names = "ref\0pclk_phy\0pclk_host";
+		#clock-cells = <0>;
+		resets = <31 443>;
+		reset-names = "rst";
+		power-domains = <33 9>;
+		#phy-cells = <0>;
+		status = "okay";
+		phandle = <47>;
+	};
+
+	video-phy@fe860000 {
+		compatible = "rockchip,rk3568-video-phy";
+		reg = <0 4270194688 0 65536 0 4261871616 0 65536>;
+		clocks = <50 25 31 379 31 233>;
+		clock-names = "ref\0pclk_phy\0pclk_host";
+		#clock-cells = <0>;
+		resets = <31 444>;
+		reset-names = "rst";
+		power-domains = <33 9>;
+		#phy-cells = <0>;
+		status = "okay";
+		phandle = <144>;
+	};
+
+	csi2-dphy-hw@fe870000 {
+		compatible = "rockchip,rk3568-csi2-dphy-hw";
+		reg = <0 4270260224 0 4096>;
+		clocks = <31 377>;
+		clock-names = "pclk";
+		rockchip,grf = <51>;
+		status = "disabled";
+		phandle = <264>;
+	};
+
+	csi2-dphy0 {
+		compatible = "rockchip,rk3568-csi2-dphy";
+		rockchip,hw = <264>;
+		status = "disabled";
+		phandle = <458>;
+	};
+
+	csi2-dphy1 {
+		compatible = "rockchip,rk3568-csi2-dphy";
+		rockchip,hw = <264>;
+		status = "disabled";
+		phandle = <459>;
+	};
+
+	csi2-dphy2 {
+		compatible = "rockchip,rk3568-csi2-dphy";
+		rockchip,hw = <264>;
+		status = "disabled";
+		phandle = <460>;
+	};
+
+	usb2-phy@fe8a0000 {
+		compatible = "rockchip,rk3568-usb2phy";
+		reg = <0 4270456832 0 65536>;
+		interrupts = <0 135 4>;
+		clocks = <50 19>;
+		clock-names = "phyclk";
+		#clock-cells = <0>;
+		assigned-clocks = <31 11>;
+		assigned-clock-parents = <37>;
+		clock-output-names = "usb480m_phy";
+		rockchip,usbgrf = <265>;
+		status = "okay";
+		phandle = <37>;
+
+		host-port {
+			#phy-cells = <0>;
+			status = "okay";
+			phy-supply = <266>;
+			phandle = <38>;
+		};
+
+		otg-port {
+			#phy-cells = <0>;
+			status = "okay";
+			vbus-supply = <267>;
+			phandle = <36>;
+		};
+	};
+
+	usb2-phy@fe8b0000 {
+		compatible = "rockchip,rk3568-usb2phy";
+		reg = <0 4270522368 0 65536>;
+		interrupts = <0 136 4>;
+		clocks = <50 21>;
+		clock-names = "phyclk";
+		#clock-cells = <0>;
+		rockchip,usbgrf = <268>;
+		status = "okay";
+		phandle = <39>;
+
+		host-port {
+			#phy-cells = <0>;
+			status = "okay";
+			phy-supply = <266>;
+			phandle = <41>;
+		};
+
+		otg-port {
+			#phy-cells = <0>;
+			status = "okay";
+			phy-supply = <266>;
+			phandle = <40>;
+		};
+	};
+
+	phy@fe8c0000 {
+		compatible = "rockchip,rk3568-pcie3-phy";
+		reg = <0 4270587904 0 131072>;
+		#phy-cells = <0>;
+		clocks = <50 38 50 39 31 375>;
+		clock-names = "refclk_m\0refclk_n\0pclk";
+		resets = <31 446>;
+		reset-names = "phy";
+		rockchip,phy-grf = <269>;
+		status = "okay";
+		phandle = <167>;
+	};
+
+	pinctrl {
+		compatible = "rockchip,rk3568-pinctrl";
+		rockchip,grf = <51>;
+		rockchip,pmu = <52>;
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+		phandle = <270>;
+
+		gpio@fdd60000 {
+			compatible = "rockchip,gpio-bank";
+			reg = <0 4258660352 0 256>;
+			interrupts = <0 33 4>;
+			clocks = <50 46 50 12>;
+			gpio-controller;
+			#gpio-cells = <2>;
+			gpio-ranges = <270 0 0 32>;
+			interrupt-controller;
+			#interrupt-cells = <2>;
+			phandle = <55>;
+		};
+
+		gpio@fe740000 {
+			compatible = "rockchip,gpio-bank";
+			reg = <0 4269015040 0 256>;
+			interrupts = <0 34 4>;
+			clocks = <31 355 31 356>;
+			gpio-controller;
+			#gpio-cells = <2>;
+			gpio-ranges = <270 0 32 32>;
+			interrupt-controller;
+			#interrupt-cells = <2>;
+			phandle = <461>;
+		};
+
+		gpio@fe750000 {
+			compatible = "rockchip,gpio-bank";
+			reg = <0 4269080576 0 256>;
+			interrupts = <0 35 4>;
+			clocks = <31 357 31 358>;
+			gpio-controller;
+			#gpio-cells = <2>;
+			gpio-ranges = <270 0 64 32>;
+			interrupt-controller;
+			#interrupt-cells = <2>;
+			phandle = <169>;
+		};
+
+		gpio@fe760000 {
+			compatible = "rockchip,gpio-bank";
+			reg = <0 4269146112 0 256>;
+			interrupts = <0 36 4>;
+			clocks = <31 359 31 360>;
+			gpio-controller;
+			#gpio-cells = <2>;
+			gpio-ranges = <270 0 96 32>;
+			interrupt-controller;
+			#interrupt-cells = <2>;
+			phandle = <299>;
+		};
+
+		gpio@fe770000 {
+			compatible = "rockchip,gpio-bank";
+			reg = <0 4269211648 0 256>;
+			interrupts = <0 37 4>;
+			clocks = <31 361 31 362>;
+			gpio-controller;
+			#gpio-cells = <2>;
+			gpio-ranges = <270 0 128 32>;
+			interrupt-controller;
+			#interrupt-cells = <2>;
+			phandle = <462>;
+		};
+
+		pcfg-pull-up {
+			bias-pull-up;
+			phandle = <273>;
+		};
+
+		pcfg-pull-down {
+			bias-pull-down;
+			phandle = <280>;
+		};
+
+		pcfg-pull-none {
+			bias-disable;
+			phandle = <271>;
+		};
+
+		pcfg-pull-none-drv-level-1 {
+			bias-disable;
+			drive-strength = <1>;
+			phandle = <275>;
+		};
+
+		pcfg-pull-none-drv-level-2 {
+			bias-disable;
+			drive-strength = <2>;
+			phandle = <274>;
+		};
+
+		pcfg-pull-none-drv-level-3 {
+			bias-disable;
+			drive-strength = <3>;
+			phandle = <279>;
+		};
+
+		pcfg-pull-up-drv-level-1 {
+			bias-pull-up;
+			drive-strength = <1>;
+			phandle = <278>;
+		};
+
+		pcfg-pull-up-drv-level-2 {
+			bias-pull-up;
+			drive-strength = <2>;
+			phandle = <272>;
+		};
+
+		pcfg-pull-none-smt {
+			bias-disable;
+			input-schmitt-enable;
+			phandle = <276>;
+		};
+
+		pcfg-output-low-pull-down {
+			output-low;
+			bias-pull-down;
+			phandle = <277>;
+		};
+
+		acodec {
+
+			acodec-pins {
+				rockchip,pins = <1 9 5 271 1 1 5 271 1 0 5 271 1 7 5 271 1 8 5 271 1 3 5 271 1 5 5 271>;
+				phandle = <204>;
+			};
+		};
+
+		can0 {
+
+			can0m1-pins {
+				rockchip,pins = <2 2 4 271 2 1 4 271>;
+				phandle = <206>;
+			};
+		};
+
+		can1 {
+
+			can1m1-pins {
+				rockchip,pins = <4 18 3 271 4 19 3 271>;
+				phandle = <207>;
+			};
+		};
+
+		can2 {
+
+			can2m1-pins {
+				rockchip,pins = <2 9 4 271 2 10 4 271>;
+				phandle = <208>;
+			};
+		};
+
+		clk32k {
+
+			clk32k-out0 {
+				rockchip,pins = <0 8 2 271>;
+				phandle = <30>;
+			};
+		};
+
+		ebc {
+
+			ebc-pins {
+				rockchip,pins = <4 16 2 271 4 11 2 271 4 12 2 271 4 6 2 271 4 17 2 271 3 22 2 271 3 23 2 271 3 24 2 271 3 25 2 271 3 26 2 271 3 27 2 271 3 28 2 271 3 29 2 271 3 30 2 271 3 31 2 271 4 0 2 271 4 1 2 271 4 2 2 271 4 3 2 271 4 4 2 271 4 5 2 271 4 14 2 271 4 15 2 271>;
+				phandle = <108>;
+			};
+		};
+
+		hdmitx {
+
+			hdmitxm0-cec {
+				rockchip,pins = <4 25 1 271>;
+				phandle = <152>;
+			};
+
+			hdmitx-scl {
+				rockchip,pins = <4 23 1 271>;
+				phandle = <150>;
+			};
+
+			hdmitx-sda {
+				rockchip,pins = <4 24 1 271>;
+				phandle = <151>;
+			};
+		};
+
+		i2c0 {
+
+			i2c0-xfer {
+				rockchip,pins = <0 9 1 276 0 10 1 276>;
+				phandle = <53>;
+			};
+		};
+
+		i2c1 {
+
+			i2c1-xfer {
+				rockchip,pins = <0 11 1 276 0 12 1 276>;
+				phandle = <209>;
+			};
+		};
+
+		i2c2 {
+
+			i2c2m0-xfer {
+				rockchip,pins = <0 13 1 276 0 14 1 276>;
+				phandle = <210>;
+			};
+		};
+
+		i2c3 {
+
+			i2c3m0-xfer {
+				rockchip,pins = <1 1 1 276 1 0 1 276>;
+				phandle = <211>;
+			};
+		};
+
+		i2c4 {
+
+			i2c4m0-xfer {
+				rockchip,pins = <4 11 1 276 4 10 1 276>;
+				phandle = <212>;
+			};
+		};
+
+		i2c5 {
+
+			i2c5m0-xfer {
+				rockchip,pins = <3 11 4 276 3 12 4 276>;
+				phandle = <213>;
+			};
+		};
+
+		i2s1 {
+
+			i2s1m0-lrcktx {
+				rockchip,pins = <1 5 1 271>;
+				phandle = <185>;
+			};
+
+			i2s1m0-mclk {
+				rockchip,pins = <1 2 1 271>;
+				phandle = <63>;
+			};
+
+			i2s1m0-sclktx {
+				rockchip,pins = <1 3 1 271>;
+				phandle = <184>;
+			};
+
+			i2s1m0-sdi0 {
+				rockchip,pins = <1 11 1 271>;
+				phandle = <186>;
+			};
+
+			i2s1m0-sdo0 {
+				rockchip,pins = <1 7 1 271>;
+				phandle = <187>;
+			};
+		};
+
+		i2s2 {
+
+			i2s2m0-lrcktx {
+				rockchip,pins = <2 19 1 271>;
+				phandle = <189>;
+			};
+
+			i2s2m0-sclktx {
+				rockchip,pins = <2 18 1 271>;
+				phandle = <188>;
+			};
+
+			i2s2m0-sdi {
+				rockchip,pins = <2 21 1 271>;
+				phandle = <190>;
+			};
+
+			i2s2m0-sdo {
+				rockchip,pins = <2 20 1 271>;
+				phandle = <191>;
+			};
+		};
+
+		i2s3 {
+
+			i2s3m0-lrck {
+				rockchip,pins = <3 4 4 271>;
+				phandle = <193>;
+			};
+
+			i2s3m0-sclk {
+				rockchip,pins = <3 3 4 271>;
+				phandle = <192>;
+			};
+
+			i2s3m0-sdi {
+				rockchip,pins = <3 6 4 271>;
+				phandle = <194>;
+			};
+
+			i2s3m0-sdo {
+				rockchip,pins = <3 5 4 271>;
+				phandle = <195>;
+			};
+		};
+
+		lcdc {
+
+			lcdc-ctl {
+				rockchip,pins = <3 0 1 271 2 24 1 271 2 25 1 271 2 26 1 271 2 27 1 271 2 28 1 271 2 29 1 271 2 30 1 271 2 31 1 271 3 1 1 271 3 2 1 271 3 3 1 271 3 4 1 271 3 5 1 271 3 6 1 271 3 7 1 271 3 8 1 271 3 9 1 271 3 10 1 271 3 11 1 271 3 12 1 271 3 13 1 271 3 14 1 271 3 15 1 271 3 16 1 271 3 19 1 271 3 17 1 271 3 18 1 271>;
+				phandle = <49>;
+			};
+		};
+
+		pdm {
+
+			pdmm0-clk {
+				rockchip,pins = <1 6 3 271>;
+				phandle = <196>;
+			};
+
+			pdmm0-clk1 {
+				rockchip,pins = <1 4 3 271>;
+				phandle = <197>;
+			};
+
+			pdmm0-sdi0 {
+				rockchip,pins = <1 11 2 271>;
+				phandle = <198>;
+			};
+
+			pdmm0-sdi1 {
+				rockchip,pins = <1 10 3 271>;
+				phandle = <199>;
+			};
+
+			pdmm0-sdi2 {
+				rockchip,pins = <1 9 3 271>;
+				phandle = <200>;
+			};
+
+			pdmm0-sdi3 {
+				rockchip,pins = <1 8 3 271>;
+				phandle = <201>;
+			};
+		};
+
+		pmic {
+
+			pmic_int {
+				rockchip,pins = <0 3 0 273>;
+				phandle = <56>;
+			};
+
+			soc_slppin_gpio {
+				rockchip,pins = <0 2 0 277>;
+				phandle = <59>;
+			};
+
+			soc_slppin_slp {
+				rockchip,pins = <0 2 1 273>;
+				phandle = <57>;
+			};
+
+			soc_slppin_rst {
+				rockchip,pins = <0 2 2 271>;
+				phandle = <463>;
+			};
+		};
+
+		pwm0 {
+
+			pwm0m0-pins {
+				rockchip,pins = <0 15 1 271>;
+				phandle = <66>;
+			};
+		};
+
+		pwm1 {
+
+			pwm1m0-pins {
+				rockchip,pins = <0 16 1 271>;
+				phandle = <67>;
+			};
+		};
+
+		pwm2 {
+
+			pwm2m0-pins {
+				rockchip,pins = <0 17 1 271>;
+				phandle = <68>;
+			};
+		};
+
+		pwm3 {
+
+			pwm3-pins {
+				rockchip,pins = <0 18 1 271>;
+				phandle = <69>;
+			};
+		};
+
+		pwm4 {
+
+			pwm4-pins {
+				rockchip,pins = <0 19 1 271>;
+				phandle = <239>;
+			};
+		};
+
+		pwm5 {
+
+			pwm5-pins {
+				rockchip,pins = <0 20 1 271>;
+				phandle = <240>;
+			};
+		};
+
+		pwm6 {
+
+			pwm6-pins {
+				rockchip,pins = <0 21 1 271>;
+				phandle = <241>;
+			};
+		};
+
+		pwm7 {
+
+			pwm7-pins {
+				rockchip,pins = <0 22 1 271>;
+				phandle = <242>;
+			};
+		};
+
+		pwm8 {
+
+			pwm8m0-pins {
+				rockchip,pins = <3 9 5 271>;
+				phandle = <243>;
+			};
+		};
+
+		pwm9 {
+
+			pwm9m0-pins {
+				rockchip,pins = <3 10 5 271>;
+				phandle = <244>;
+			};
+		};
+
+		pwm10 {
+
+			pwm10m0-pins {
+				rockchip,pins = <3 13 5 271>;
+				phandle = <245>;
+			};
+		};
+
+		pwm11 {
+
+			pwm11m0-pins {
+				rockchip,pins = <3 14 5 271>;
+				phandle = <246>;
+			};
+		};
+
+		pwm12 {
+
+			pwm12m0-pins {
+				rockchip,pins = <3 15 2 271>;
+				phandle = <247>;
+			};
+		};
+
+		pwm13 {
+
+			pwm13m0-pins {
+				rockchip,pins = <3 16 2 271>;
+				phandle = <248>;
+			};
+		};
+
+		pwm14 {
+
+			pwm14m0-pins {
+				rockchip,pins = <3 20 1 271>;
+				phandle = <249>;
+			};
+		};
+
+		pwm15 {
+
+			pwm15m0-pins {
+				rockchip,pins = <3 21 1 271>;
+				phandle = <250>;
+			};
+		};
+
+		scr {
+
+			scr-pins {
+				rockchip,pins = <1 2 3 271 1 7 3 273 1 3 3 273 1 5 3 271>;
+				phandle = <205>;
+			};
+		};
+
+		sdmmc0 {
+
+			sdmmc0-bus4 {
+				rockchip,pins = <1 29 1 272 1 30 1 272 1 31 1 272 2 0 1 272>;
+				phandle = <175>;
+			};
+
+			sdmmc0-clk {
+				rockchip,pins = <2 2 1 272>;
+				phandle = <176>;
+			};
+
+			sdmmc0-cmd {
+				rockchip,pins = <2 1 1 272>;
+				phandle = <177>;
+			};
+
+			sdmmc0-det {
+				rockchip,pins = <0 4 1 273>;
+				phandle = <178>;
+			};
+		};
+
+		sdmmc1 {
+
+			sdmmc1-bus4 {
+				rockchip,pins = <2 3 1 272 2 4 1 272 2 5 1 272 2 6 1 272>;
+				phandle = <180>;
+			};
+
+			sdmmc1-clk {
+				rockchip,pins = <2 8 1 272>;
+				phandle = <182>;
+			};
+
+			sdmmc1-cmd {
+				rockchip,pins = <2 7 1 272>;
+				phandle = <181>;
+			};
+		};
+
+		spdif {
+
+			spdifm0-tx {
+				rockchip,pins = <1 4 4 271>;
+				phandle = <203>;
+			};
+		};
+
+		spi0 {
+
+			spi0m0-pins {
+				rockchip,pins = <0 13 2 271 0 21 2 271 0 14 2 271>;
+				phandle = <216>;
+			};
+
+			spi0m0-cs0 {
+				rockchip,pins = <0 22 2 271>;
+				phandle = <214>;
+			};
+
+			spi0m0-cs1 {
+				rockchip,pins = <0 20 2 271>;
+				phandle = <215>;
+			};
+		};
+
+		spi1 {
+
+			spi1m0-pins {
+				rockchip,pins = <2 13 3 271 2 14 3 271 2 15 4 271>;
+				phandle = <220>;
+			};
+
+			spi1m0-cs0 {
+				rockchip,pins = <2 16 4 271>;
+				phandle = <218>;
+			};
+
+			spi1m0-cs1 {
+				rockchip,pins = <2 22 3 271>;
+				phandle = <219>;
+			};
+		};
+
+		spi2 {
+
+			spi2m0-pins {
+				rockchip,pins = <2 17 4 271 2 18 4 271 2 19 4 271>;
+				phandle = <224>;
+			};
+
+			spi2m0-cs0 {
+				rockchip,pins = <2 20 4 271>;
+				phandle = <222>;
+			};
+
+			spi2m0-cs1 {
+				rockchip,pins = <2 21 4 271>;
+				phandle = <223>;
+			};
+		};
+
+		spi3 {
+
+			spi3m0-pins {
+				rockchip,pins = <4 11 4 271 4 8 4 271 4 10 4 271>;
+				phandle = <228>;
+			};
+
+			spi3m0-cs0 {
+				rockchip,pins = <4 6 4 271>;
+				phandle = <226>;
+			};
+
+			spi3m0-cs1 {
+				rockchip,pins = <4 7 4 271>;
+				phandle = <227>;
+			};
+		};
+
+		tsadc {
+
+			tsadc-shutorg {
+				rockchip,pins = <0 1 2 271>;
+				phandle = <254>;
+			};
+		};
+
+		uart0 {
+
+			uart0-xfer {
+				rockchip,pins = <0 16 3 273 0 17 3 273>;
+				phandle = <65>;
+			};
+		};
+
+		uart1 {
+
+			uart1m0-xfer {
+				rockchip,pins = <2 11 2 273 2 12 2 273>;
+				phandle = <230>;
+			};
+		};
+
+		uart2 {
+
+			uart2m0-xfer {
+				rockchip,pins = <0 24 1 273 0 25 1 273>;
+				phandle = <231>;
+			};
+		};
+
+		uart3 {
+
+			uart3m0-xfer {
+				rockchip,pins = <1 0 2 273 1 1 2 273>;
+				phandle = <232>;
+			};
+		};
+
+		uart4 {
+
+			uart4m1-xfer {
+				rockchip,pins = <3 9 4 273 3 10 4 273>;
+				phandle = <233>;
+			};
+		};
+
+		uart5 {
+
+			uart5m0-xfer {
+				rockchip,pins = <2 1 3 273 2 2 3 273>;
+				phandle = <234>;
+			};
+		};
+
+		uart6 {
+
+			uart6m0-xfer {
+				rockchip,pins = <2 3 3 273 2 4 3 273>;
+				phandle = <235>;
+			};
+		};
+
+		uart7 {
+
+			uart7m0-xfer {
+				rockchip,pins = <2 5 3 273 2 6 3 273>;
+				phandle = <236>;
+			};
+		};
+
+		uart8 {
+
+			uart8m0-xfer {
+				rockchip,pins = <2 22 2 273 2 21 3 273>;
+				phandle = <237>;
+			};
+		};
+
+		uart9 {
+
+			uart9m0-xfer {
+				rockchip,pins = <2 7 3 273 2 8 3 273>;
+				phandle = <238>;
+			};
+		};
+
+		spi0-hs {
+
+			spi0m0-pins {
+				rockchip,pins = <0 13 2 278 0 21 2 278 0 14 2 278>;
+				phandle = <217>;
+			};
+		};
+
+		spi1-hs {
+
+			spi1m0-pins {
+				rockchip,pins = <2 13 3 278 2 14 3 278 2 15 4 278>;
+				phandle = <221>;
+			};
+		};
+
+		spi2-hs {
+
+			spi2m0-pins {
+				rockchip,pins = <2 17 4 278 2 18 4 278 2 19 4 278>;
+				phandle = <225>;
+			};
+		};
+
+		spi3-hs {
+
+			spi3m0-pins {
+				rockchip,pins = <4 11 4 278 4 8 4 278 4 10 4 278>;
+				phandle = <229>;
+			};
+		};
+
+		gpio-func {
+
+			tsadc-gpio-func {
+				rockchip,pins = <0 1 0 271>;
+				phandle = <253>;
+			};
+		};
+
+		touch {
+
+			touch-gpio {
+				rockchip,pins = <0 13 0 273 0 14 0 271>;
+				phandle = <464>;
+			};
+		};
+
+		sdio-pwrseq {
+
+			wifi-enable-h {
+				rockchip,pins = <2 9 0 271>;
+				phandle = <296>;
+			};
+		};
+
+		usb {
+
+			vcc5v0-host-en {
+				rockchip,pins = <0 6 0 271>;
+				phandle = <293>;
+			};
+
+			vcc5v0-otg-en {
+				rockchip,pins = <0 5 0 271>;
+				phandle = <294>;
+			};
+		};
+
+		sii902x {
+
+			sii902x-hdmi-int {
+				rockchip,pins = <3 0 0 273>;
+				phandle = <465>;
+			};
+		};
+
+		wireless-wlan {
+
+			wifi-host-wake-irq {
+				rockchip,pins = <2 10 0 280>;
+				phandle = <466>;
+			};
+		};
+
+		pcie {
+
+			pcie_pwr {
+				rockchip,pins = <0 28 0 271>;
+				phandle = <297>;
+			};
+		};
+
+		vcc_wifi {
+
+			vcc_wifi_pwr {
+				rockchip,pins = <0 17 0 271>;
+				phandle = <298>;
+			};
+		};
+
+		seekwave {
+
+			wlan_gpios {
+				rockchip,pins = <2 15 0 271 2 10 0 271>;
+				phandle = <467>;
+			};
+		};
+
+		ext {
+
+			ext_pwren1 {
+				rockchip,pins = <3 0 0 271>;
+				phandle = <468>;
+			};
+
+			ext_pwren2 {
+				rockchip,pins = <3 7 0 271>;
+				phandle = <469>;
+			};
+		};
+
+		vcc_4g {
+
+			vcc_4G_en {
+				rockchip,pins = <0 22 0 271>;
+				phandle = <470>;
+			};
+		};
+	};
+
+	adc-keys {
+		compatible = "adc-keys";
+		io-channels = <281 0>;
+		io-channel-names = "buttons";
+		keyup-threshold-microvolt = <1800000>;
+		poll-interval = <100>;
+		phandle = <471>;
+
+		vol-up-key {
+			label = "volume up";
+			linux,code = <115>;
+			press-threshold-microvolt = <1750>;
+		};
+
+		vol-down-key {
+			label = "volume down";
+			linux,code = <114>;
+			press-threshold-microvolt = <297500>;
+		};
+
+		menu-key {
+			label = "menu";
+			linux,code = <139>;
+			press-threshold-microvolt = <980000>;
+		};
+
+		back-key {
+			label = "back";
+			linux,code = <158>;
+			press-threshold-microvolt = <1305500>;
+		};
+	};
+
+	audiopwmout-diff {
+		status = "disabled";
+		compatible = "simple-audio-card";
+		simple-audio-card,format = "i2s";
+		simple-audio-card,name = "rockchip,audiopwmout-diff";
+		simple-audio-card,mclk-fs = <256>;
+		simple-audio-card,bitclock-master = <282>;
+		simple-audio-card,frame-master = <282>;
+		phandle = <472>;
+
+		simple-audio-card,cpu {
+			sound-dai = <283>;
+		};
+
+		simple-audio-card,codec {
+			sound-dai = <284>;
+			phandle = <282>;
+		};
+	};
+
+	backlight {
+		compatible = "pwm-backlight";
+		pwms = <285 0 25000 0>;
+		brightness-levels = <0 20 20 21 21 22 22 23 23 24 24 25 25 26 26 27 27 28 28 29 29 30 30 31 31 32 32 33 33 34 34 35 35 36 36 37 37 38 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255>;
+		default-brightness-level = <200>;
+		phandle = <141>;
+	};
+
+	backlight1 {
+		compatible = "pwm-backlight";
+		pwms = <286 0 25000 0>;
+		brightness-levels = <0 20 20 21 21 22 22 23 23 24 24 25 25 26 26 27 27 28 28 29 29 30 30 31 31 32 32 33 33 34 34 35 35 36 36 37 37 38 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255>;
+		default-brightness-level = <200>;
+		phandle = <147>;
+	};
+
+	dc-12v {
+		compatible = "regulator-fixed";
+		regulator-name = "dc_12v";
+		regulator-always-on;
+		regulator-boot-on;
+		regulator-min-microvolt = <12000000>;
+		regulator-max-microvolt = <12000000>;
+		phandle = <291>;
+	};
+
+	leds {
+		compatible = "gpio-leds";
+		phandle = <473>;
+
+		work {
+			gpios = <55 16 0>;
+			linux,default-trigger = "heartbeat";
+			phandle = <474>;
+		};
+	};
+
+	dummy-codec {
+		status = "disabled";
+		compatible = "rockchip,dummy-codec";
+		#sound-dai-cells = <0>;
+		phandle = <288>;
+	};
+
+	pdm-mic-array {
+		status = "disabled";
+		compatible = "simple-audio-card";
+		simple-audio-card,name = "rockchip,pdm-mic-array";
+		phandle = <475>;
+
+		simple-audio-card,cpu {
+			sound-dai = <287>;
+		};
+
+		simple-audio-card,codec {
+			sound-dai = <288>;
+		};
+	};
+
+	rk809-sound {
+		status = "okay";
+		compatible = "simple-audio-card";
+		simple-audio-card,format = "i2s";
+		simple-audio-card,name = "rockchip,rk809-codec";
+		simple-audio-card,mclk-fs = <256>;
+		phandle = <476>;
+
+		simple-audio-card,cpu {
+			sound-dai = <202>;
+		};
+
+		simple-audio-card,codec {
+			sound-dai = <289>;
+		};
+	};
+
+	vad-sound {
+		status = "disabled";
+		compatible = "rockchip,multicodecs-card";
+		rockchip,card-name = "rockchip,rk3568-vad";
+		rockchip,cpu = <202>;
+		rockchip,codec = <289 290>;
+		phandle = <477>;
+	};
+
+	vcc3v3-sys {
+		compatible = "regulator-fixed";
+		regulator-name = "vcc3v3_sys";
+		regulator-always-on;
+		regulator-boot-on;
+		regulator-min-microvolt = <3300000>;
+		regulator-max-microvolt = <3300000>;
+		vin-supply = <291>;
+		phandle = <62>;
+	};
+
+	vcc5v0-sys {
+		compatible = "regulator-fixed";
+		regulator-name = "vcc5v0_sys";
+		regulator-always-on;
+		regulator-boot-on;
+		regulator-min-microvolt = <5000000>;
+		regulator-max-microvolt = <5000000>;
+		vin-supply = <291>;
+		phandle = <54>;
+	};
+
+	vcc5v0-usb {
+		compatible = "regulator-fixed";
+		regulator-name = "vcc5v0_usb";
+		regulator-always-on;
+		regulator-boot-on;
+		regulator-min-microvolt = <5000000>;
+		regulator-max-microvolt = <5000000>;
+		vin-supply = <291>;
+		phandle = <292>;
+	};
+
+	vcc5v0-host-regulator {
+		compatible = "regulator-fixed";
+		regulator-name = "vcc5v0_host";
+		regulator-boot-on;
+		regulator-always-on;
+		regulator-min-microvolt = <5000000>;
+		regulator-max-microvolt = <5000000>;
+		enable-active-high;
+		gpio = <55 6 0>;
+		vin-supply = <292>;
+		pinctrl-names = "default";
+		pinctrl-0 = <293>;
+		phandle = <266>;
+	};
+
+	vcc5v0-otg-regulator {
+		compatible = "regulator-fixed";
+		regulator-name = "vcc5v0_otg";
+		regulator-min-microvolt = <5000000>;
+		regulator-max-microvolt = <5000000>;
+		enable-active-high;
+		gpio = <55 5 0>;
+		vin-supply = <292>;
+		pinctrl-names = "default";
+		pinctrl-0 = <294>;
+		phandle = <267>;
+	};
+
+	sdio-pwrseq {
+		compatible = "mmc-pwrseq-simple";
+		clocks = <295 1>;
+		clock-names = "ext_clock";
+		pinctrl-names = "default";
+		pinctrl-0 = <296>;
+		post-power-on-delay-ms = <200>;
+		reset-gpios = <169 15 1>;
+		phandle = <179>;
+	};
+
+	test-power {
+		status = "okay";
+	};
+
+	vcc2v5-ddr {
+		compatible = "regulator-fixed";
+		regulator-name = "vcc2v5-sys";
+		regulator-always-on;
+		regulator-boot-on;
+		regulator-min-microvolt = <2500000>;
+		regulator-max-microvolt = <2500000>;
+		vin-supply = <62>;
+		phandle = <478>;
+	};
+
+	pcie30-avdd0v9 {
+		compatible = "regulator-fixed";
+		regulator-name = "pcie30_avdd0v9";
+		regulator-always-on;
+		regulator-boot-on;
+		regulator-min-microvolt = <900000>;
+		regulator-max-microvolt = <900000>;
+		vin-supply = <62>;
+		phandle = <479>;
+	};
+
+	pcie30-avdd1v8 {
+		compatible = "regulator-fixed";
+		regulator-name = "pcie30_avdd1v8";
+		regulator-always-on;
+		regulator-boot-on;
+		regulator-min-microvolt = <1800000>;
+		regulator-max-microvolt = <1800000>;
+		vin-supply = <62>;
+		phandle = <480>;
+	};
+
+	gpio-regulator {
+		compatible = "regulator-fixed";
+		gpio = <55 28 0>;
+		pinctrl-names = "default";
+		pinctrl-0 = <297>;
+		regulator-name = "vcc3v3_pcie";
+		enable-active-high;
+		regulator-always-on;
+		regulator-boot-on;
+		status = "disabled";
+		phandle = <170>;
+	};
+
+	vcc3v3-bu {
+		compatible = "regulator-fixed";
+		regulator-name = "vcc3v3_bu";
+		regulator-always-on;
+		regulator-boot-on;
+		regulator-min-microvolt = <3300000>;
+		regulator-max-microvolt = <3300000>;
+		vin-supply = <54>;
+		phandle = <481>;
+	};
+
+	external-camera-clock {
+		compatible = "fixed-clock";
+		clock-frequency = <24000000>;
+		clock-output-names = "CLK_CAMERA_24MHZ";
+		#clock-cells = <0>;
+		phandle = <482>;
+	};
+
+	chosen {
+		bootargs = "earlycon=uart8250,mmio32,0xfe660000 console=ttyFIQ0";
+		phandle = <483>;
+	};
+
+	fiq-debugger {
+		compatible = "rockchip,fiq-debugger";
+		rockchip,serial-id = <2>;
+		rockchip,wake-irq = <0>;
+		rockchip,irq-mode-enable = <1>;
+		rockchip,baudrate = <1500000>;
+		interrupts = <0 252 8>;
+		pinctrl-names = "default";
+		pinctrl-0 = <231>;
+		status = "okay";
+	};
+
+	debug@fd904000 {
+		compatible = "rockchip,debug";
+		reg = <0 4254089216 0 4096 0 4254093312 0 4096 0 4254097408 0 4096 0 4254101504 0 4096>;
+		phandle = <484>;
+	};
+
+	cspmu@fd90c000 {
+		compatible = "rockchip,cspmu";
+		reg = <0 4254121984 0 4096 0 4254126080 0 4096 0 4254130176 0 4096 0 4254134272 0 4096>;
+		phandle = <485>;
+	};
+
+	wifipwren {
+		status = "okay";
+		compatible = "regulator-fixed";
+		gpio = <55 17 1>;
+		pinctrl-names = "default";
+		pinctrl-0 = <298>;
+		regulator-name = "wifi_pwr";
+		enable-active-low;
+		regulator-always-on;
+		regulator-boot-on;
+		phandle = <486>;
+	};
+
+	seekwave-wlan {
+		compatible = "seekwave,sv6160";
+		dma_type = <1>;
+		gpio_host_wake = <169 16 1>;
+		gpio_chip_wake = <169 17 0>;
+		status = "okay";
+	};
+
+	gpio-export {
+		status = "okay";
+		compatible = "neardi,gpio-export";
+		pinctrl-names = "default";
+		neardi,gpio-export = <299 0 0 299 7 0 299 24 1 55 28 1 55 22 0>;
+		neardi,gpio-name = "ext1_32v\0ext2_32v\0set353_gpio0\0set353_gpio10\0vcc5v_host_4g";
+	};
+
+	__symbols__ {
+		ddr3_params = "/ddr3-params";
+		ddr4_params = "/ddr4-params";
+		lpddr3_params = "/lpddr3-params";
+		lpddr4_params = "/lpddr4-params";
+		lpddr4x_params = "/lpddr4x-params";
+		cpu0 = "/cpus/cpu@0";
+		cpu1 = "/cpus/cpu@100";
+		cpu2 = "/cpus/cpu@200";
+		cpu3 = "/cpus/cpu@300";
+		CPU_SLEEP = "/cpus/idle-states/cpu-sleep";
+		cpu0_opp_table = "/cpu0-opp-table";
+		display_subsystem = "/display-subsystem";
+		route_dsi0 = "/display-subsystem/route/route-dsi0";
+		route_dsi1 = "/display-subsystem/route/route-dsi1";
+		route_edp = "/display-subsystem/route/route-edp";
+		route_hdmi = "/display-subsystem/route/route-hdmi";
+		route_lvds = "/display-subsystem/route/route-lvds";
+		route_rgb = "/display-subsystem/route/route-rgb";
+		optee = "/firmware/optee";
+		scmi = "/firmware/scmi";
+		scmi_clk = "/firmware/scmi/protocol@14";
+		sdei = "/firmware/sdei";
+		mpp_srv = "/mpp-srv";
+		reserved_memory = "/reserved-memory";
+		drm_logo = "/reserved-memory/drm-logo@00000000";
+		drm_cubic_lut = "/reserved-memory/drm-cubic-lut@00000000";
+		ramoops = "/reserved-memory/ramoops@110000";
+		rockchip_suspend = "/rockchip-suspend";
+		rockchip_system_monitor = "/rockchip-system-monitor";
+		thermal_zones = "/thermal-zones";
+		soc_thermal = "/thermal-zones/soc-thermal";
+		threshold = "/thermal-zones/soc-thermal/trips/trip-point-0";
+		target = "/thermal-zones/soc-thermal/trips/trip-point-1";
+		soc_crit = "/thermal-zones/soc-thermal/trips/soc-crit";
+		gpu_thermal = "/thermal-zones/gpu-thermal";
+		gmac0_clkin = "/external-gmac0-clock";
+		gmac1_clkin = "/external-gmac1-clock";
+		gmac0_xpcsclk = "/xpcs-gmac0-clock";
+		gmac1_xpcsclk = "/xpcs-gmac1-clock";
+		i2s1_mclkin_rx = "/i2s1-mclkin-rx";
+		i2s1_mclkin_tx = "/i2s1-mclkin-tx";
+		i2s2_mclkin = "/i2s2-mclkin";
+		i2s3_mclkin = "/i2s3-mclkin";
+		mpll = "/mpll";
+		xin24m = "/xin24m";
+		xin32k = "/xin32k";
+		scmi_shmem = "/scmi-shmem@10f000";
+		sata0 = "/sata@fc000000";
+		sata1 = "/sata@fc400000";
+		sata2 = "/sata@fc800000";
+		usbdrd30 = "/usbdrd";
+		usbdrd_dwc3 = "/usbdrd/dwc3@fcc00000";
+		usbhost30 = "/usbhost";
+		usbhost_dwc3 = "/usbhost/dwc3@fd000000";
+		gic = "/interrupt-controller@fd400000";
+		its = "/interrupt-controller@fd400000/interrupt-controller@fd440000";
+		usb_host0_ehci = "/usb@fd800000";
+		usb_host0_ohci = "/usb@fd840000";
+		usb_host1_ehci = "/usb@fd880000";
+		usb_host1_ohci = "/usb@fd8c0000";
+		xpcs = "/syscon@fda00000";
+		pmugrf = "/syscon@fdc20000";
+		pmu_io_domains = "/syscon@fdc20000/io-domains";
+		reboot_mode = "/syscon@fdc20000/reboot-mode";
+		pipegrf = "/syscon@fdc50000";
+		grf = "/syscon@fdc60000";
+		io_domains = "/syscon@fdc60000/io-domains";
+		lvds = "/syscon@fdc60000/lvds";
+		lvds_in_vp1 = "/syscon@fdc60000/lvds/ports/port@0/endpoint@1";
+		lvds_in_vp2 = "/syscon@fdc60000/lvds/ports/port@0/endpoint@2";
+		rgb = "/syscon@fdc60000/rgb";
+		rgb_in_vp2 = "/syscon@fdc60000/rgb/ports/port@0/endpoint@2";
+		pipe_phy_grf0 = "/syscon@fdc70000";
+		pipe_phy_grf1 = "/syscon@fdc80000";
+		pipe_phy_grf2 = "/syscon@fdc90000";
+		usb2phy0_grf = "/syscon@fdca0000";
+		usb2phy1_grf = "/syscon@fdca8000";
+		edp_phy_grf = "/syscon@fdcb0000";
+		edp_phy = "/syscon@fdcb0000/edp-phy";
+		pcie30_phy_grf = "/syscon@fdcb8000";
+		sram = "/sram@fdcc0000";
+		rkvdec_sram = "/sram@fdcc0000/rkvdec-sram@0";
+		pmucru = "/clock-controller@fdd00000";
+		cru = "/clock-controller@fdd20000";
+		i2c0 = "/i2c@fdd40000";
+		vdd_cpu = "/i2c@fdd40000/syr827@40";
+		rk809 = "/i2c@fdd40000/pmic@20";
+		pinctrl_rk8xx = "/i2c@fdd40000/pmic@20/pinctrl_rk8xx";
+		rk817_slppin_null = "/i2c@fdd40000/pmic@20/pinctrl_rk8xx/rk817_slppin_null";
+		rk817_slppin_slp = "/i2c@fdd40000/pmic@20/pinctrl_rk8xx/rk817_slppin_slp";
+		rk817_slppin_pwrdn = "/i2c@fdd40000/pmic@20/pinctrl_rk8xx/rk817_slppin_pwrdn";
+		rk817_slppin_rst = "/i2c@fdd40000/pmic@20/pinctrl_rk8xx/rk817_slppin_rst";
+		vdd_logic = "/i2c@fdd40000/pmic@20/regulators/DCDC_REG1";
+		vdd_gpu = "/i2c@fdd40000/pmic@20/regulators/DCDC_REG2";
+		vcc_ddr = "/i2c@fdd40000/pmic@20/regulators/DCDC_REG3";
+		vdd_npu = "/i2c@fdd40000/pmic@20/regulators/DCDC_REG4";
+		vdda0v9_image = "/i2c@fdd40000/pmic@20/regulators/LDO_REG1";
+		vdda_0v9 = "/i2c@fdd40000/pmic@20/regulators/LDO_REG2";
+		vdda0v9_pmu = "/i2c@fdd40000/pmic@20/regulators/LDO_REG3";
+		vccio_acodec = "/i2c@fdd40000/pmic@20/regulators/LDO_REG4";
+		vccio_sd = "/i2c@fdd40000/pmic@20/regulators/LDO_REG5";
+		vcc3v3_pmu = "/i2c@fdd40000/pmic@20/regulators/LDO_REG6";
+		vcca_1v8 = "/i2c@fdd40000/pmic@20/regulators/LDO_REG7";
+		vcca1v8_pmu = "/i2c@fdd40000/pmic@20/regulators/LDO_REG8";
+		vcca1v8_image = "/i2c@fdd40000/pmic@20/regulators/LDO_REG9";
+		vcc_1v8 = "/i2c@fdd40000/pmic@20/regulators/DCDC_REG5";
+		vcc_3v3 = "/i2c@fdd40000/pmic@20/regulators/SWITCH_REG1";
+		vcc3v3_sd = "/i2c@fdd40000/pmic@20/regulators/SWITCH_REG2";
+		rk809_codec = "/i2c@fdd40000/pmic@20/codec";
+		uart0 = "/serial@fdd50000";
+		pwm0 = "/pwm@fdd70000";
+		pwm1 = "/pwm@fdd70010";
+		pwm2 = "/pwm@fdd70020";
+		pwm3 = "/pwm@fdd70030";
+		pmu = "/power-management@fdd90000";
+		power = "/power-management@fdd90000/power-controller";
+		rknpu = "/npu@fde40000";
+		npu_opp_table = "/npu-opp-table";
+		bus_npu = "/bus-npu";
+		bus_npu_opp_table = "/bus-npu-opp-table";
+		rknpu_mmu = "/iommu@fde4b000";
+		gpu = "/gpu@fde60000";
+		gpu_power_model = "/gpu@fde60000/power-model";
+		gpu_opp_table = "/opp-table2";
+		vdpu = "/vdpu@fdea0400";
+		vdpu_mmu = "/iommu@fdea0800";
+		rk_rga = "/rk_rga@fdeb0000";
+		ebc = "/ebc@fdec0000";
+		jpegd = "/jpegd@fded0000";
+		jpegd_mmu = "/iommu@fded0480";
+		vepu = "/vepu@fdee0000";
+		vepu_mmu = "/iommu@fdee0800";
+		iep = "/iep@fdef0000";
+		iep_mmu = "/iommu@fdef0800";
+		eink = "/eink@fdf00000";
+		rkvenc = "/rkvenc@fdf40000";
+		rkvenc_opp_table = "/rkvenc-opp-table";
+		rkvenc_mmu = "/iommu@fdf40f00";
+		rkvdec = "/rkvdec@fdf80200";
+		rkvdec_opp_table = "/rkvdec-opp-table";
+		rkvdec_mmu = "/iommu@fdf80800";
+		mipi_csi2 = "/mipi-csi2@fdfb0000";
+		rkcif = "/rkcif@fdfe0000";
+		rkcif_mmu = "/iommu@fdfe0800";
+		rkcif_dvp = "/rkcif_dvp";
+		rkcif_dvp_sditf = "/rkcif_dvp_sditf";
+		rkcif_mipi_lvds = "/rkcif_mipi_lvds";
+		rkcif_mipi_lvds_sditf = "/rkcif_mipi_lvds_sditf";
+		rkisp = "/rkisp@fdff0000";
+		rkisp_mmu = "/iommu@fdff1a00";
+		rkisp_vir0 = "/rkisp-vir0";
+		rkisp_vir1 = "/rkisp-vir1";
+		gmac1 = "/ethernet@fe010000";
+		mdio1 = "/ethernet@fe010000/mdio";
+		gmac1_stmmac_axi_setup = "/ethernet@fe010000/stmmac-axi-config";
+		gmac1_mtl_rx_setup = "/ethernet@fe010000/rx-queues-config";
+		gmac1_mtl_tx_setup = "/ethernet@fe010000/tx-queues-config";
+		vop = "/vop@fe040000";
+		vop_out = "/vop@fe040000/ports";
+		vp0 = "/vop@fe040000/ports/port@0";
+		vp0_out_dsi0 = "/vop@fe040000/ports/port@0/endpoint@0";
+		vp0_out_dsi1 = "/vop@fe040000/ports/port@0/endpoint@1";
+		vp0_out_edp = "/vop@fe040000/ports/port@0/endpoint@2";
+		vp0_out_hdmi = "/vop@fe040000/ports/port@0/endpoint@3";
+		vp1 = "/vop@fe040000/ports/port@1";
+		vp1_out_dsi0 = "/vop@fe040000/ports/port@1/endpoint@0";
+		vp1_out_dsi1 = "/vop@fe040000/ports/port@1/endpoint@1";
+		vp1_out_edp = "/vop@fe040000/ports/port@1/endpoint@2";
+		vp1_out_hdmi = "/vop@fe040000/ports/port@1/endpoint@3";
+		vp1_out_lvds = "/vop@fe040000/ports/port@1/endpoint@4";
+		vp2 = "/vop@fe040000/ports/port@2";
+		vp2_out_lvds = "/vop@fe040000/ports/port@2/endpoint@0";
+		vp2_out_rgb = "/vop@fe040000/ports/port@2/endpoint@1";
+		vop_mmu = "/iommu@fe043e00";
+		dsi0 = "/dsi@fe060000";
+		dsi0_in = "/dsi@fe060000/ports/port@0";
+		dsi0_in_vp0 = "/dsi@fe060000/ports/port@0/endpoint@0";
+		dsi0_in_vp1 = "/dsi@fe060000/ports/port@0/endpoint@1";
+		dsi_out_panel = "/dsi@fe060000/ports/port@1/endpoint";
+		dsi0_panel = "/dsi@fe060000/panel@0";
+		disp_timings0 = "/dsi@fe060000/panel@0/display-timings";
+		dsi0_timing0 = "/dsi@fe060000/panel@0/display-timings/timing0";
+		panel_in_dsi = "/dsi@fe060000/panel@0/ports/port@0/endpoint";
+		dsi1 = "/dsi@fe070000";
+		dsi1_in = "/dsi@fe070000/ports/port@0";
+		dsi1_in_vp0 = "/dsi@fe070000/ports/port@0/endpoint@0";
+		dsi1_in_vp1 = "/dsi@fe070000/ports/port@0/endpoint@1";
+		dsi1_out_panel = "/dsi@fe070000/ports/port@1/endpoint";
+		dsi1_panel = "/dsi@fe070000/panel@0";
+		disp_timings1 = "/dsi@fe070000/panel@0/display-timings";
+		dsi1_timing0 = "/dsi@fe070000/panel@0/display-timings/timing0";
+		panel_in_dsi1 = "/dsi@fe070000/panel@0/ports/port@0/endpoint";
+		hdmi = "/hdmi@fe0a0000";
+		hdmi_in = "/hdmi@fe0a0000/ports/port";
+		hdmi_in_vp0 = "/hdmi@fe0a0000/ports/port/endpoint@0";
+		hdmi_in_vp1 = "/hdmi@fe0a0000/ports/port/endpoint@1";
+		edp = "/edp@fe0c0000";
+		edp_in = "/edp@fe0c0000/ports/port@0";
+		edp_in_vp0 = "/edp@fe0c0000/ports/port@0/endpoint@0";
+		edp_in_vp1 = "/edp@fe0c0000/ports/port@0/endpoint@1";
+		nocp_cpu = "/nocp-cpu@fe102000";
+		nocp_gpu_vpu_rga_venc = "/nocp-gpu-vpu-rga-venc@fe102400";
+		nocp_npu_vdec = "/nocp-vdec@fe102800";
+		nocp_vi_usb_peri_pipe = "/nocp-vi-usb-peri-pipe@fe102c00";
+		nocp_vo = "/nocp-vo@fe103000";
+		qos_gpu = "/qos@fe128000";
+		qos_rkvenc_rd_m0 = "/qos@fe138080";
+		qos_rkvenc_rd_m1 = "/qos@fe138100";
+		qos_rkvenc_wr_m0 = "/qos@fe138180";
+		qos_isp = "/qos@fe148000";
+		qos_vicap0 = "/qos@fe148080";
+		qos_vicap1 = "/qos@fe148100";
+		qos_vpu = "/qos@fe150000";
+		qos_ebc = "/qos@fe158000";
+		qos_iep = "/qos@fe158100";
+		qos_jpeg_dec = "/qos@fe158180";
+		qos_jpeg_enc = "/qos@fe158200";
+		qos_rga_rd = "/qos@fe158280";
+		qos_rga_wr = "/qos@fe158300";
+		qos_npu = "/qos@fe180000";
+		qos_pcie2x1 = "/qos@fe190000";
+		qos_pcie3x1 = "/qos@fe190080";
+		qos_pcie3x2 = "/qos@fe190100";
+		qos_sata0 = "/qos@fe190200";
+		qos_sata1 = "/qos@fe190280";
+		qos_sata2 = "/qos@fe190300";
+		qos_usb3_0 = "/qos@fe190380";
+		qos_usb3_1 = "/qos@fe190400";
+		qos_rkvdec = "/qos@fe198000";
+		qos_hdcp = "/qos@fe1a8000";
+		qos_vop_m0 = "/qos@fe1a8080";
+		qos_vop_m1 = "/qos@fe1a8100";
+		sdmmc2 = "/dwmmc@fe000000";
+		dfi = "/dfi@fe230000";
+		dmc = "/dmc";
+		dmc_fsp = "/dmc-fsp";
+		dmc_opp_table = "/dmc-opp-table";
+		dmcdbg = "/dmcdbg";
+		pcie2x1 = "/pcie@fe260000";
+		pcie2x1_intc = "/pcie@fe260000/legacy-interrupt-controller";
+		pcie3x1 = "/pcie@fe270000";
+		pcie3x1_intc = "/pcie@fe270000/legacy-interrupt-controller";
+		pcie3x2 = "/pcie@fe280000";
+		pcie3x2_intc = "/pcie@fe280000/legacy-interrupt-controller";
+		gmac0 = "/ethernet@fe2a0000";
+		mdio0 = "/ethernet@fe2a0000/mdio";
+		gmac0_stmmac_axi_setup = "/ethernet@fe2a0000/stmmac-axi-config";
+		gmac0_mtl_rx_setup = "/ethernet@fe2a0000/rx-queues-config";
+		gmac0_mtl_tx_setup = "/ethernet@fe2a0000/tx-queues-config";
+		sdmmc0 = "/dwmmc@fe2b0000";
+		sdmmc1 = "/dwmmc@fe2c0000";
+		sfc = "/sfc@fe300000";
+		sdhci = "/sdhci@fe310000";
+		nandc0 = "/nandc@fe330000";
+		crypto = "/crypto@fe380000";
+		rng = "/rng@fe388000";
+		otp = "/otp@fe38c000";
+		cpu_code = "/otp@fe38c000/cpu-code@2";
+		otp_cpu_version = "/otp@fe38c000/cpu-version@8";
+		mbist_vmin = "/otp@fe38c000/mbist-vmin@9";
+		otp_id = "/otp@fe38c000/id@a";
+		cpu_leakage = "/otp@fe38c000/cpu-leakage@1a";
+		log_leakage = "/otp@fe38c000/log-leakage@1b";
+		npu_leakage = "/otp@fe38c000/npu-leakage@1c";
+		gpu_leakage = "/otp@fe38c000/gpu-leakage@1d";
+		core_pvtm = "/otp@fe38c000/core-pvtm@2a";
+		cpu_tsadc_trim_l = "/otp@fe38c000/cpu-tsadc-trim-l@2e";
+		cpu_tsadc_trim_h = "/otp@fe38c000/cpu-tsadc-trim-h@2f";
+		gpu_tsadc_trim_l = "/otp@fe38c000/npu-tsadc-trim-l@30";
+		gpu_tsadc_trim_h = "/otp@fe38c000/npu-tsadc-trim-h@31";
+		tsadc_trim_base_frac = "/otp@fe38c000/tsadc-trim-base-frac@31";
+		tsadc_trim_base = "/otp@fe38c000/tsadc-trim-base@32";
+		i2s0_8ch = "/i2s@fe400000";
+		i2s1_8ch = "/i2s@fe410000";
+		i2s2_2ch = "/i2s@fe420000";
+		i2s3_2ch = "/i2s@fe430000";
+		pdm = "/pdm@fe440000";
+		vad = "/vad@fe450000";
+		spdif_8ch = "/spdif@fe460000";
+		audpwm = "/audpwm@fe470000";
+		dig_acodec = "/codec-digital@fe478000";
+		dmac0 = "/dmac@fe530000";
+		dmac1 = "/dmac@fe550000";
+		scr = "/rkscr@fe560000";
+		can0 = "/can@fe570000";
+		can1 = "/can@fe580000";
+		can2 = "/can@fe590000";
+		i2c1 = "/i2c@fe5a0000";
+		i2c2 = "/i2c@fe5b0000";
+		i2c3 = "/i2c@fe5c0000";
+		i2c4 = "/i2c@fe5d0000";
+		i2c5 = "/i2c@fe5e0000";
+		rktimer = "/timer@fe5f0000";
+		wdt = "/watchdog@fe600000";
+		spi0 = "/spi@fe610000";
+		spi1 = "/spi@fe620000";
+		spi2 = "/spi@fe630000";
+		spi3 = "/spi@fe640000";
+		uart1 = "/serial@fe650000";
+		uart2 = "/serial@fe660000";
+		uart3 = "/serial@fe670000";
+		uart4 = "/serial@fe680000";
+		uart5 = "/serial@fe690000";
+		uart6 = "/serial@fe6a0000";
+		uart7 = "/serial@fe6b0000";
+		uart8 = "/serial@fe6c0000";
+		uart9 = "/serial@fe6d0000";
+		pwm4 = "/pwm@fe6e0000";
+		pwm5 = "/pwm@fe6e0010";
+		pwm6 = "/pwm@fe6e0020";
+		pwm7 = "/pwm@fe6e0030";
+		pwm8 = "/pwm@fe6f0000";
+		pwm9 = "/pwm@fe6f0010";
+		pwm10 = "/pwm@fe6f0020";
+		pwm11 = "/pwm@fe6f0030";
+		pwm12 = "/pwm@fe700000";
+		pwm13 = "/pwm@fe700010";
+		pwm14 = "/pwm@fe700020";
+		pwm15 = "/pwm@fe700030";
+		tsadc = "/tsadc@fe710000";
+		saradc = "/saradc@fe720000";
+		mailbox = "/mailbox@fe780000";
+		combphy0_us = "/phy@fe820000";
+		combphy1_usq = "/phy@fe830000";
+		combphy2_psq = "/phy@fe840000";
+		video_phy0 = "/video-phy@fe850000";
+		video_phy1 = "/video-phy@fe860000";
+		csi2_dphy_hw = "/csi2-dphy-hw@fe870000";
+		csi2_dphy0 = "/csi2-dphy0";
+		csi2_dphy1 = "/csi2-dphy1";
+		csi2_dphy2 = "/csi2-dphy2";
+		usb2phy0 = "/usb2-phy@fe8a0000";
+		u2phy0_host = "/usb2-phy@fe8a0000/host-port";
+		u2phy0_otg = "/usb2-phy@fe8a0000/otg-port";
+		usb2phy1 = "/usb2-phy@fe8b0000";
+		u2phy1_host = "/usb2-phy@fe8b0000/host-port";
+		u2phy1_otg = "/usb2-phy@fe8b0000/otg-port";
+		pcie30phy = "/phy@fe8c0000";
+		pinctrl = "/pinctrl";
+		gpio0 = "/pinctrl/gpio@fdd60000";
+		gpio1 = "/pinctrl/gpio@fe740000";
+		gpio2 = "/pinctrl/gpio@fe750000";
+		gpio3 = "/pinctrl/gpio@fe760000";
+		gpio4 = "/pinctrl/gpio@fe770000";
+		pcfg_pull_up = "/pinctrl/pcfg-pull-up";
+		pcfg_pull_down = "/pinctrl/pcfg-pull-down";
+		pcfg_pull_none = "/pinctrl/pcfg-pull-none";
+		pcfg_pull_none_drv_level_1 = "/pinctrl/pcfg-pull-none-drv-level-1";
+		pcfg_pull_none_drv_level_2 = "/pinctrl/pcfg-pull-none-drv-level-2";
+		pcfg_pull_none_drv_level_3 = "/pinctrl/pcfg-pull-none-drv-level-3";
+		pcfg_pull_up_drv_level_1 = "/pinctrl/pcfg-pull-up-drv-level-1";
+		pcfg_pull_up_drv_level_2 = "/pinctrl/pcfg-pull-up-drv-level-2";
+		pcfg_pull_none_smt = "/pinctrl/pcfg-pull-none-smt";
+		pcfg_output_low_pull_down = "/pinctrl/pcfg-output-low-pull-down";
+		acodec_pins = "/pinctrl/acodec/acodec-pins";
+		can0m1_pins = "/pinctrl/can0/can0m1-pins";
+		can1m1_pins = "/pinctrl/can1/can1m1-pins";
+		can2m1_pins = "/pinctrl/can2/can2m1-pins";
+		clk32k_out0 = "/pinctrl/clk32k/clk32k-out0";
+		ebc_pins = "/pinctrl/ebc/ebc-pins";
+		hdmitxm0_cec = "/pinctrl/hdmitx/hdmitxm0-cec";
+		hdmitx_scl = "/pinctrl/hdmitx/hdmitx-scl";
+		hdmitx_sda = "/pinctrl/hdmitx/hdmitx-sda";
+		i2c0_xfer = "/pinctrl/i2c0/i2c0-xfer";
+		i2c1_xfer = "/pinctrl/i2c1/i2c1-xfer";
+		i2c2m0_xfer = "/pinctrl/i2c2/i2c2m0-xfer";
+		i2c3m0_xfer = "/pinctrl/i2c3/i2c3m0-xfer";
+		i2c4m0_xfer = "/pinctrl/i2c4/i2c4m0-xfer";
+		i2c5m0_xfer = "/pinctrl/i2c5/i2c5m0-xfer";
+		i2s1m0_lrcktx = "/pinctrl/i2s1/i2s1m0-lrcktx";
+		i2s1m0_mclk = "/pinctrl/i2s1/i2s1m0-mclk";
+		i2s1m0_sclktx = "/pinctrl/i2s1/i2s1m0-sclktx";
+		i2s1m0_sdi0 = "/pinctrl/i2s1/i2s1m0-sdi0";
+		i2s1m0_sdo0 = "/pinctrl/i2s1/i2s1m0-sdo0";
+		i2s2m0_lrcktx = "/pinctrl/i2s2/i2s2m0-lrcktx";
+		i2s2m0_sclktx = "/pinctrl/i2s2/i2s2m0-sclktx";
+		i2s2m0_sdi = "/pinctrl/i2s2/i2s2m0-sdi";
+		i2s2m0_sdo = "/pinctrl/i2s2/i2s2m0-sdo";
+		i2s3m0_lrck = "/pinctrl/i2s3/i2s3m0-lrck";
+		i2s3m0_sclk = "/pinctrl/i2s3/i2s3m0-sclk";
+		i2s3m0_sdi = "/pinctrl/i2s3/i2s3m0-sdi";
+		i2s3m0_sdo = "/pinctrl/i2s3/i2s3m0-sdo";
+		lcdc_ctl = "/pinctrl/lcdc/lcdc-ctl";
+		pdmm0_clk = "/pinctrl/pdm/pdmm0-clk";
+		pdmm0_clk1 = "/pinctrl/pdm/pdmm0-clk1";
+		pdmm0_sdi0 = "/pinctrl/pdm/pdmm0-sdi0";
+		pdmm0_sdi1 = "/pinctrl/pdm/pdmm0-sdi1";
+		pdmm0_sdi2 = "/pinctrl/pdm/pdmm0-sdi2";
+		pdmm0_sdi3 = "/pinctrl/pdm/pdmm0-sdi3";
+		pmic_int = "/pinctrl/pmic/pmic_int";
+		soc_slppin_gpio = "/pinctrl/pmic/soc_slppin_gpio";
+		soc_slppin_slp = "/pinctrl/pmic/soc_slppin_slp";
+		soc_slppin_rst = "/pinctrl/pmic/soc_slppin_rst";
+		pwm0m0_pins = "/pinctrl/pwm0/pwm0m0-pins";
+		pwm1m0_pins = "/pinctrl/pwm1/pwm1m0-pins";
+		pwm2m0_pins = "/pinctrl/pwm2/pwm2m0-pins";
+		pwm3_pins = "/pinctrl/pwm3/pwm3-pins";
+		pwm4_pins = "/pinctrl/pwm4/pwm4-pins";
+		pwm5_pins = "/pinctrl/pwm5/pwm5-pins";
+		pwm6_pins = "/pinctrl/pwm6/pwm6-pins";
+		pwm7_pins = "/pinctrl/pwm7/pwm7-pins";
+		pwm8m0_pins = "/pinctrl/pwm8/pwm8m0-pins";
+		pwm9m0_pins = "/pinctrl/pwm9/pwm9m0-pins";
+		pwm10m0_pins = "/pinctrl/pwm10/pwm10m0-pins";
+		pwm11m0_pins = "/pinctrl/pwm11/pwm11m0-pins";
+		pwm12m0_pins = "/pinctrl/pwm12/pwm12m0-pins";
+		pwm13m0_pins = "/pinctrl/pwm13/pwm13m0-pins";
+		pwm14m0_pins = "/pinctrl/pwm14/pwm14m0-pins";
+		pwm15m0_pins = "/pinctrl/pwm15/pwm15m0-pins";
+		scr_pins = "/pinctrl/scr/scr-pins";
+		sdmmc0_bus4 = "/pinctrl/sdmmc0/sdmmc0-bus4";
+		sdmmc0_clk = "/pinctrl/sdmmc0/sdmmc0-clk";
+		sdmmc0_cmd = "/pinctrl/sdmmc0/sdmmc0-cmd";
+		sdmmc0_det = "/pinctrl/sdmmc0/sdmmc0-det";
+		sdmmc1_bus4 = "/pinctrl/sdmmc1/sdmmc1-bus4";
+		sdmmc1_clk = "/pinctrl/sdmmc1/sdmmc1-clk";
+		sdmmc1_cmd = "/pinctrl/sdmmc1/sdmmc1-cmd";
+		spdifm0_tx = "/pinctrl/spdif/spdifm0-tx";
+		spi0m0_pins = "/pinctrl/spi0/spi0m0-pins";
+		spi0m0_cs0 = "/pinctrl/spi0/spi0m0-cs0";
+		spi0m0_cs1 = "/pinctrl/spi0/spi0m0-cs1";
+		spi1m0_pins = "/pinctrl/spi1/spi1m0-pins";
+		spi1m0_cs0 = "/pinctrl/spi1/spi1m0-cs0";
+		spi1m0_cs1 = "/pinctrl/spi1/spi1m0-cs1";
+		spi2m0_pins = "/pinctrl/spi2/spi2m0-pins";
+		spi2m0_cs0 = "/pinctrl/spi2/spi2m0-cs0";
+		spi2m0_cs1 = "/pinctrl/spi2/spi2m0-cs1";
+		spi3m0_pins = "/pinctrl/spi3/spi3m0-pins";
+		spi3m0_cs0 = "/pinctrl/spi3/spi3m0-cs0";
+		spi3m0_cs1 = "/pinctrl/spi3/spi3m0-cs1";
+		tsadc_shutorg = "/pinctrl/tsadc/tsadc-shutorg";
+		uart0_xfer = "/pinctrl/uart0/uart0-xfer";
+		uart1m0_xfer = "/pinctrl/uart1/uart1m0-xfer";
+		uart2m0_xfer = "/pinctrl/uart2/uart2m0-xfer";
+		uart3m0_xfer = "/pinctrl/uart3/uart3m0-xfer";
+		uart4m1_xfer = "/pinctrl/uart4/uart4m1-xfer";
+		uart5m0_xfer = "/pinctrl/uart5/uart5m0-xfer";
+		uart6m0_xfer = "/pinctrl/uart6/uart6m0-xfer";
+		uart7m0_xfer = "/pinctrl/uart7/uart7m0-xfer";
+		uart8m0_xfer = "/pinctrl/uart8/uart8m0-xfer";
+		uart9m0_xfer = "/pinctrl/uart9/uart9m0-xfer";
+		spi0m0_pins_hs = "/pinctrl/spi0-hs/spi0m0-pins";
+		spi1m0_pins_hs = "/pinctrl/spi1-hs/spi1m0-pins";
+		spi2m0_pins_hs = "/pinctrl/spi2-hs/spi2m0-pins";
+		spi3m0_pins_hs = "/pinctrl/spi3-hs/spi3m0-pins";
+		tsadc_gpio_func = "/pinctrl/gpio-func/tsadc-gpio-func";
+		touch_gpio = "/pinctrl/touch/touch-gpio";
+		wifi_enable_h = "/pinctrl/sdio-pwrseq/wifi-enable-h";
+		vcc5v0_host_en = "/pinctrl/usb/vcc5v0-host-en";
+		vcc5v0_otg_en = "/pinctrl/usb/vcc5v0-otg-en";
+		sii902x_hdmi_int = "/pinctrl/sii902x/sii902x-hdmi-int";
+		wifi_host_wake_irq = "/pinctrl/wireless-wlan/wifi-host-wake-irq";
+		pcie_pwr = "/pinctrl/pcie/pcie_pwr";
+		vcc_wifi_pwr = "/pinctrl/vcc_wifi/vcc_wifi_pwr";
+		wlan_gpios = "/pinctrl/seekwave/wlan_gpios";
+		ext_pwren1 = "/pinctrl/ext/ext_pwren1";
+		ext_pwren2 = "/pinctrl/ext/ext_pwren2";
+		vcc_4G_en = "/pinctrl/vcc_4g/vcc_4G_en";
+		adc_keys = "/adc-keys";
+		audiopwmout_diff = "/audiopwmout-diff";
+		master = "/audiopwmout-diff/simple-audio-card,codec";
+		backlight = "/backlight";
+		backlight1 = "/backlight1";
+		dc_12v = "/dc-12v";
+		leds = "/leds";
+		work_led = "/leds/work";
+		pdmics = "/dummy-codec";
+		pdm_mic_array = "/pdm-mic-array";
+		rk809_sound = "/rk809-sound";
+		vad_sound = "/vad-sound";
+		vcc3v3_sys = "/vcc3v3-sys";
+		vcc5v0_sys = "/vcc5v0-sys";
+		vcc5v0_usb = "/vcc5v0-usb";
+		vcc5v0_host = "/vcc5v0-host-regulator";
+		vcc5v0_otg = "/vcc5v0-otg-regulator";
+		sdio_pwrseq = "/sdio-pwrseq";
+		vcc2v5_sys = "/vcc2v5-ddr";
+		pcie30_avdd0v9 = "/pcie30-avdd0v9";
+		pcie30_avdd1v8 = "/pcie30-avdd1v8";
+		vcc3v3_pcie = "/gpio-regulator";
+		vcc3v3_bu = "/vcc3v3-bu";
+		ext_cam_clk = "/external-camera-clock";
+		chosen = "/chosen";
+		debug = "/debug@fd904000";
+		cspmu = "/cspmu@fd90c000";
+		wifipwr = "/wifipwren";
+	};
+};
